@@ -32,6 +32,7 @@
 .body {
   display: flex;
   flex-direction: column;
+  container-type: inline-size;
   gap: 8px;
   padding: 0 4px;
 }
@@ -55,7 +56,7 @@
   margin: 0;
   font-family: var(--rp-font-display);
   font-weight: 800;
-  font-size: 44px;
+  font-size: min(44px, 15cqi);
   line-height: 0.92;
   letter-spacing: -0.035em;
   overflow-wrap: break-word;
@@ -143,7 +144,7 @@
   }
 
   .name {
-    font-size: clamp(64px, 7.2vw, 104px);
+    font-size: min(104px, 15cqi);
     line-height: 0.9;
     letter-spacing: -0.04em;
   }
