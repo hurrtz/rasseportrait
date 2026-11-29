@@ -12,7 +12,7 @@ interface PodcastMeta {
   publicDate?: string;
   isGuessable: boolean | undefined;
   isGuessedCorrectly: boolean | undefined;
-  guessedBy: "mr" | "ka" | undefined;
+  guessedBy: "mr" | "ka" | "audience" | undefined;
 }
 
 interface Source {

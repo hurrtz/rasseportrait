@@ -5,7 +5,11 @@ import type { BreedView } from "~/utils/breed";
 import { formatDateShort, formatTimecode } from "~/utils/format";
 import classes from "../Rasse.module.css";
 
-const HOSTS = { mr: "Martin", ka: "Katharina" } as const;
+const GUESSERS = {
+  mr: "Martin",
+  ka: "Katharina",
+  audience: "Publikum",
+} as const;
 
 interface Fact {
   label: string;
@@ -22,7 +26,7 @@ const guessFact = (primary: Podcast): Fact => {
   }
   return {
     label: "Geraten",
-    value: HOSTS[guessedBy],
+    value: GUESSERS[guessedBy],
     sub: isGuessedCorrectly ? "richtig" : "daneben",
   };
 };

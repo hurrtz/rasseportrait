@@ -159,6 +159,22 @@ describe("Rasse page", () => {
     ]);
   });
 
+  it("credits a correct guess from the live audience", () => {
+    const podcast = makePodcast();
+    renderBreed("border-collie", [
+      makeBreed({
+        podcast: [
+          { ...podcast, meta: { ...podcast.meta, guessedBy: "audience" } },
+        ],
+      }),
+    ]);
+
+    const facts = screen.getByRole("list", { name: "Steckbrief" });
+    expect(within(facts).getByText("Publikum").closest("li")).toHaveTextContent(
+      "GeratenPublikumrichtig",
+    );
+  });
+
   it("explains missing FCI data and unguessed breeds", () => {
     renderBreed("elo", [
       makeBreed({
