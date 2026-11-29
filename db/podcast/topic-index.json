@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-13",
- "indexedEpisodes": 265,
- "totalEpisodes": 265,
+ "generated": "2026-11-29",
+ "indexedEpisodes": 266,
+ "totalEpisodes": 266,
  "episodes": {
   "rtl-240": {
    "feed": "rtl",
@@ -7798,6 +7798,45 @@
     "present": true,
     "breed": "Westfälische Dachsbracke",
     "start": "0:24:51"
+   }
+  },
+  "mina-022": {
+   "feed": "mina",
+   "number": 22,
+   "title": "Glück auf, Gelsenkirchen!",
+   "published": "2026-11-26",
+   "duration": 7080,
+   "audioUrl": "https://cdn.audiorella.com/podcasts/1781-tierisch-menschlich/258912-new-episode.mp3?v=2",
+   "breeds": [
+    {
+     "name": "Norwegischer Lundehund",
+     "start": "0:48:02"
+    },
+    {
+     "name": "West Highland White Terrier",
+     "start": "0:09:17"
+    },
+    {
+     "name": "Mops",
+     "start": "0:15:55"
+    },
+    {
+     "name": "Cavalier King Charles Spaniel",
+     "start": "0:43:26"
+    },
+    {
+     "name": "Kleinpudel",
+     "start": "1:23:47"
+    },
+    {
+     "name": "Rhodesian Ridgeback",
+     "start": "1:32:17"
+    }
+   ],
+   "portrait": {
+    "present": true,
+    "breed": "Norwegischer Lundehund",
+    "start": "0:48:02"
    }
   }
  },
@@ -16822,6 +16861,210 @@
    "episodeCount": 15
   },
   {
+   "id": "jagdverhalten",
+   "label": "Jagdverhalten im Training",
+   "category": "Erziehung & Training",
+   "description": "Wie man Jagdinteresse früh erkennt, Jagdverhalten etwa an der Schleppleine abbricht und über Ersatzhandlungen wie Apportieren umlenkt.",
+   "entries": [
+    {
+     "label": "Jagdverhalten umlenken",
+     "episode": "rtl-232",
+     "number": 232,
+     "title": "Willkommen, Trudi!",
+     "start": "0:15:47",
+     "end": "0:16:56",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Die beiden besprechen Anzeichen von Jagdinteresse und die Idee, es über dynamische Ersatzhandlungen wie Apportieren umzulenken."
+     ]
+    },
+    {
+     "label": "Jagdverhalten und Reizauslöser",
+     "episode": "rtl-228",
+     "number": 228,
+     "title": "Verona, Veggiefutter & Vorsorge",
+     "start": "0:52:08",
+     "end": "0:54:56",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Anekdote über Emma, die nachts eine Kehrmaschine als Jagdreiz wahrnahm und ungebremst über eine Straße lief – Beispiel dafür, dass auch bekannte Hunde in neuen Situationen unvorhersehbar reagieren."
+     ]
+    },
+    {
+     "label": "Jagdverhalten und Leinenziehen bei Wasserjagdhunden",
+     "episode": "rtl-summer-a04",
+     "number": "Summer Edition #4",
+     "title": "Otterjagd & Dackelkatzen",
+     "start": "0:48:45",
+     "end": "0:50:29",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Martin Rütter berichtet von zwei sehr sozialverträglichen Otterhound-Rüden im Training, deren starker Jagd- und Schwimmtrieb am Kanal zu massivem Ziehen an der Leine führte, und erwähnt das nötige Freischneiden der zuwachsenden Augen."
+     ]
+    },
+    {
+     "label": "Enten füttern und jagende Hunde am Teich",
+     "episode": "rtl-218",
+     "number": 218,
+     "title": "Reiherpfoten auf die Ohren – so war der ESC",
+     "start": "0:36:37",
+     "end": "0:38:29",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Anekdote über Hündin Mina, die am Kölner Stadtwald in Entenschwärme lief, um an das Brot zu kommen, verbunden mit der Frage, ob Entenfütterung nicht das größere Problem für die Tiere ist."
+     ]
+    },
+    {
+     "label": "Kleine Terrier: Selbstbewusstsein, Mäusejagd und Auslastung",
+     "episode": "rtl-196",
+     "number": 196,
+     "title": "Werwolf-Syndrom",
+     "start": "0:41:30",
+     "end": "0:43:58",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Martin Rütter schildert Erfahrungen mit Norfolk Terriern, erklärt, warum Mäusebuddeln leichter zu unterbrechen ist als Hetzjagd über weite Strecken, und empfiehlt Suchen, Buddeln und Apportieren als Alternativen."
+     ]
+    },
+    {
+     "label": "Jagdverhalten beim Zwergpinscher",
+     "episode": "rtl-184",
+     "number": 184,
+     "title": "Wo ist Wilma?",
+     "start": "0:59:57",
+     "end": "1:00:20",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Hinweis darauf, dass Pinscher zur Jagd auf Kleintiere wie Mäuse und Ratten genutzt wurden und ihr Jagdtrieb nicht unterschätzt werden sollte."
+     ]
+    },
+    {
+     "label": "Aufgeschrecktes Wild als Auslöser für Jagdverhalten",
+     "episode": "rtl-147",
+     "number": 147,
+     "title": "Braunes Rauschen & veganes Futter",
+     "start": "0:20:54",
+     "end": "0:21:53",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Ein Knall scheucht Rehe auf, die den Weg kreuzen – selbst ein ängstlicher Hund würde in so einem Moment loslaufen, weshalb Leinensicherung wichtig ist."
+     ]
+    },
+    {
+     "label": "Jagdlich motivierte Angriffe auf Katzen",
+     "episode": "rtl-122",
+     "number": 122,
+     "title": "Kurioser Unfall, Katzenbegegnungen & Fledermausbomben",
+     "start": "1:07:07",
+     "end": "1:08:13",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Warnung vor der Annahme, eine Katze könne sich immer wehren: Schon ein dackelgroßer Hund tötet einen Kater in Sekunden, weshalb sozialer Streit und jagdlich motivierter Übergriff klar unterschieden werden müssen."
+     ]
+    },
+    {
+     "label": "Hund im Hühnerstall: Jagdverhalten und Verantwortung",
+     "episode": "rtl-086",
+     "number": 86,
+     "title": "Helfen hilft!",
+     "start": "1:13:09",
+     "end": "1:18:28",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Mina schnappte sich im Urlaub einen Hahn aus einem fremden Hühnerstall; daran erklärt Rütter, wie das auf Bewegung ausgerichtete Reizreaktionsschema im Hühnerstall zu einem Massaker führen kann und dass die Halter damals grob fahrlässig handelten."
+     ]
+    },
+    {
+     "label": "Umgekehrte Reizsituation gegen Pferdejagen",
+     "episode": "rtl-073",
+     "number": 73,
+     "title": "Ferien, Strohmann-Argumente & eine rätselhafte Hunderasse",
+     "start": "0:43:42",
+     "end": "0:44:20",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Rütter erklärt, wie man robuste Hunde vom Jagen an Pferden abbringen kann, indem sichere Pferde und geübte Reiter das Reizreaktionsmuster umdrehen und auf den Hund zugehen."
+     ]
+    },
+    {
+     "label": "Beutetrieb auf bewegte Objekte",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "0:25:42",
+     "end": "0:30:20",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Martin erzählt, wie seine junge Jagdhündin Mina ein startendes ferngesteuertes Modellflugzeug ansprang und zerstörte, und erklärt es mit dem Reiz durch schnelle Bewegung sowie fehlendem Training in dieser Phase."
+     ]
+    },
+    {
+     "label": "Training bei Ausbüxen und Jagdverhalten",
+     "episode": "rtl-008",
+     "number": 8,
+     "title": "Böse Hunde, gute Hunde",
+     "start": "0:24:06",
+     "end": "0:27:06",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Fallgeschichte eines Hundes, der aus Jagdtrieb ausbüxte, mit Apportiertraining an der Schleppleine vor der Haustür und einem misslungenen Trainingsschritt."
+     ]
+    },
+    {
+     "label": "Jagdverhalten, Wildkontakt und Rückruf",
+     "episode": "rtl-003",
+     "number": 3,
+     "title": "Spielverderber, Drogen und der Klimawandel",
+     "start": "0:33:29",
+     "end": "0:36:00",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Anhand von Begegnungen mit Enten, Rothirschen und Hasen wird erörtert, wann Hetzen problematisch ist und wie wichtig ein zuverlässiger Pfiff zum Abrufen ist."
+     ]
+    },
+    {
+     "label": "Abbruch von Jagdverhalten an der Schleppleine",
+     "episode": "mina-013",
+     "number": 13,
+     "title": "Meeresungeheuer, Horrorwölfe und blinde Dackel",
+     "start": "0:18:27",
+     "end": "0:25:15",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Analyse eines Videos, in dem Trudi an der Schleppleine zu Enten zieht und auf Sitz reagiert: frühzeitiges Eingreifen vor dem Erregungsaufbau, keine Sanktion und eine dynamische Belohnung in die Gegenrichtung statt nur Futter aus der Hand."
+     ]
+    },
+    {
+     "label": "Den Moment vor dem Losrennen erkennen",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "1:33:44",
+     "end": "1:34:35",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Martin beschreibt, worauf er vor dem Ansetzen zur Jagd achtet, um den Hund rechtzeitig umzulenken oder ruhiges Beobachten zu belohnen."
+     ]
+    }
+   ],
+   "episodeCount": 15
+  },
+  {
    "id": "silvester",
    "label": "Silvester",
    "category": "Verhalten & Kommunikation",
@@ -17344,191 +17587,204 @@
    "episodeCount": 14
   },
   {
-   "id": "jagdverhalten",
-   "label": "Jagdverhalten im Training",
-   "category": "Erziehung & Training",
-   "description": "Wie man Jagdinteresse früh erkennt, Jagdverhalten etwa an der Schleppleine abbricht und über Ersatzhandlungen wie Apportieren umlenkt.",
+   "id": "fleischkonsum",
+   "label": "Fleischkonsum und Fleischverzicht",
+   "category": "Tierschutz & Ethik",
+   "description": "Wie selbstverständlich täglicher Fleischkonsum geworden ist, was Ernährungsempfehlungen dazu sagen und warum weniger oder kein Fleisch zu essen gelebter Tierschutz ist.",
    "entries": [
     {
-     "label": "Jagdverhalten umlenken",
-     "episode": "rtl-232",
-     "number": 232,
-     "title": "Willkommen, Trudi!",
-     "start": "0:15:47",
-     "end": "0:16:56",
+     "label": "Ernährung als Tierschutz",
+     "episode": "rtl-240",
+     "number": 240,
+     "title": "Weniger Tierschutz für Versuchstiere?",
+     "start": "0:12:52",
+     "end": "0:15:31",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Die beiden besprechen Anzeichen von Jagdinteresse und die Idee, es über dynamische Ersatzhandlungen wie Apportieren umzulenken."
+      "Diskussion darüber, dass Tierschutz beim Essen beginnt, dass schon weniger tierische Produkte helfen und dass Haltungsstufen beim Einkauf beachtet werden sollten."
      ]
     },
     {
-     "label": "Jagdverhalten und Reizauslöser",
-     "episode": "rtl-228",
-     "number": 228,
-     "title": "Verona, Veggiefutter & Vorsorge",
-     "start": "0:52:08",
-     "end": "0:54:56",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Anekdote über Emma, die nachts eine Kehrmaschine als Jagdreiz wahrnahm und ungebremst über eine Straße lief – Beispiel dafür, dass auch bekannte Hunde in neuen Situationen unvorhersehbar reagieren."
-     ]
-    },
-    {
-     "label": "Jagdverhalten und Leinenziehen bei Wasserjagdhunden",
-     "episode": "rtl-summer-a04",
-     "number": "Summer Edition #4",
-     "title": "Otterjagd & Dackelkatzen",
-     "start": "0:48:45",
-     "end": "0:50:29",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Martin Rütter berichtet von zwei sehr sozialverträglichen Otterhound-Rüden im Training, deren starker Jagd- und Schwimmtrieb am Kanal zu massivem Ziehen an der Leine führte, und erwähnt das nötige Freischneiden der zuwachsenden Augen."
-     ]
-    },
-    {
-     "label": "Enten füttern und jagende Hunde am Teich",
-     "episode": "rtl-218",
-     "number": 218,
-     "title": "Reiherpfoten auf die Ohren – so war der ESC",
-     "start": "0:36:37",
-     "end": "0:38:29",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Anekdote über Hündin Mina, die am Kölner Stadtwald in Entenschwärme lief, um an das Brot zu kommen, verbunden mit der Frage, ob Entenfütterung nicht das größere Problem für die Tiere ist."
-     ]
-    },
-    {
-     "label": "Kleine Terrier: Selbstbewusstsein, Mäusejagd und Auslastung",
-     "episode": "rtl-196",
-     "number": 196,
-     "title": "Werwolf-Syndrom",
-     "start": "0:41:30",
-     "end": "0:43:58",
+     "label": "Tierschutz, Ernährung und kulturelle Bräuche",
+     "episode": "rtl-231",
+     "number": 231,
+     "title": "Ragebait, Qualzucht & Elch Erwin",
+     "start": "0:59:59",
+     "end": "1:04:11",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Martin Rütter schildert Erfahrungen mit Norfolk Terriern, erklärt, warum Mäusebuddeln leichter zu unterbrechen ist als Hetzjagd über weite Strecken, und empfiehlt Suchen, Buddeln und Apportieren als Alternativen."
+      "Anhand einer Begegnung auf Mallorca diskutiert Rütter Glaubwürdigkeit im Tierschutz zwischen Aufklärungsarbeit und eigenem Fleischkonsum, kritisiert Stierkampf, Schliefanlagen und deutsche Nutztierhaltung und plädiert für Aufklärung ohne Überheblichkeit."
      ]
     },
     {
-     "label": "Jagdverhalten beim Zwergpinscher",
-     "episode": "rtl-184",
-     "number": 184,
-     "title": "Wo ist Wilma?",
-     "start": "0:59:57",
-     "end": "1:00:20",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Hinweis darauf, dass Pinscher zur Jagd auf Kleintiere wie Mäuse und Ratten genutzt wurden und ihr Jagdtrieb nicht unterschätzt werden sollte."
-     ]
-    },
-    {
-     "label": "Aufgeschrecktes Wild als Auslöser für Jagdverhalten",
-     "episode": "rtl-147",
-     "number": 147,
-     "title": "Braunes Rauschen & veganes Futter",
-     "start": "0:20:54",
-     "end": "0:21:53",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Ein Knall scheucht Rehe auf, die den Weg kreuzen – selbst ein ängstlicher Hund würde in so einem Moment loslaufen, weshalb Leinensicherung wichtig ist."
-     ]
-    },
-    {
-     "label": "Jagdlich motivierte Angriffe auf Katzen",
-     "episode": "rtl-122",
-     "number": 122,
-     "title": "Kurioser Unfall, Katzenbegegnungen & Fledermausbomben",
-     "start": "1:07:07",
-     "end": "1:08:13",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Warnung vor der Annahme, eine Katze könne sich immer wehren: Schon ein dackelgroßer Hund tötet einen Kater in Sekunden, weshalb sozialer Streit und jagdlich motivierter Übergriff klar unterschieden werden müssen."
-     ]
-    },
-    {
-     "label": "Hund im Hühnerstall: Jagdverhalten und Verantwortung",
-     "episode": "rtl-086",
-     "number": 86,
-     "title": "Helfen hilft!",
-     "start": "1:13:09",
-     "end": "1:18:28",
+     "label": "Fleischkonsum, Politik und gesellschaftlicher Wandel",
+     "episode": "rtl-226",
+     "number": 226,
+     "title": "Der große Leberwursttest",
+     "start": "0:29:11",
+     "end": "0:30:40",
      "weight": "main",
-     "kind": "anecdote",
+     "kind": "discussion",
      "summaries": [
-      "Mina schnappte sich im Urlaub einen Hahn aus einem fremden Hühnerstall; daran erklärt Rütter, wie das auf Bewegung ausgerichtete Reizreaktionsschema im Hühnerstall zu einem Massaker führen kann und dass die Halter damals grob fahrlässig handelten."
+      "Diskussion über wachsendes Angebot veganer Produkte, politische Zurückhaltung beim Thema Fleisch und Bereitschaft vieler Menschen, höhere Preise für Fleisch zu zahlen."
      ]
     },
     {
-     "label": "Umgekehrte Reizsituation gegen Pferdejagen",
-     "episode": "rtl-073",
-     "number": 73,
-     "title": "Ferien, Strohmann-Argumente & eine rätselhafte Hunderasse",
-     "start": "0:43:42",
-     "end": "0:44:20",
+     "label": "Selbstschlachtung und Weg zum Vegetarier",
+     "episode": "rtl-148",
+     "number": 148,
+     "title": "Wald & Jagd (mit Peter Wohlleben)",
+     "start": "1:18:37",
+     "end": "1:22:16",
+     "weight": "main",
+     "kind": "expert",
+     "summaries": [
+      "Wohlleben erzählt vom eigenen Schlachten von Kaninchen und Ziegen, vom Vertrauen der Tiere und wie Stresshormone Fleischqualität und Geruch verändern."
+     ]
+    },
+    {
+     "label": "Fleischkonsum und Wegsehen der Gesellschaft",
+     "episode": "rtl-143",
+     "number": 143,
+     "title": "Tierleid in der Nutztierhaltung - warum tut sich nichts?",
+     "start": "0:09:19",
+     "end": "0:12:31",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Diskutiert wird, wie der tägliche Fleischkonsum normal wurde und warum Menschen die Haltungsbedingungen verdrängen, obwohl sie sie bei direkter Anschauung ablehnen würden."
+     ]
+    },
+    {
+     "label": "Empfehlungen zum Fleischkonsum und die Debatte ums „Fleischverbot“",
+     "episode": "rtl-119",
+     "number": 119,
+     "title": "Bekiffte Schwäne, Hitzekollaps & „Fleischverbot\"",
+     "start": "0:15:20",
+     "end": "0:18:36",
+     "weight": "main",
+     "kind": "news",
+     "summaries": [
+      "Katharina berichtet aus eigener Recherche, dass die Deutsche Gesellschaft für Ernährung ihre Fleischempfehlung gar nicht auf 10 Gramm pro Tag gesenkt hat, und diskutiert, wie die Falschmeldung politisch instrumentalisiert wird."
+     ]
+    },
+    {
+     "label": "Fleischprodukte bei Veranstaltungen",
+     "episode": "rtl-106",
+     "number": 106,
+     "title": "Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking",
+     "start": "0:10:14",
+     "end": "0:11:24",
      "weight": "side",
-     "kind": "anecdote",
+     "kind": "listener_question",
      "summaries": [
-      "Rütter erklärt, wie man robuste Hunde vom Jagen an Pferden abbringen kann, indem sichere Pferde und geübte Reiter das Reizreaktionsmuster umdrehen und auf den Hund zugehen."
+      "Eine Hörerin kritisiert das Wurstangebot im Hallen-Catering, worauf Martin Rütter erklärt, dass er auf die verpachteten Catering-Angebote keinen Einfluss hat."
      ]
     },
     {
-     "label": "Beutetrieb auf bewegte Objekte",
+     "label": "Fleischverzicht aus Tierschutzgründen",
+     "episode": "rtl-092",
+     "number": 92,
+     "title": "Erfolg gegen den illegalen Welpenhandel!",
+     "start": "0:53:22",
+     "end": "0:56:11",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Rütter erklärt seinen Fleischverzicht als moralische Tierschutzentscheidung, testet Ersatzprodukte und schildert eine Kampagnenidee, die die Absurdität der Fleischgewinnung durch verstümmelte, weiterlebende Tiere zeigen soll."
+     ]
+    },
+    {
+     "label": "Fleischkonsum und kulturelle Tabus beim Tieressen",
+     "episode": "rtl-044",
+     "number": 44,
+     "title": "Geteiltes Sorgerecht für Tiere, falsches Mäusegulasch & Zwangspause für Polizeihunde",
+     "start": "0:49:12",
+     "end": "0:52:14",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Anhand einer Scherz-Konservendose mit Mäusegulasch besprechen die beiden, warum das Essen von Maus oder Hund als verwerflich gilt, Schwein und Salami aber normal sind."
+     ]
+    },
+    {
+     "label": "Tierische Lebensmittel, Gesundheit und Tierwohl",
+     "episode": "rtl-035",
+     "number": 35,
+     "title": "Hundeführerschein, Volkskrankheit Sophomanie & Seifenblasen aus Speck",
+     "start": "0:10:35",
+     "end": "0:16:15",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Kritische Einordnung einer Ernährungsdoku: Aussagen zu Fleisch, Milch und Krebsrisiko werden wissenschaftlich relativiert, während Tierwohlprobleme der Milchproduktion wie Dauerträchtigkeit, Kälbertrennung und Lebendtiertransporte als eigenständige Argumente benannt werden."
+     ]
+    },
+    {
+     "label": "Fleisch- und Milchkonsum in der Dokumentation \"What the Health\"",
+     "episode": "rtl-032",
+     "number": 32,
+     "title": "Elos, eckige Hühner & blutrünstige Nutrias",
+     "start": "0:56:15",
+     "end": "1:00:51",
+     "weight": "side",
+     "kind": "news",
+     "summaries": [
+      "Rütter empfiehlt eine Netflix-Doku über Fleisch- und Milchkonsum und dessen Gesundheitsfolgen, Adick ordnet die methodischen Schwächen solcher Ernährungsstudien ein."
+     ]
+    },
+    {
+     "label": "Vom Fleischesser zum Vegetarier",
      "episode": "rtl-011",
      "number": 11,
      "title": "Abhaken & Aufräumen",
-     "start": "0:25:42",
-     "end": "0:30:20",
+     "start": "0:39:45",
+     "end": "0:43:03",
      "weight": "main",
-     "kind": "anecdote",
+     "kind": "discussion",
      "summaries": [
-      "Martin erzählt, wie seine junge Jagdhündin Mina ein startendes ferngesteuertes Modellflugzeug ansprang und zerstörte, und erklärt es mit dem Reiz durch schnelle Bewegung sowie fehlendem Training in dieser Phase."
+      "Martin schildert, wie der Dreh im Milchviehbetrieb den Anstoß gab, zunächst drei Monate und inzwischen dreieinhalb Jahre auf Fleisch zu verzichten, ohne andere missionieren zu wollen."
      ]
     },
     {
-     "label": "Training bei Ausbüxen und Jagdverhalten",
-     "episode": "rtl-008",
+     "label": "Debatte um Veganismus und Reflexion",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "1:08:48",
+     "end": "1:12:15",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Beide plädieren für Dialog statt Missionieren, kritisieren militante und elitäre Auftritte mancher Veganer und halten schon eine bewusste Reduktion des Fleischkonsums für einen Gewinn."
+     ]
+    },
+    {
+     "label": "Fleischpreise, Ernährungssicherheit und Tierwohl",
+     "episode": "mina-008",
      "number": 8,
-     "title": "Böse Hunde, gute Hunde",
-     "start": "0:24:06",
-     "end": "0:27:06",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Fallgeschichte eines Hundes, der aus Jagdtrieb ausbüxte, mit Apportiertraining an der Schleppleine vor der Haustür und einem misslungenen Trainingsschritt."
-     ]
-    },
-    {
-     "label": "Jagdverhalten, Wildkontakt und Rückruf",
-     "episode": "rtl-003",
-     "number": 3,
-     "title": "Spielverderber, Drogen und der Klimawandel",
-     "start": "0:33:29",
-     "end": "0:36:00",
+     "title": "Von großer Politik und ziemlich nackten Hunden",
+     "start": "0:26:26",
+     "end": "0:29:36",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Anhand von Begegnungen mit Enten, Rothirschen und Hasen wird erörtert, wann Hetzen problematisch ist und wie wichtig ein zuverlässiger Pfiff zum Abrufen ist."
+      "Das Argument der Ernährungssicherheit gegen mehr Tierwohl wird zurückgewiesen; höhere Fleischpreise und ein geringerer Konsum werden als notwendige Konsequenz beschrieben."
      ]
     },
     {
-     "label": "Abbruch von Jagdverhalten an der Schleppleine",
-     "episode": "mina-013",
-     "number": 13,
-     "title": "Meeresungeheuer, Horrorwölfe und blinde Dackel",
-     "start": "0:18:27",
-     "end": "0:25:15",
-     "weight": "main",
-     "kind": "discussion",
+     "label": "Was sich beim Verzicht auf tierische Lebensmittel verändert",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:28:14",
+     "end": "0:29:55",
+     "weight": "side",
+     "kind": "expert",
      "summaries": [
-      "Analyse eines Videos, in dem Trudi an der Schleppleine zu Enten zieht und auf Sitz reagiert: frühzeitiges Eingreifen vor dem Erregungsaufbau, keine Sanktion und eine dynamische Belohnung in die Gegenrichtung statt nur Futter aus der Hand."
+      "Karim und Martin erzählen, wie Erinnerungen an den Geschmack von Fleisch oder Käse geblieben sind und sich ihre Entscheidung beim Essen trotzdem verändert hat."
      ]
     }
    ],
@@ -17738,197 +17994,6 @@
     }
    ],
    "episodeCount": 14
-  },
-  {
-   "id": "fleischkonsum",
-   "label": "Fleischkonsum und Fleischverzicht",
-   "category": "Tierschutz & Ethik",
-   "description": "Wie selbstverständlich täglicher Fleischkonsum geworden ist, was Ernährungsempfehlungen dazu sagen und warum weniger oder kein Fleisch zu essen gelebter Tierschutz ist.",
-   "entries": [
-    {
-     "label": "Ernährung als Tierschutz",
-     "episode": "rtl-240",
-     "number": 240,
-     "title": "Weniger Tierschutz für Versuchstiere?",
-     "start": "0:12:52",
-     "end": "0:15:31",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Diskussion darüber, dass Tierschutz beim Essen beginnt, dass schon weniger tierische Produkte helfen und dass Haltungsstufen beim Einkauf beachtet werden sollten."
-     ]
-    },
-    {
-     "label": "Tierschutz, Ernährung und kulturelle Bräuche",
-     "episode": "rtl-231",
-     "number": 231,
-     "title": "Ragebait, Qualzucht & Elch Erwin",
-     "start": "0:59:59",
-     "end": "1:04:11",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Anhand einer Begegnung auf Mallorca diskutiert Rütter Glaubwürdigkeit im Tierschutz zwischen Aufklärungsarbeit und eigenem Fleischkonsum, kritisiert Stierkampf, Schliefanlagen und deutsche Nutztierhaltung und plädiert für Aufklärung ohne Überheblichkeit."
-     ]
-    },
-    {
-     "label": "Fleischkonsum, Politik und gesellschaftlicher Wandel",
-     "episode": "rtl-226",
-     "number": 226,
-     "title": "Der große Leberwursttest",
-     "start": "0:29:11",
-     "end": "0:30:40",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Diskussion über wachsendes Angebot veganer Produkte, politische Zurückhaltung beim Thema Fleisch und Bereitschaft vieler Menschen, höhere Preise für Fleisch zu zahlen."
-     ]
-    },
-    {
-     "label": "Selbstschlachtung und Weg zum Vegetarier",
-     "episode": "rtl-148",
-     "number": 148,
-     "title": "Wald & Jagd (mit Peter Wohlleben)",
-     "start": "1:18:37",
-     "end": "1:22:16",
-     "weight": "main",
-     "kind": "expert",
-     "summaries": [
-      "Wohlleben erzählt vom eigenen Schlachten von Kaninchen und Ziegen, vom Vertrauen der Tiere und wie Stresshormone Fleischqualität und Geruch verändern."
-     ]
-    },
-    {
-     "label": "Fleischkonsum und Wegsehen der Gesellschaft",
-     "episode": "rtl-143",
-     "number": 143,
-     "title": "Tierleid in der Nutztierhaltung - warum tut sich nichts?",
-     "start": "0:09:19",
-     "end": "0:12:31",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Diskutiert wird, wie der tägliche Fleischkonsum normal wurde und warum Menschen die Haltungsbedingungen verdrängen, obwohl sie sie bei direkter Anschauung ablehnen würden."
-     ]
-    },
-    {
-     "label": "Empfehlungen zum Fleischkonsum und die Debatte ums „Fleischverbot“",
-     "episode": "rtl-119",
-     "number": 119,
-     "title": "Bekiffte Schwäne, Hitzekollaps & „Fleischverbot\"",
-     "start": "0:15:20",
-     "end": "0:18:36",
-     "weight": "main",
-     "kind": "news",
-     "summaries": [
-      "Katharina berichtet aus eigener Recherche, dass die Deutsche Gesellschaft für Ernährung ihre Fleischempfehlung gar nicht auf 10 Gramm pro Tag gesenkt hat, und diskutiert, wie die Falschmeldung politisch instrumentalisiert wird."
-     ]
-    },
-    {
-     "label": "Fleischprodukte bei Veranstaltungen",
-     "episode": "rtl-106",
-     "number": 106,
-     "title": "Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking",
-     "start": "0:10:14",
-     "end": "0:11:24",
-     "weight": "side",
-     "kind": "listener_question",
-     "summaries": [
-      "Eine Hörerin kritisiert das Wurstangebot im Hallen-Catering, worauf Martin Rütter erklärt, dass er auf die verpachteten Catering-Angebote keinen Einfluss hat."
-     ]
-    },
-    {
-     "label": "Fleischverzicht aus Tierschutzgründen",
-     "episode": "rtl-092",
-     "number": 92,
-     "title": "Erfolg gegen den illegalen Welpenhandel!",
-     "start": "0:53:22",
-     "end": "0:56:11",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Rütter erklärt seinen Fleischverzicht als moralische Tierschutzentscheidung, testet Ersatzprodukte und schildert eine Kampagnenidee, die die Absurdität der Fleischgewinnung durch verstümmelte, weiterlebende Tiere zeigen soll."
-     ]
-    },
-    {
-     "label": "Fleischkonsum und kulturelle Tabus beim Tieressen",
-     "episode": "rtl-044",
-     "number": 44,
-     "title": "Geteiltes Sorgerecht für Tiere, falsches Mäusegulasch & Zwangspause für Polizeihunde",
-     "start": "0:49:12",
-     "end": "0:52:14",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Anhand einer Scherz-Konservendose mit Mäusegulasch besprechen die beiden, warum das Essen von Maus oder Hund als verwerflich gilt, Schwein und Salami aber normal sind."
-     ]
-    },
-    {
-     "label": "Tierische Lebensmittel, Gesundheit und Tierwohl",
-     "episode": "rtl-035",
-     "number": 35,
-     "title": "Hundeführerschein, Volkskrankheit Sophomanie & Seifenblasen aus Speck",
-     "start": "0:10:35",
-     "end": "0:16:15",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Kritische Einordnung einer Ernährungsdoku: Aussagen zu Fleisch, Milch und Krebsrisiko werden wissenschaftlich relativiert, während Tierwohlprobleme der Milchproduktion wie Dauerträchtigkeit, Kälbertrennung und Lebendtiertransporte als eigenständige Argumente benannt werden."
-     ]
-    },
-    {
-     "label": "Fleisch- und Milchkonsum in der Dokumentation \"What the Health\"",
-     "episode": "rtl-032",
-     "number": 32,
-     "title": "Elos, eckige Hühner & blutrünstige Nutrias",
-     "start": "0:56:15",
-     "end": "1:00:51",
-     "weight": "side",
-     "kind": "news",
-     "summaries": [
-      "Rütter empfiehlt eine Netflix-Doku über Fleisch- und Milchkonsum und dessen Gesundheitsfolgen, Adick ordnet die methodischen Schwächen solcher Ernährungsstudien ein."
-     ]
-    },
-    {
-     "label": "Vom Fleischesser zum Vegetarier",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "0:39:45",
-     "end": "0:43:03",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Martin schildert, wie der Dreh im Milchviehbetrieb den Anstoß gab, zunächst drei Monate und inzwischen dreieinhalb Jahre auf Fleisch zu verzichten, ohne andere missionieren zu wollen."
-     ]
-    },
-    {
-     "label": "Debatte um Veganismus und Reflexion",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "1:08:48",
-     "end": "1:12:15",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Beide plädieren für Dialog statt Missionieren, kritisieren militante und elitäre Auftritte mancher Veganer und halten schon eine bewusste Reduktion des Fleischkonsums für einen Gewinn."
-     ]
-    },
-    {
-     "label": "Fleischpreise, Ernährungssicherheit und Tierwohl",
-     "episode": "mina-008",
-     "number": 8,
-     "title": "Von großer Politik und ziemlich nackten Hunden",
-     "start": "0:26:26",
-     "end": "0:29:36",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Das Argument der Ernährungssicherheit gegen mehr Tierwohl wird zurückgewiesen; höhere Fleischpreise und ein geringerer Konsum werden als notwendige Konsequenz beschrieben."
-     ]
-    }
-   ],
-   "episodeCount": 13
   },
   {
    "id": "kupieren",
@@ -19053,6 +19118,171 @@
    "episodeCount": 12
   },
   {
+   "id": "hundebegegnungen",
+   "label": "Hundebegegnungen",
+   "category": "Verhalten & Kommunikation",
+   "description": "Wie man sich bei Begegnungen mit fremden oder aufdringlichen Hunden verhält und seinen eigenen Hund schützt.",
+   "entries": [
+    {
+     "label": "Eingreifen bei unangenehmen Hundebegegnungen",
+     "episode": "rtl-237",
+     "number": 237,
+     "title": "Der Pudelschreck von Italien",
+     "start": "0:24:16",
+     "end": "0:28:31",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Anlass einer aufdringlichen Hundebegegnung in Italien: Martin erklärt, dass Hunde Schutz durch den Menschen brauchen und empfiehlt eine Moxon-Leine, um fremde Hunde deeskalierend aus der Situation zu führen."
+     ]
+    },
+    {
+     "label": "Hundebegegnungen und Rücksicht unter Haltern",
+     "episode": "rtl-150",
+     "number": 150,
+     "title": "Eine Laune der Natur",
+     "start": "0:01:53",
+     "end": "0:07:49",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Zuschrift einer Halterin eines Tierschutz-Malinois-Mischlings über einen unangeleinten Fremdhund; Martin Rütter appelliert, vor Begegnungen zu kommunizieren, Hunde anzuleinen und Halter schwieriger Hunde zu unterstützen."
+     ]
+    },
+    {
+     "label": "Aufreitender Rüde und Konflikt bei Hundebegegnung",
+     "episode": "rtl-149",
+     "number": 149,
+     "title": "Sexmonster, Filmtiere & Schildkröten-Urteil",
+     "start": "0:53:46",
+     "end": "0:58:29",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Martin schildert eine Begegnung mit einem stark sexuell motivierten, unkontrollierten Rüden, das deutliche Abwehrverhalten seiner Hündin Emma, deren Trainingsfortschritt sowie den Streit mit der uneinsichtigen Halterin und den Hinweis auf Kastration."
+     ]
+    },
+    {
+     "label": "Unverträglichkeit unter Dalmatinern und frühe Sozialisierung",
+     "episode": "rtl-105",
+     "number": 105,
+     "title": "Geiselnahme, skurrile Wildtiere & 1,5 Grad wärmer",
+     "start": "1:06:11",
+     "end": "1:07:19",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Rütter schildert gehäufte Unverträglichkeiten bei Dalmatinern gegenüber Artgenossen und empfiehlt frühe Sozialisierung sowie konsequentes Unterbinden von Rüpeleien."
+     ]
+    },
+    {
+     "label": "Aufdringlicher Hund beim Spaziergang",
+     "episode": "rtl-093",
+     "number": 93,
+     "title": "Ebay, Aquadom & Frohe Weihnachten",
+     "start": "0:00:37",
+     "end": "0:01:34",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Katharina berichtet von einem fremden, aufdringlich schnüffelnden Kleinhund, der nicht abrufbar war, und wie sie versuchte, sich körperlich dazwischen zu stellen."
+     ]
+    },
+    {
+     "label": "Begegnungen mit Hundegruppen",
+     "episode": "rtl-085",
+     "number": 85,
+     "title": "Suppenattacke, Rudelbegegnung & 1 eiliger Aufruf!!",
+     "start": "0:33:47",
+     "end": "0:41:22",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Unterschied zwischen Rudel und Aggregation, warum lose Hundegruppen dynamischer und stressiger für den angeleinten Hund sind, und praktische Strategien wie Tempo rausnehmen, Anleinen, Moxon-Leine oder Ablenkung mit Futter."
+     ]
+    },
+    {
+     "label": "Fremde Hunde begrüßen und anfassen",
+     "episode": "rtl-083",
+     "number": 83,
+     "title": "Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten",
+     "start": "1:15:01",
+     "end": "1:15:37",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Katharina Adick beobachtet, dass spontane Kontakte zu fremden Hunden heute seltener sind, weil Halter Begegnungen bewusster vermeiden."
+     ]
+    },
+    {
+     "label": "Verhalten bei fremdem, herannahendem Hund",
+     "episode": "rtl-029",
+     "number": 29,
+     "title": "Ein Charthit, ein Hundetrockenzelt und ein Tipp, der Leben rettet",
+     "start": "0:48:14",
+     "end": "0:56:33",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Antwort auf eine Hörerfrage: Dynamik herausnehmen, stehen bleiben, direkten Blickkontakt meiden, seitlich wegdrehen und ruhig rückwärts gehen statt Weglaufen oder gespieltes Selbstbewusstsein."
+     ]
+    },
+    {
+     "label": "Rücksichtsloses Verhalten bei Hundebegegnungen",
+     "episode": "rtl-019",
+     "number": 19,
+     "title": "Handgemenge auf der Hundewiese, Ursachen für Aggression & Training mit einem misshandelten Hund",
+     "start": "0:19:30",
+     "end": "0:21:46",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Kritik daran, dass Halter mit freilaufenden Hunden absichtlich dicht an angeleinte, unsichere Hunde herangehen, obwohl die Leine ein klares Signal für den Wunsch nach Distanz ist."
+     ]
+    },
+    {
+     "label": "Unerwünschte Hundebegegnungen und Deckanfragen",
+     "episode": "rtl-012",
+     "number": 12,
+     "title": "Die ganze Wahrheit",
+     "start": "0:50:30",
+     "end": "0:53:05",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Marleen berichtet von einer engen Begegnung, bei der ihre junge Hündin einen Rüden bedrängte und der Halter spontan eine Verpaarung vorschlug; nebenbei wird die Geschlechtsreife von Welpen thematisiert."
+     ]
+    },
+    {
+     "label": "„Das regeln die untereinander“ – Hundebegegnungen",
+     "episode": "rtl-009",
+     "number": 9,
+     "title": "Verquerdenker, Hundepubertät & eine bittere Niederlage",
+     "start": "0:47:28",
+     "end": "0:52:05",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Kritik am Satz, Hunde würden Konflikte selbst regeln: ohne Rudelverband gibt es nichts zu regeln, Mobbing führt zu defensiver und später offensiver Aggression, Halter sollten Hunde abrufen, anleinen und sich kurz absprechen."
+     ]
+    },
+    {
+     "label": "Den Hund bei Begegnungen auf der abgewandten Seite führen",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:13:13",
+     "end": "0:13:56",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Martin erklärt, warum er das Gehen auf beiden Seiten übt und sich bei einer Begegnung zwischen den eigenen und den entgegenkommenden Hund stellt."
+     ]
+    }
+   ],
+   "episodeCount": 12
+  },
+  {
    "id": "modehunde",
    "label": "Modehunde",
    "category": "Zucht & Rassen",
@@ -19490,6 +19720,174 @@
    "episodeCount": 12
   },
   {
+   "id": "vegane-hundeernaehrung",
+   "label": "Vegane Hundeernährung",
+   "category": "Ernährung",
+   "description": "Ob und wie Hunde mit pflanzenbasiertem Futter bedarfsgerecht ernährt werden können und was Studien dazu zeigen.",
+   "entries": [
+    {
+     "label": "Veganes Hundefutter",
+     "episode": "rtl-228",
+     "number": 228,
+     "title": "Verona, Veggiefutter & Vorsorge",
+     "start": "0:12:36",
+     "end": "0:16:24",
+     "weight": "main",
+     "kind": "news",
+     "summaries": [
+      "Eine neue Studie der Uni Nottingham vergleicht veganes und fleischhaltiges Hundefutter: Die Nährstoffversorgung ist ähnlich, bei pflanzenbasiertem Futter fehlen häufiger Jod und B-Vitamine, die aber zugesetzt werden können."
+     ]
+    },
+    {
+     "label": "Vegane Hundeernährung",
+     "episode": "rtl-217",
+     "number": 217,
+     "title": "30 Jahre Martin Rütter Hundetraining",
+     "start": "1:17:20",
+     "end": "1:17:45",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Martin Rütter berichtet, wie er vegane Hundeernährung öffentlich verspottete und nach einem Hinweis einer Universität seine Einschätzung revidierte."
+     ]
+    },
+    {
+     "label": "Vegane Ernährung beim Hund",
+     "episode": "rtl-210",
+     "number": 210,
+     "title": "Mut & Zweifel",
+     "start": "1:04:31",
+     "end": "1:04:45",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Martin Rütter erklärt, dass er seine frühere Ablehnung veganer Hundeernährung revidiert hat, weil sie wissenschaftlich betrachtet umsetzbar ist."
+     ]
+    },
+    {
+     "label": "Entwicklung eines veganen Nassfutters",
+     "episode": "rtl-169",
+     "number": 169,
+     "title": "Wichtige Updates",
+     "start": "0:54:20",
+     "end": "0:59:07",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Bericht über Akzeptanztests eines veganen Nassfutters mit über hundert Hunden, geplante Langzeitbeobachtung von Kot, Fell und Augen sowie die Erklärung, dass Zusatzstoffe nötig sind, um ein Alleinfutter bedarfsgerecht zu machen.",
+      "Diskussion über den moralischen Konflikt, dass die Haltung geliebter Hunde den Tod anderer Tiere zur Folge hat, und über fleischfreie Alternativen als zusätzliche Option."
+     ]
+    },
+    {
+     "label": "Veganes Hundefutter: Entwicklung und Akzeptanz",
+     "episode": "rtl-147",
+     "number": 147,
+     "title": "Braunes Rauschen & veganes Futter",
+     "start": "0:34:49",
+     "end": "0:39:18",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Martin Rütter erzählt von seiner geänderten Haltung zur veganen Hundeernährung und von ersten Tests eines vollwertigen veganen Nassfutters, inklusive Beobachtungen zu Akzeptanz und Kotqualität."
+     ]
+    },
+    {
+     "label": "Studie zu veganer Hundeernährung",
+     "episode": "rtl-058",
+     "number": 58,
+     "title": "Religionskriege bei Facebook, vegane Hunde und kleine Ritter",
+     "start": "0:31:39",
+     "end": "0:49:44",
+     "weight": "main",
+     "kind": "news",
+     "summaries": [
+      "Vorstellung einer Studie mit über 2500 Hundehaltern, die konventionelles Futter, Rohfütterung und vegane Ernährung vergleicht und veganer Ernährung die besten Gesundheitswerte zuschreibt.",
+      "Martin Rütter revidiert seine frühere Ablehnung veganer Hundeernährung und diskutiert Gebiss und Verdauung des Hundes, Massentierhaltung als moralisches Problem, Futterqualität, Insektenprotein und die Bedeutung von Fressfreude.",
+      "Diskussion darüber, ob das Wohl des eigenen Hundes über das Leid von Nutztieren gestellt werden darf, welche natürlichen Verhaltensweisen Hunden ohnehin genommen werden und wie ein gutes Ersatzfutter beschaffen sein müsste."
+     ]
+    },
+    {
+     "label": "Vegane Hundeernährung",
+     "episode": "rtl-051",
+     "number": 51,
+     "title": "Wenn Nachrichten Angst machen",
+     "start": "0:49:21",
+     "end": "0:52:00",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Rütter revidiert seine Ablehnung veganer Hundeernährung mit Verweis auf Studien der TiHo Hannover, warnt vor Eigenregie und testet vegane Snacks sowie Insektenfutter."
+     ]
+    },
+    {
+     "label": "Vegane Ernährung von Hunden",
+     "episode": "rtl-040",
+     "number": 40,
+     "title": "Die vergessenen Hühner",
+     "start": "0:48:16",
+     "end": "0:49:03",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Laut Tierärztlicher Hochschule Hannover ist vegane Hundeernährung mit großem Aufwand mangelfrei möglich; Einwand, dass Hunde das Fleischerlebnis psychisch brauchen."
+     ]
+    },
+    {
+     "label": "Vegane Hundeernährung",
+     "episode": "rtl-033",
+     "number": 33,
+     "title": "Kastrieren oder nicht?",
+     "start": "0:00:41",
+     "end": "0:01:08",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Martin Rütter berichtet über die große Hörerreaktion auf seine Bitte um Informationen zur veganen Ernährung."
+     ]
+    },
+    {
+     "label": "Fleischbedarf für Hundefutter",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "0:51:46",
+     "end": "0:52:32",
+     "weight": "side",
+     "kind": "news",
+     "summaries": [
+      "Ein Schweinehalter fragt in einer Videobotschaft, wie viele Tiere für die Ernährung von Millionen Hunden gehalten werden und wie Rütter zu veganer Hundeernährung steht."
+     ]
+    },
+    {
+     "label": "Vegane Hundeernährung und Futterakzeptanz",
+     "episode": "mina-010",
+     "number": 10,
+     "title": "Überwundener Sigmatismus und Nackenprobleme",
+     "start": "0:59:57",
+     "end": "1:03:24",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Martin erläutert, dass vegane Hundeernährung wissenschaftlich als möglich gilt, wie schwer ein solches Produkt im Markt durchzusetzen ist und wie Akzeptanztests mit verschiedenen Futterchargen ablaufen."
+     ]
+    },
+    {
+     "label": "Vegane Fütterung bei Hunden und Katzen als Recherchethema",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:26:50",
+     "end": "0:27:45",
+     "weight": "side",
+     "kind": "expert",
+     "summaries": [
+      "Karim vergleicht seine Recherchen zur veganen Ernährung von Hunden und Katzen und beschreibt, wo ihm bei Katzen belastbare Erkenntnisse fehlten."
+     ]
+    }
+   ],
+   "episodeCount": 12
+  },
+  {
    "id": "angsthunde",
    "label": "Angsthunde",
    "category": "Verhalten & Kommunikation",
@@ -19854,158 +20252,6 @@
      "kind": "discussion",
      "summaries": [
       "Anhand einer Dokumentation wird beschrieben, wie ein Assistenzhund ein epilepsiekrankes Mädchen begleitet, warum Geschwister keine enge Bindung aufbauen sollen und wie ein geflohener Syrer seinen Husky nach Deutschland holt."
-     ]
-    }
-   ],
-   "episodeCount": 11
-  },
-  {
-   "id": "hundebegegnungen",
-   "label": "Hundebegegnungen",
-   "category": "Verhalten & Kommunikation",
-   "description": "Wie man sich bei Begegnungen mit fremden oder aufdringlichen Hunden verhält und seinen eigenen Hund schützt.",
-   "entries": [
-    {
-     "label": "Eingreifen bei unangenehmen Hundebegegnungen",
-     "episode": "rtl-237",
-     "number": 237,
-     "title": "Der Pudelschreck von Italien",
-     "start": "0:24:16",
-     "end": "0:28:31",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Anlass einer aufdringlichen Hundebegegnung in Italien: Martin erklärt, dass Hunde Schutz durch den Menschen brauchen und empfiehlt eine Moxon-Leine, um fremde Hunde deeskalierend aus der Situation zu führen."
-     ]
-    },
-    {
-     "label": "Hundebegegnungen und Rücksicht unter Haltern",
-     "episode": "rtl-150",
-     "number": 150,
-     "title": "Eine Laune der Natur",
-     "start": "0:01:53",
-     "end": "0:07:49",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Zuschrift einer Halterin eines Tierschutz-Malinois-Mischlings über einen unangeleinten Fremdhund; Martin Rütter appelliert, vor Begegnungen zu kommunizieren, Hunde anzuleinen und Halter schwieriger Hunde zu unterstützen."
-     ]
-    },
-    {
-     "label": "Aufreitender Rüde und Konflikt bei Hundebegegnung",
-     "episode": "rtl-149",
-     "number": 149,
-     "title": "Sexmonster, Filmtiere & Schildkröten-Urteil",
-     "start": "0:53:46",
-     "end": "0:58:29",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Martin schildert eine Begegnung mit einem stark sexuell motivierten, unkontrollierten Rüden, das deutliche Abwehrverhalten seiner Hündin Emma, deren Trainingsfortschritt sowie den Streit mit der uneinsichtigen Halterin und den Hinweis auf Kastration."
-     ]
-    },
-    {
-     "label": "Unverträglichkeit unter Dalmatinern und frühe Sozialisierung",
-     "episode": "rtl-105",
-     "number": 105,
-     "title": "Geiselnahme, skurrile Wildtiere & 1,5 Grad wärmer",
-     "start": "1:06:11",
-     "end": "1:07:19",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Rütter schildert gehäufte Unverträglichkeiten bei Dalmatinern gegenüber Artgenossen und empfiehlt frühe Sozialisierung sowie konsequentes Unterbinden von Rüpeleien."
-     ]
-    },
-    {
-     "label": "Aufdringlicher Hund beim Spaziergang",
-     "episode": "rtl-093",
-     "number": 93,
-     "title": "Ebay, Aquadom & Frohe Weihnachten",
-     "start": "0:00:37",
-     "end": "0:01:34",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Katharina berichtet von einem fremden, aufdringlich schnüffelnden Kleinhund, der nicht abrufbar war, und wie sie versuchte, sich körperlich dazwischen zu stellen."
-     ]
-    },
-    {
-     "label": "Begegnungen mit Hundegruppen",
-     "episode": "rtl-085",
-     "number": 85,
-     "title": "Suppenattacke, Rudelbegegnung & 1 eiliger Aufruf!!",
-     "start": "0:33:47",
-     "end": "0:41:22",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Unterschied zwischen Rudel und Aggregation, warum lose Hundegruppen dynamischer und stressiger für den angeleinten Hund sind, und praktische Strategien wie Tempo rausnehmen, Anleinen, Moxon-Leine oder Ablenkung mit Futter."
-     ]
-    },
-    {
-     "label": "Fremde Hunde begrüßen und anfassen",
-     "episode": "rtl-083",
-     "number": 83,
-     "title": "Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten",
-     "start": "1:15:01",
-     "end": "1:15:37",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Katharina Adick beobachtet, dass spontane Kontakte zu fremden Hunden heute seltener sind, weil Halter Begegnungen bewusster vermeiden."
-     ]
-    },
-    {
-     "label": "Verhalten bei fremdem, herannahendem Hund",
-     "episode": "rtl-029",
-     "number": 29,
-     "title": "Ein Charthit, ein Hundetrockenzelt und ein Tipp, der Leben rettet",
-     "start": "0:48:14",
-     "end": "0:56:33",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Antwort auf eine Hörerfrage: Dynamik herausnehmen, stehen bleiben, direkten Blickkontakt meiden, seitlich wegdrehen und ruhig rückwärts gehen statt Weglaufen oder gespieltes Selbstbewusstsein."
-     ]
-    },
-    {
-     "label": "Rücksichtsloses Verhalten bei Hundebegegnungen",
-     "episode": "rtl-019",
-     "number": 19,
-     "title": "Handgemenge auf der Hundewiese, Ursachen für Aggression & Training mit einem misshandelten Hund",
-     "start": "0:19:30",
-     "end": "0:21:46",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Kritik daran, dass Halter mit freilaufenden Hunden absichtlich dicht an angeleinte, unsichere Hunde herangehen, obwohl die Leine ein klares Signal für den Wunsch nach Distanz ist."
-     ]
-    },
-    {
-     "label": "Unerwünschte Hundebegegnungen und Deckanfragen",
-     "episode": "rtl-012",
-     "number": 12,
-     "title": "Die ganze Wahrheit",
-     "start": "0:50:30",
-     "end": "0:53:05",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Marleen berichtet von einer engen Begegnung, bei der ihre junge Hündin einen Rüden bedrängte und der Halter spontan eine Verpaarung vorschlug; nebenbei wird die Geschlechtsreife von Welpen thematisiert."
-     ]
-    },
-    {
-     "label": "„Das regeln die untereinander“ – Hundebegegnungen",
-     "episode": "rtl-009",
-     "number": 9,
-     "title": "Verquerdenker, Hundepubertät & eine bittere Niederlage",
-     "start": "0:47:28",
-     "end": "0:52:05",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Kritik am Satz, Hunde würden Konflikte selbst regeln: ohne Rudelverband gibt es nichts zu regeln, Mobbing führt zu defensiver und später offensiver Aggression, Halter sollten Hunde abrufen, anleinen und sich kurz absprechen."
      ]
     }
    ],
@@ -20397,155 +20643,166 @@
    "episodeCount": 11
   },
   {
-   "id": "vegane-hundeernaehrung",
-   "label": "Vegane Hundeernährung",
-   "category": "Ernährung",
-   "description": "Ob und wie Hunde mit pflanzenbasiertem Futter bedarfsgerecht ernährt werden können und was Studien dazu zeigen.",
+   "id": "territorialverhalten",
+   "label": "Territorialverhalten",
+   "category": "Verhalten & Kommunikation",
+   "description": "Wie Hunde ihr Revier verteidigen, woran man territoriales Drohen erkennt und wie man es im Training kontrolliert.",
    "entries": [
     {
-     "label": "Veganes Hundefutter",
-     "episode": "rtl-228",
-     "number": 228,
-     "title": "Verona, Veggiefutter & Vorsorge",
-     "start": "0:12:36",
-     "end": "0:16:24",
-     "weight": "main",
-     "kind": "news",
-     "summaries": [
-      "Eine neue Studie der Uni Nottingham vergleicht veganes und fleischhaltiges Hundefutter: Die Nährstoffversorgung ist ähnlich, bei pflanzenbasiertem Futter fehlen häufiger Jod und B-Vitamine, die aber zugesetzt werden können."
-     ]
-    },
-    {
-     "label": "Vegane Hundeernährung",
-     "episode": "rtl-217",
-     "number": 217,
-     "title": "30 Jahre Martin Rütter Hundetraining",
-     "start": "1:17:20",
-     "end": "1:17:45",
+     "label": "Wesen und Territorialität großer Molosser",
+     "episode": "rtl-236",
+     "number": 236,
+     "title": "Sternzeichen Bergziege",
+     "start": "0:20:47",
+     "end": "0:21:36",
      "weight": "side",
      "kind": "discussion",
      "summaries": [
-      "Martin Rütter berichtet, wie er vegane Hundeernährung öffentlich verspottete und nach einem Hinweis einer Universität seine Einschätzung revidierte."
+      "Mastiffs gelten als phlegmatisch und reizfest, können aber bei territorialem Verhalten kaum gehalten werden, weshalb Training auf Impulskontrolle statt Körperkraft setzen muss."
      ]
     },
     {
-     "label": "Vegane Ernährung beim Hund",
-     "episode": "rtl-210",
-     "number": 210,
-     "title": "Mut & Zweifel",
-     "start": "1:04:31",
-     "end": "1:04:45",
+     "label": "Territoriales Drohen bei Ridgeback & Co.",
+     "episode": "rtl-185",
+     "number": 185,
+     "title": "Genug ist genug",
+     "start": "0:31:57",
+     "end": "0:34:46",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Erklärt wird das rassetypische Anschleichen mit gesenktem Nasenrücken bei Rhodesian Ridgeback, Hovawart oder Schäferhund als territoriales Drohen und wie sich daraus über Jahre ernste Konflikte entwickeln können."
+     ]
+    },
+    {
+     "label": "Wachsamkeit und Jagdverhalten bei Luna",
+     "episode": "rtl-166",
+     "number": 166,
+     "title": "Zwingerclub",
+     "start": "0:25:37",
+     "end": "0:26:09",
      "weight": "side",
-     "kind": "discussion",
+     "kind": "anecdote",
      "summaries": [
-      "Martin Rütter erklärt, dass er seine frühere Ablehnung veganer Hundeernährung revidiert hat, weil sie wissenschaftlich betrachtet umsetzbar ist."
+      "Luna zeigt starke Wachsamkeit und Jagdpassion und meldet einen Traktor, der an untypischer Stelle fährt."
      ]
     },
     {
-     "label": "Entwicklung eines veganen Nassfutters",
-     "episode": "rtl-169",
-     "number": 169,
-     "title": "Wichtige Updates",
-     "start": "0:54:20",
-     "end": "0:59:07",
+     "label": "Territorialverhalten und Sozialisierung großer Wachhunde",
+     "episode": "rtl-111",
+     "number": 111,
+     "title": "\"Hundjes\", Schreckreiz & Italopop",
+     "start": "0:44:16",
+     "end": "0:48:42",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Bericht über Akzeptanztests eines veganen Nassfutters mit über hundert Hunden, geplante Langzeitbeobachtung von Kot, Fell und Augen sowie die Erklärung, dass Zusatzstoffe nötig sind, um ein Alleinfutter bedarfsgerecht zu machen.",
-      "Diskussion über den moralischen Konflikt, dass die Haltung geliebter Hunde den Tod anderer Tiere zur Folge hat, und über fleischfreie Alternativen als zusätzliche Option."
+      "Erläuterung, wie beim Leonberger durch freien Gartenzugang ein starkes Territorialverhalten entsteht, und welche frühe Sozialisierung mit fremden Menschen und Hunden nötig ist, um übermäßige Aggression zu vermeiden."
      ]
     },
     {
-     "label": "Veganes Hundefutter: Entwicklung und Akzeptanz",
-     "episode": "rtl-147",
-     "number": 147,
-     "title": "Braunes Rauschen & veganes Futter",
-     "start": "0:34:49",
-     "end": "0:39:18",
+     "label": "Wachsamkeit und Territorialverhalten beim Cane Corso",
+     "episode": "rtl-097",
+     "number": 97,
+     "title": "Blue Monday, warme Omas & Karnevalspferde",
+     "start": "0:17:48",
+     "end": "0:20:34",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Martin Rütter erzählt von seiner geänderten Haltung zur veganen Hundeernährung und von ersten Tests eines vollwertigen veganen Nassfutters, inklusive Beobachtungen zu Akzeptanz und Kotqualität."
+      "Erläutert wird, wie ausgeprägte Wachsamkeit und Territorialaggression beim Cane Corso zum Problem werden können, welche Rolle Zucht, Erziehung und Sozialisierung spielen und welche Krankheiten (HD, ED, Herz, Augen) typisch sind."
      ]
     },
     {
-     "label": "Studie zu veganer Hundeernährung",
-     "episode": "rtl-058",
-     "number": 58,
-     "title": "Religionskriege bei Facebook, vegane Hunde und kleine Ritter",
-     "start": "0:31:39",
-     "end": "0:49:44",
-     "weight": "main",
-     "kind": "news",
-     "summaries": [
-      "Vorstellung einer Studie mit über 2500 Hundehaltern, die konventionelles Futter, Rohfütterung und vegane Ernährung vergleicht und veganer Ernährung die besten Gesundheitswerte zuschreibt.",
-      "Martin Rütter revidiert seine frühere Ablehnung veganer Hundeernährung und diskutiert Gebiss und Verdauung des Hundes, Massentierhaltung als moralisches Problem, Futterqualität, Insektenprotein und die Bedeutung von Fressfreude.",
-      "Diskussion darüber, ob das Wohl des eigenen Hundes über das Leid von Nutztieren gestellt werden darf, welche natürlichen Verhaltensweisen Hunden ohnehin genommen werden und wie ein gutes Ersatzfutter beschaffen sein müsste."
-     ]
-    },
-    {
-     "label": "Vegane Hundeernährung",
-     "episode": "rtl-051",
-     "number": 51,
-     "title": "Wenn Nachrichten Angst machen",
-     "start": "0:49:21",
-     "end": "0:52:00",
+     "label": "Sensibilität, Wachsamkeit und Haltungsanforderungen des Ridgebacks",
+     "episode": "rtl-044",
+     "number": 44,
+     "title": "Geteiltes Sorgerecht für Tiere, falsches Mäusegulasch & Zwangspause für Polizeihunde",
+     "start": "0:56:42",
+     "end": "1:02:22",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Rütter revidiert seine Ablehnung veganer Hundeernährung mit Verweis auf Studien der TiHo Hannover, warnt vor Eigenregie und testet vegane Snacks sowie Insektenfutter."
+      "Rütter beschreibt den Ridgeback als sehr sensiblen, territorialen und wachsamen Hund ohne Unterwolle, der viel Hundeerfahrung, Konsequenz und Wetterschutz braucht.",
+      "Rütter erklärt am Beispiel junger Ridgebacks und Hovawarts, dass das nach vorn abgeduckte Anschleichen auf andere Hunde eine territoriale Drohung aus dem Jagdverhalten ist und früh beeinflusst werden muss."
      ]
     },
     {
-     "label": "Vegane Ernährung von Hunden",
-     "episode": "rtl-040",
-     "number": 40,
-     "title": "Die vergessenen Hühner",
-     "start": "0:48:16",
-     "end": "0:49:03",
+     "label": "Territoriale Aggression im Urlaub",
+     "episode": "rtl-031",
+     "number": 31,
+     "title": "Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst",
+     "start": "0:17:45",
+     "end": "0:19:18",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Laut Tierärztlicher Hochschule Hannover ist vegane Hundeernährung mit großem Aufwand mangelfrei möglich; Einwand, dass Hunde das Fleischerlebnis psychisch brauchen."
+      "Im Urlaub zeigt Alma wieder territoriale Tendenzen und geht Menschen an, die sich schnell durch die Wohnung bewegen – für Außenstehende wirkt das freundlich, ist aber Drohverhalten."
      ]
     },
     {
-     "label": "Vegane Hundeernährung",
-     "episode": "rtl-033",
-     "number": 33,
-     "title": "Kastrieren oder nicht?",
-     "start": "0:00:41",
-     "end": "0:01:08",
+     "label": "Mobile Territorialität und Rasseunterschiede",
+     "episode": "rtl-031",
+     "number": 31,
+     "title": "Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst",
+     "start": "0:20:25",
+     "end": "0:22:32",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Hunde beanspruchen Territorium auch unterwegs – vom Biergartentisch bis zum Hotelflur – wobei Hovawart, Leonberger oder Herdenschutzhunde deutlich stärker dazu neigen als Labrador oder Golden Retriever."
+     ]
+    },
+    {
+     "label": "Warum Hunde den Postboten anbellen",
+     "episode": "rtl-003",
+     "number": 3,
+     "title": "Spielverderber, Drogen und der Klimawandel",
+     "start": "0:16:02",
+     "end": "0:16:36",
      "weight": "side",
-     "kind": "discussion",
+     "kind": "anecdote",
      "summaries": [
-      "Martin Rütter berichtet über die große Hörerreaktion auf seine Bitte um Informationen zur veganen Ernährung."
+      "Erklärung, wie aus Territorialaggression gegenüber dem wiederkehrenden Postboten Frustrationsaggression werden kann."
      ]
     },
     {
-     "label": "Fleischbedarf für Hundefutter",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "0:51:46",
-     "end": "0:52:32",
+     "label": "Kontrollverhalten gegenüber Besuchern",
+     "episode": "rtl-001",
+     "number": 1,
+     "title": "Wie alles begann",
+     "start": "0:03:30",
+     "end": "0:04:25",
      "weight": "side",
-     "kind": "news",
+     "kind": "anecdote",
      "summaries": [
-      "Ein Schweinehalter fragt in einer Videobotschaft, wie viele Tiere für die Ernährung von Millionen Hunden gehalten werden und wie Rütter zu veganer Hundeernährung steht."
+      "Katharina Adick beschreibt, wie ihre Hündin aufstehende Gäste sofort mit der Nase kontrolliert, was als territoriales bzw. maßregelndes Verhalten gedeutet wird."
      ]
     },
     {
-     "label": "Vegane Hundeernährung und Futterakzeptanz",
-     "episode": "mina-010",
-     "number": 10,
-     "title": "Überwundener Sigmatismus und Nackenprobleme",
-     "start": "0:59:57",
-     "end": "1:03:24",
+     "label": "Territorialverhalten und Wachsamkeit",
+     "episode": "mina-001",
+     "number": 1,
+     "title": "Wir sind wieder da -  Tierisch Menschlich kehrt zurück!",
+     "start": "0:22:41",
+     "end": "0:24:32",
      "weight": "main",
      "kind": "discussion",
      "summaries": [
-      "Martin erläutert, dass vegane Hundeernährung wissenschaftlich als möglich gilt, wie schwer ein solches Produkt im Markt durchzusetzen ist und wie Akzeptanztests mit verschiedenen Futterchargen ablaufen."
+      "Wie sich territoriale Skepsis bei jungen Hunden zunächst unauffällig zeigt und erst mit der Reife zu vehementem Verhalten führen kann."
+     ]
+    },
+    {
+     "label": "Wenn der Begleithund Besucher kontrolliert",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "1:26:06",
+     "end": "1:30:08",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Martin erläutert am Beispiel des Kleinpudels, wie die Halterin den ersten Kontakt mit Besuchern übernehmen und ihren Hund erst danach zur Begrüßung dazuholen kann."
      ]
     }
    ],
@@ -22715,159 +22972,6 @@
    "episodeCount": 10
   },
   {
-   "id": "territorialverhalten",
-   "label": "Territorialverhalten",
-   "category": "Verhalten & Kommunikation",
-   "description": "Wie Hunde ihr Revier verteidigen, woran man territoriales Drohen erkennt und wie man es im Training kontrolliert.",
-   "entries": [
-    {
-     "label": "Wesen und Territorialität großer Molosser",
-     "episode": "rtl-236",
-     "number": 236,
-     "title": "Sternzeichen Bergziege",
-     "start": "0:20:47",
-     "end": "0:21:36",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Mastiffs gelten als phlegmatisch und reizfest, können aber bei territorialem Verhalten kaum gehalten werden, weshalb Training auf Impulskontrolle statt Körperkraft setzen muss."
-     ]
-    },
-    {
-     "label": "Territoriales Drohen bei Ridgeback & Co.",
-     "episode": "rtl-185",
-     "number": 185,
-     "title": "Genug ist genug",
-     "start": "0:31:57",
-     "end": "0:34:46",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Erklärt wird das rassetypische Anschleichen mit gesenktem Nasenrücken bei Rhodesian Ridgeback, Hovawart oder Schäferhund als territoriales Drohen und wie sich daraus über Jahre ernste Konflikte entwickeln können."
-     ]
-    },
-    {
-     "label": "Wachsamkeit und Jagdverhalten bei Luna",
-     "episode": "rtl-166",
-     "number": 166,
-     "title": "Zwingerclub",
-     "start": "0:25:37",
-     "end": "0:26:09",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Luna zeigt starke Wachsamkeit und Jagdpassion und meldet einen Traktor, der an untypischer Stelle fährt."
-     ]
-    },
-    {
-     "label": "Territorialverhalten und Sozialisierung großer Wachhunde",
-     "episode": "rtl-111",
-     "number": 111,
-     "title": "\"Hundjes\", Schreckreiz & Italopop",
-     "start": "0:44:16",
-     "end": "0:48:42",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Erläuterung, wie beim Leonberger durch freien Gartenzugang ein starkes Territorialverhalten entsteht, und welche frühe Sozialisierung mit fremden Menschen und Hunden nötig ist, um übermäßige Aggression zu vermeiden."
-     ]
-    },
-    {
-     "label": "Wachsamkeit und Territorialverhalten beim Cane Corso",
-     "episode": "rtl-097",
-     "number": 97,
-     "title": "Blue Monday, warme Omas & Karnevalspferde",
-     "start": "0:17:48",
-     "end": "0:20:34",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Erläutert wird, wie ausgeprägte Wachsamkeit und Territorialaggression beim Cane Corso zum Problem werden können, welche Rolle Zucht, Erziehung und Sozialisierung spielen und welche Krankheiten (HD, ED, Herz, Augen) typisch sind."
-     ]
-    },
-    {
-     "label": "Sensibilität, Wachsamkeit und Haltungsanforderungen des Ridgebacks",
-     "episode": "rtl-044",
-     "number": 44,
-     "title": "Geteiltes Sorgerecht für Tiere, falsches Mäusegulasch & Zwangspause für Polizeihunde",
-     "start": "0:56:42",
-     "end": "1:02:22",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Rütter beschreibt den Ridgeback als sehr sensiblen, territorialen und wachsamen Hund ohne Unterwolle, der viel Hundeerfahrung, Konsequenz und Wetterschutz braucht.",
-      "Rütter erklärt am Beispiel junger Ridgebacks und Hovawarts, dass das nach vorn abgeduckte Anschleichen auf andere Hunde eine territoriale Drohung aus dem Jagdverhalten ist und früh beeinflusst werden muss."
-     ]
-    },
-    {
-     "label": "Territoriale Aggression im Urlaub",
-     "episode": "rtl-031",
-     "number": 31,
-     "title": "Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst",
-     "start": "0:17:45",
-     "end": "0:19:18",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Im Urlaub zeigt Alma wieder territoriale Tendenzen und geht Menschen an, die sich schnell durch die Wohnung bewegen – für Außenstehende wirkt das freundlich, ist aber Drohverhalten."
-     ]
-    },
-    {
-     "label": "Mobile Territorialität und Rasseunterschiede",
-     "episode": "rtl-031",
-     "number": 31,
-     "title": "Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst",
-     "start": "0:20:25",
-     "end": "0:22:32",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Hunde beanspruchen Territorium auch unterwegs – vom Biergartentisch bis zum Hotelflur – wobei Hovawart, Leonberger oder Herdenschutzhunde deutlich stärker dazu neigen als Labrador oder Golden Retriever."
-     ]
-    },
-    {
-     "label": "Warum Hunde den Postboten anbellen",
-     "episode": "rtl-003",
-     "number": 3,
-     "title": "Spielverderber, Drogen und der Klimawandel",
-     "start": "0:16:02",
-     "end": "0:16:36",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Erklärung, wie aus Territorialaggression gegenüber dem wiederkehrenden Postboten Frustrationsaggression werden kann."
-     ]
-    },
-    {
-     "label": "Kontrollverhalten gegenüber Besuchern",
-     "episode": "rtl-001",
-     "number": 1,
-     "title": "Wie alles begann",
-     "start": "0:03:30",
-     "end": "0:04:25",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Katharina Adick beschreibt, wie ihre Hündin aufstehende Gäste sofort mit der Nase kontrolliert, was als territoriales bzw. maßregelndes Verhalten gedeutet wird."
-     ]
-    },
-    {
-     "label": "Territorialverhalten und Wachsamkeit",
-     "episode": "mina-001",
-     "number": 1,
-     "title": "Wir sind wieder da -  Tierisch Menschlich kehrt zurück!",
-     "start": "0:22:41",
-     "end": "0:24:32",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Wie sich territoriale Skepsis bei jungen Hunden zunächst unauffällig zeigt und erst mit der Reife zu vehementem Verhalten führen kann."
-     ]
-    }
-   ],
-   "episodeCount": 10
-  },
-  {
    "id": "tierhilfe-ukraine",
    "label": "Tierhilfe in Kriegsgebieten",
    "category": "Tierschutz & Ethik",
@@ -23895,6 +23999,132 @@
      "kind": "discussion",
      "summaries": [
       "In der Rubrik \"Dinge, die die Hundewelt nicht braucht\" wird ein Deko-Stein besprochen, mit dem Hundehaufen im Garten nur abgedeckt statt entfernt werden."
+     ]
+    }
+   ],
+   "episodeCount": 9
+  },
+  {
+   "id": "hundeschule",
+   "label": "Hundeschule und Trainerwahl",
+   "category": "Erziehung & Training",
+   "description": "Wie man eine passende Hundeschule und einen seriösen Trainer findet, der fachlich begründet arbeitet, ehrlich berät und Grenzen des Trainings benennt.",
+   "entries": [
+    {
+     "label": "Auswahl einer Hundeschule und Trainingsphilosophie",
+     "episode": "rtl-191",
+     "number": 191,
+     "title": "How to: Martin Rütter Hundetrainer:in",
+     "start": "0:23:21",
+     "end": "0:24:47",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Es geht darum, wie Larissa eine gute Hundeschule fand, welche Rolle die Trainingsphilosophie spielte und warum sie sich für ein etabliertes Netzwerk statt einer eigenen kleinen Schule entschied."
+     ]
+    },
+    {
+     "label": "Hundetraining als Vorsatz fürs neue Jahr",
+     "episode": "rtl-146",
+     "number": 146,
+     "title": "Jahresrückblick (mit Conny Sporrer)",
+     "start": "1:26:45",
+     "end": "1:27:11",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Conny Sporrer empfiehlt, den Jahresbeginn für Hundeschulbesuche zu nutzen, um die Lebensqualität von Mensch und Hund zu verbessern."
+     ]
+    },
+    {
+     "label": "Hundeschule und Training vor Ort",
+     "episode": "rtl-116",
+     "number": 116,
+     "title": "Martin startet Modelkarriere als „Curvy Best-Ager“",
+     "start": "1:11:03",
+     "end": "1:11:29",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Der Kontakt zum Gast entstand über den Hund Ben, der in einer Hundeschule des Rütter-Netzwerks trainiert wird."
+     ]
+    },
+    {
+     "label": "Wann man in die Hundeschule gehen sollte",
+     "episode": "rtl-094",
+     "number": 94,
+     "title": "Menschen, Biber, Emotionen",
+     "start": "1:16:49",
+     "end": "1:19:36",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Rütter plädiert dafür, nicht erst bei Problemen in die Hundeschule zu gehen, vergleicht das mit dem Führerschein und beschreibt Angebote wie Social Walks und Ferien mit Hund."
+     ]
+    },
+    {
+     "label": "Seriosität und Ehrlichkeit im Hundetraining",
+     "episode": "rtl-083",
+     "number": 83,
+     "title": "Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten",
+     "start": "0:27:05",
+     "end": "0:30:10",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Rütter erklärt, dass seriöse Trainer Probleme effizient lösen, Grenzen benennen und auch unangenehme Wahrheiten wie eine nötige Abgabe des Hundes aussprechen müssen."
+     ]
+    },
+    {
+     "label": "Fragwürdige Trainingsmethoden und Trainerqualität",
+     "episode": "rtl-061",
+     "number": 61,
+     "title": "Ein Helm für Chihuahuas, Kack-Typen & Mähroboter",
+     "start": "0:10:16",
+     "end": "0:11:55",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Kritik an einer Instagram-Hundetrainerin, die Rückruf allein über 'Liebe' erklärt und Impulskontrolle für unnatürlich hält."
+     ]
+    },
+    {
+     "label": "Grenzen des Trainings ehrlich benennen",
+     "episode": "rtl-031",
+     "number": 31,
+     "title": "Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst",
+     "start": "0:36:23",
+     "end": "0:37:09",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Martin betont, dass ein Trainer offen sagen muss, wenn ein Hund nur bis zu einem bestimmten Punkt entwickelt werden kann, statt Kunden jahrelang hinzuhalten."
+     ]
+    },
+    {
+     "label": "Hundetrainer und Trainernetzwerk",
+     "episode": "rtl-020",
+     "number": 20,
+     "title": "Popcornpfoten, Hirschlausfliege & Klickertraining für Kinder",
+     "start": "0:26:03",
+     "end": "0:28:43",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Über die Arbeit im Trainernetzwerk, Fortbildungen und warum die Persönlichkeit eines Trainers neben Fachwissen entscheidend für den Trainingserfolg ist."
+     ]
+    },
+    {
+     "label": "Wenn ein Trainerwechsel zur Gruppe passt",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "1:19:15",
+     "end": "1:21:06",
+     "weight": "side",
+     "kind": "listener_question",
+     "summaries": [
+      "Auf eine Publikumsfrage erzählt Martin, weshalb eine Trainingsgruppe lieber bei seiner Kollegin blieb und welche Rolle Vertrauen und die Bereitschaft zum Üben für den Erfolg spielen."
      ]
     }
    ],
@@ -26152,119 +26382,6 @@
    "episodeCount": 8
   },
   {
-   "id": "hundeschule",
-   "label": "Hundeschule und Trainerwahl",
-   "category": "Erziehung & Training",
-   "description": "Wie man eine passende Hundeschule und einen seriösen Trainer findet, der fachlich begründet arbeitet, ehrlich berät und Grenzen des Trainings benennt.",
-   "entries": [
-    {
-     "label": "Auswahl einer Hundeschule und Trainingsphilosophie",
-     "episode": "rtl-191",
-     "number": 191,
-     "title": "How to: Martin Rütter Hundetrainer:in",
-     "start": "0:23:21",
-     "end": "0:24:47",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Es geht darum, wie Larissa eine gute Hundeschule fand, welche Rolle die Trainingsphilosophie spielte und warum sie sich für ein etabliertes Netzwerk statt einer eigenen kleinen Schule entschied."
-     ]
-    },
-    {
-     "label": "Hundetraining als Vorsatz fürs neue Jahr",
-     "episode": "rtl-146",
-     "number": 146,
-     "title": "Jahresrückblick (mit Conny Sporrer)",
-     "start": "1:26:45",
-     "end": "1:27:11",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Conny Sporrer empfiehlt, den Jahresbeginn für Hundeschulbesuche zu nutzen, um die Lebensqualität von Mensch und Hund zu verbessern."
-     ]
-    },
-    {
-     "label": "Hundeschule und Training vor Ort",
-     "episode": "rtl-116",
-     "number": 116,
-     "title": "Martin startet Modelkarriere als „Curvy Best-Ager“",
-     "start": "1:11:03",
-     "end": "1:11:29",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Der Kontakt zum Gast entstand über den Hund Ben, der in einer Hundeschule des Rütter-Netzwerks trainiert wird."
-     ]
-    },
-    {
-     "label": "Wann man in die Hundeschule gehen sollte",
-     "episode": "rtl-094",
-     "number": 94,
-     "title": "Menschen, Biber, Emotionen",
-     "start": "1:16:49",
-     "end": "1:19:36",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Rütter plädiert dafür, nicht erst bei Problemen in die Hundeschule zu gehen, vergleicht das mit dem Führerschein und beschreibt Angebote wie Social Walks und Ferien mit Hund."
-     ]
-    },
-    {
-     "label": "Seriosität und Ehrlichkeit im Hundetraining",
-     "episode": "rtl-083",
-     "number": 83,
-     "title": "Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten",
-     "start": "0:27:05",
-     "end": "0:30:10",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Rütter erklärt, dass seriöse Trainer Probleme effizient lösen, Grenzen benennen und auch unangenehme Wahrheiten wie eine nötige Abgabe des Hundes aussprechen müssen."
-     ]
-    },
-    {
-     "label": "Fragwürdige Trainingsmethoden und Trainerqualität",
-     "episode": "rtl-061",
-     "number": 61,
-     "title": "Ein Helm für Chihuahuas, Kack-Typen & Mähroboter",
-     "start": "0:10:16",
-     "end": "0:11:55",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Kritik an einer Instagram-Hundetrainerin, die Rückruf allein über 'Liebe' erklärt und Impulskontrolle für unnatürlich hält."
-     ]
-    },
-    {
-     "label": "Grenzen des Trainings ehrlich benennen",
-     "episode": "rtl-031",
-     "number": 31,
-     "title": "Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst",
-     "start": "0:36:23",
-     "end": "0:37:09",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Martin betont, dass ein Trainer offen sagen muss, wenn ein Hund nur bis zu einem bestimmten Punkt entwickelt werden kann, statt Kunden jahrelang hinzuhalten."
-     ]
-    },
-    {
-     "label": "Hundetrainer und Trainernetzwerk",
-     "episode": "rtl-020",
-     "number": 20,
-     "title": "Popcornpfoten, Hirschlausfliege & Klickertraining für Kinder",
-     "start": "0:26:03",
-     "end": "0:28:43",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Über die Arbeit im Trainernetzwerk, Fortbildungen und warum die Persönlichkeit eines Trainers neben Fachwissen entscheidend für den Trainingserfolg ist."
-     ]
-    }
-   ],
-   "episodeCount": 8
-  },
-  {
    "id": "hundesteuer",
    "label": "Hundesteuer",
    "category": "Recht & Politik",
@@ -26385,6 +26502,132 @@
      "kind": "discussion",
      "summaries": [
       "Rütter schlägt vor, die nicht zweckgebundene Hundesteuer befristet zur Unterstützung der durch gestiegene Kosten überlasteten Tierheime einzusetzen."
+     ]
+    }
+   ],
+   "episodeCount": 8
+  },
+  {
+   "id": "schweine-intelligenz",
+   "label": "Intelligenz und Verhalten von Schweinen",
+   "category": "Andere Tiere",
+   "description": "Kognitive Fähigkeiten, Sozialverhalten, Lautkommunikation und Persönlichkeit von Schweinen.",
+   "entries": [
+    {
+     "label": "Täuschungsverhalten bei Schweinen",
+     "episode": "rtl-summer-a03",
+     "number": "Summer Edition #3",
+     "title": "Rattenfänger",
+     "start": "0:32:03",
+     "end": "0:33:29",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Bericht über ein Labyrinth-Experiment, in dem ein wissendes Schwein ein anderes absichtlich in die falsche Richtung lockte, um das Futter allein zu fressen."
+     ]
+    },
+    {
+     "label": "Doku über die Sprache der Schweine",
+     "episode": "rtl-183",
+     "number": 183,
+     "title": "Schiebeflöte",
+     "start": "0:47:05",
+     "end": "0:47:17",
+     "weight": "side",
+     "kind": "news",
+     "summaries": [
+      "Hinweis auf eine ARD-Dokumentation über die Lautkommunikation von Schweinen, über die in einer kommenden Folge berichtet werden soll."
+     ]
+    },
+    {
+     "label": "Schweine als soziale und lernfähige Tiere",
+     "episode": "rtl-summer-b08",
+     "number": "Summer Edition #8",
+     "title": "Die schlauesten Tiere der Welt",
+     "start": "0:34:27",
+     "end": "0:35:37",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Bericht über ausgeprägte Sozialstrukturen und Lernfähigkeit von Schweinen, unter anderem über eigenes Apportiertraining mit Schweinen."
+     ]
+    },
+    {
+     "label": "Schweine als Individuen",
+     "episode": "rtl-163",
+     "number": 163,
+     "title": "Gute Reflexe, schlechte Reflexe",
+     "start": "0:09:01",
+     "end": "0:10:27",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Im Gnadenhof lebt ein ausrangierter Zuchteber mit Hängebauchschweinen; die Pfleger beschreiben die ausgeprägten Einzelpersönlichkeiten der Tiere."
+     ]
+    },
+    {
+     "label": "Täuschungsverhalten bei Schweinen im Labyrinthversuch",
+     "episode": "rtl-158",
+     "number": 158,
+     "title": "Rattenfänger",
+     "start": "0:29:37",
+     "end": "0:30:44",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Ein Experiment zeigt, dass Schweine Artgenossen bewusst in die falsche Richtung locken, um Futter allein fressen zu können – ein Beleg für komplexe kognitive Fähigkeiten."
+     ]
+    },
+    {
+     "label": "Territoriales Verhalten bei Haus- und Minischweinen",
+     "episode": "rtl-034",
+     "number": 34,
+     "title": "Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf",
+     "start": "0:42:30",
+     "end": "0:46:12",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Schweine verteidigen Futter und Revier, Minischweine werden deutlich größer als erwartet, und Scheinattacken gegen Besucher können bei freier Haltung zum Problem werden."
+     ]
+    },
+    {
+     "label": "Sozialverhalten und Intelligenz von Schweinen",
+     "episode": "rtl-034",
+     "number": 34,
+     "title": "Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf",
+     "start": "0:49:17",
+     "end": "0:51:14",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Schweine sind hochintelligent, bilden messbare Bindungen und haben ausgeprägte Charaktere; Kastenstandhaltung bedeutet psychische Misshandlung, und Wohnungshaltung von Minischweinen widerspricht ihrem Wühlbedürfnis."
+     ]
+    },
+    {
+     "label": "Natürliches Verhalten von Schweinen",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "1:05:19",
+     "end": "1:06:56",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Schweine gelten als intelligente, sozial kompetente Tiere, die in naturnaher Umgebung sofort wieder Wühlen, Nestbau und Suhlen zeigen – Verhaltensweisen, die in konventioneller Haltung unmöglich sind."
+     ]
+    },
+    {
+     "label": "Wie eine Sau Streit in ihrer Gruppe schlichtet",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:36:44",
+     "end": "0:38:17",
+     "weight": "main",
+     "kind": "expert",
+     "summaries": [
+      "Karim schildert eine Beobachtung vom Lebenshof, bei der eine Sau zwischen zwei streitende Schweine tritt, während die übrigen Tiere ringsum warten."
      ]
     }
    ],
@@ -28658,119 +28901,6 @@
      "kind": "discussion",
      "summaries": [
       "Kurzer Hinweis darauf, dass angebundene Hunde vor Geschäften immer wieder gestohlen werden."
-     ]
-    }
-   ],
-   "episodeCount": 7
-  },
-  {
-   "id": "schweine-intelligenz",
-   "label": "Intelligenz und Verhalten von Schweinen",
-   "category": "Andere Tiere",
-   "description": "Kognitive Fähigkeiten, Sozialverhalten, Lautkommunikation und Persönlichkeit von Schweinen.",
-   "entries": [
-    {
-     "label": "Täuschungsverhalten bei Schweinen",
-     "episode": "rtl-summer-a03",
-     "number": "Summer Edition #3",
-     "title": "Rattenfänger",
-     "start": "0:32:03",
-     "end": "0:33:29",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Bericht über ein Labyrinth-Experiment, in dem ein wissendes Schwein ein anderes absichtlich in die falsche Richtung lockte, um das Futter allein zu fressen."
-     ]
-    },
-    {
-     "label": "Doku über die Sprache der Schweine",
-     "episode": "rtl-183",
-     "number": 183,
-     "title": "Schiebeflöte",
-     "start": "0:47:05",
-     "end": "0:47:17",
-     "weight": "side",
-     "kind": "news",
-     "summaries": [
-      "Hinweis auf eine ARD-Dokumentation über die Lautkommunikation von Schweinen, über die in einer kommenden Folge berichtet werden soll."
-     ]
-    },
-    {
-     "label": "Schweine als soziale und lernfähige Tiere",
-     "episode": "rtl-summer-b08",
-     "number": "Summer Edition #8",
-     "title": "Die schlauesten Tiere der Welt",
-     "start": "0:34:27",
-     "end": "0:35:37",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Bericht über ausgeprägte Sozialstrukturen und Lernfähigkeit von Schweinen, unter anderem über eigenes Apportiertraining mit Schweinen."
-     ]
-    },
-    {
-     "label": "Schweine als Individuen",
-     "episode": "rtl-163",
-     "number": 163,
-     "title": "Gute Reflexe, schlechte Reflexe",
-     "start": "0:09:01",
-     "end": "0:10:27",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Im Gnadenhof lebt ein ausrangierter Zuchteber mit Hängebauchschweinen; die Pfleger beschreiben die ausgeprägten Einzelpersönlichkeiten der Tiere."
-     ]
-    },
-    {
-     "label": "Täuschungsverhalten bei Schweinen im Labyrinthversuch",
-     "episode": "rtl-158",
-     "number": 158,
-     "title": "Rattenfänger",
-     "start": "0:29:37",
-     "end": "0:30:44",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Ein Experiment zeigt, dass Schweine Artgenossen bewusst in die falsche Richtung locken, um Futter allein fressen zu können – ein Beleg für komplexe kognitive Fähigkeiten."
-     ]
-    },
-    {
-     "label": "Territoriales Verhalten bei Haus- und Minischweinen",
-     "episode": "rtl-034",
-     "number": 34,
-     "title": "Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf",
-     "start": "0:42:30",
-     "end": "0:46:12",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Schweine verteidigen Futter und Revier, Minischweine werden deutlich größer als erwartet, und Scheinattacken gegen Besucher können bei freier Haltung zum Problem werden."
-     ]
-    },
-    {
-     "label": "Sozialverhalten und Intelligenz von Schweinen",
-     "episode": "rtl-034",
-     "number": 34,
-     "title": "Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf",
-     "start": "0:49:17",
-     "end": "0:51:14",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Schweine sind hochintelligent, bilden messbare Bindungen und haben ausgeprägte Charaktere; Kastenstandhaltung bedeutet psychische Misshandlung, und Wohnungshaltung von Minischweinen widerspricht ihrem Wühlbedürfnis."
-     ]
-    },
-    {
-     "label": "Natürliches Verhalten von Schweinen",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "1:05:19",
-     "end": "1:06:56",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Schweine gelten als intelligente, sozial kompetente Tiere, die in naturnaher Umgebung sofort wieder Wühlen, Nestbau und Suhlen zeigen – Verhaltensweisen, die in konventioneller Haltung unmöglich sind."
      ]
     }
    ],
@@ -31360,6 +31490,108 @@
    "episodeCount": 6
   },
   {
+   "id": "schweinehaltung",
+   "label": "Schweinehaltung",
+   "category": "Andere Tiere",
+   "description": "Artgerechte Haltung von Schweinen, gesetzliche Vorgaben für Mastschweine und Schweine im Tierheim.",
+   "entries": [
+    {
+     "label": "Hausschwein im Tierheim: Haltung und Verhalten",
+     "episode": "rtl-194",
+     "number": 194,
+     "title": "Akani, Igelnot & ein Gerichtsurteil",
+     "start": "0:05:21",
+     "end": "0:07:10",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Vorgestellt wird der Tierheimeber Norbert, dessen Stimmungswechsel vermutlich auf Langeweile und Unterforderung zurückgehen, und es wird erläutert, was artgerechte Schweinehaltung mit Suhlen, Graben und Beschäftigung bedeutet."
+     ]
+    },
+    {
+     "label": "Platzangebot und Bedingungen in der Schweinemast",
+     "episode": "rtl-143",
+     "number": 143,
+     "title": "Tierleid in der Nutztierhaltung - warum tut sich nichts?",
+     "start": "0:05:58",
+     "end": "0:09:15",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Konkrete Vorgaben werden erläutert: 0,75 Quadratmeter für ein ausgewachsenes Mastschwein von über 110 Kilo, bei Tierwohl-Label 0,95 Quadratmeter plus ein Beschäftigungsobjekt wie eine Eisenkette."
+     ]
+    },
+    {
+     "label": "Konventionelle Schweinehaltung und Tierwohl-Siegel",
+     "episode": "rtl-040",
+     "number": 40,
+     "title": "Die vergessenen Hühner",
+     "start": "0:05:48",
+     "end": "0:11:41",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Schilderung eines Ferkelzuchtbetriebs mit Kastenständen, minimalem Platzangebot, unerreichbarem Stroh und einer Eisenkette als angebliche Beschäftigung – und Kritik am Tierwohl-Siegel.",
+      "Gegenbild vom Lebenshof: Schweine brauchen Wühlen, Suhlen, Kauen, Sozialkontakt und Bewegungsfreiheit."
+     ]
+    },
+    {
+     "label": "Kastenstände und Agrarpolitik",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "0:53:07",
+     "end": "0:57:42",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Rückblick auf den öffentlichen Streit mit der Landwirtschaftsministerin über die Kastenstandhaltung von Sauen, bei der lediglich zehn Zentimeter mehr Platz durchgesetzt wurden.",
+      "Bericht vom Treffen mit einem Schweinehalter, der Sachzwänge, Preisdruck und gesellschaftliche Erwartungen schildert und einräumt, mit 300 gut gehaltenen Tieren ähnlich viel verdienen zu können wie mit 3.500."
+     ]
+    },
+    {
+     "label": "Haltungsbedingungen von Sauen",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "1:00:45",
+     "end": "1:01:35",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Beschrieben werden ausrutschende, überschwere Muttersauen auf Plastikgittern und Mastschweine auf Betonspalten ohne Möglichkeit, Individualdistanz zu halten."
+     ]
+    },
+    {
+     "label": "Platzangebot für Mastschweine",
+     "episode": "mina-017",
+     "number": 17,
+     "title": "OnlyFans für Murmeltiere",
+     "start": "0:24:32",
+     "end": "0:24:59",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Martin veranschaulicht Passanten anhand eines präparierten Schweins das geringe Platzangebot in der Schweinemast."
+     ]
+    },
+    {
+     "label": "Was Schweine außerhalb des Stalls tun",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:32:15",
+     "end": "0:33:33",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Bei einem Besuch in einem Schweinebetrieb hinterfragen die Hosts die Vorstellung, einem im Stall aufgewachsenen Tier fehle der Auslauf kaum, und beschreiben Wühlen und Suhlen im Freien."
+     ]
+    }
+   ],
+   "episodeCount": 6
+  },
+  {
    "id": "zuchtlinien",
    "label": "Show- und Arbeitslinien",
    "category": "Zucht & Rassen",
@@ -31528,6 +31760,119 @@
      "kind": "discussion",
      "summaries": [
       "Rütter empfiehlt, zu raues Spiel im Haus zu begrenzen, weil Hunde erlernte Grobheit draußen anwenden; Parallele zu Gewaltprävention bei Jugendlichen."
+     ]
+    }
+   ],
+   "episodeCount": 6
+  },
+  {
+   "id": "therapiehunde",
+   "label": "Therapie- und Besuchshunde",
+   "category": "Mensch-Hund-Beziehung",
+   "description": "Wie Therapie-, Therapiebegleit- und Besuchshunde ausgebildet werden und in Senioren- und Pflegeeinrichtungen wirken.",
+   "entries": [
+    {
+     "label": "Therapiebegleithunde im Seniorenheim",
+     "episode": "rtl-summer-a01",
+     "number": "Summer Edition #1",
+     "title": "Garnelenfieber",
+     "start": "1:06:36",
+     "end": "1:08:23",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Eine Hörerin engagiert sich ehrenamtlich mit ihrer zum Therapiebegleithund ausgebildeten Hündin in einem Seniorenwohnheim; das Thema Assistenz- und Therapiehunde wird für eine eigene Folge angekündigt."
+     ]
+    },
+    {
+     "label": "Therapiebegleithunde und tiergestützte Arbeit",
+     "episode": "rtl-156",
+     "number": 156,
+     "title": "Garnelenfieber",
+     "start": "0:51:12",
+     "end": "0:54:09",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Eine Hörerin lässt ihre Hündin zum Therapiebegleithund ausbilden und bietet ehrenamtliche Einsätze in einem Seniorenheim für Flutopfer an; die beiden kündigen eine eigene Folge zu Assistenz- und Therapiehunden an."
+     ]
+    },
+    {
+     "label": "Therapie- und Besuchshunde",
+     "episode": "rtl-137",
+     "number": 137,
+     "title": "Der Weltmester",
+     "start": "0:04:58",
+     "end": "0:06:51",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Es wird beschrieben, wie Therapie- und Besuchshunde bei Menschen mit Behinderung für Entspannung sorgen und wie die Schwester des Gastes tiergestützte Therapie anbietet."
+     ]
+    },
+    {
+     "label": "Tiergestützte Therapie – Hinweis",
+     "episode": "rtl-137",
+     "number": 137,
+     "title": "Der Weltmester",
+     "start": "1:21:24",
+     "end": "1:22:09",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Abschließender Hinweis auf das Angebot tiergestützter Therapie mit Hunden durch die Schwester des Gastes."
+     ]
+    },
+    {
+     "label": "Besuchshunde im Ehrenamt",
+     "episode": "rtl-106",
+     "number": 106,
+     "title": "Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking",
+     "start": "0:05:29",
+     "end": "0:08:07",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Eine Hörerin berichtet, wie sie mit ihrem Labrador eine Ausbildung zum Besuchshundeteam beim Malteser Hilfsdienst gemacht hat, um in einem Altenheim ehrenamtlich tätig zu sein."
+     ]
+    },
+    {
+     "label": "Begriff Therapiehund",
+     "episode": "rtl-106",
+     "number": 106,
+     "title": "Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking",
+     "start": "0:37:44",
+     "end": "0:38:40",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Martin Rütter kritisiert den pauschalen Begriff Therapiehund, da die Aufgaben von Kuschelkontakt bis zur Begleitung autistischer Menschen extrem unterschiedlich sind."
+     ]
+    },
+    {
+     "label": "Smoky: Kriegs- und früher Therapiehund",
+     "episode": "rtl-084",
+     "number": 84,
+     "title": "Beef, vegane Wurst & Schutzhund-Training mit Nebenwirkungen",
+     "start": "0:41:07",
+     "end": "0:42:41",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Die Yorkshire-Terrier-Hündin Smoky wurde im Zweiten Weltkrieg in Neuguinea gefunden, warnte vor Angriffen, zog Kabel durch Rohre und gilt als einer der ersten Therapiehunde in den USA."
+     ]
+    },
+    {
+     "label": "Ein unsicherer Kleinpudel in der Jugendhilfe",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "1:23:47",
+     "end": "1:26:06",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Eine Halterin schildert die Arbeit mit ihrem pädagogischen Begleithund, und Martin fragt, woran sich erkennen lässt, ob ein Hund die vielen Kontakte bei solchen Einsätzen gut bewältigt."
      ]
     }
    ],
@@ -33290,95 +33635,6 @@
    "episodeCount": 5
   },
   {
-   "id": "schweinehaltung",
-   "label": "Schweinehaltung",
-   "category": "Andere Tiere",
-   "description": "Artgerechte Haltung von Schweinen, gesetzliche Vorgaben für Mastschweine und Schweine im Tierheim.",
-   "entries": [
-    {
-     "label": "Hausschwein im Tierheim: Haltung und Verhalten",
-     "episode": "rtl-194",
-     "number": 194,
-     "title": "Akani, Igelnot & ein Gerichtsurteil",
-     "start": "0:05:21",
-     "end": "0:07:10",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Vorgestellt wird der Tierheimeber Norbert, dessen Stimmungswechsel vermutlich auf Langeweile und Unterforderung zurückgehen, und es wird erläutert, was artgerechte Schweinehaltung mit Suhlen, Graben und Beschäftigung bedeutet."
-     ]
-    },
-    {
-     "label": "Platzangebot und Bedingungen in der Schweinemast",
-     "episode": "rtl-143",
-     "number": 143,
-     "title": "Tierleid in der Nutztierhaltung - warum tut sich nichts?",
-     "start": "0:05:58",
-     "end": "0:09:15",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Konkrete Vorgaben werden erläutert: 0,75 Quadratmeter für ein ausgewachsenes Mastschwein von über 110 Kilo, bei Tierwohl-Label 0,95 Quadratmeter plus ein Beschäftigungsobjekt wie eine Eisenkette."
-     ]
-    },
-    {
-     "label": "Konventionelle Schweinehaltung und Tierwohl-Siegel",
-     "episode": "rtl-040",
-     "number": 40,
-     "title": "Die vergessenen Hühner",
-     "start": "0:05:48",
-     "end": "0:11:41",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Schilderung eines Ferkelzuchtbetriebs mit Kastenständen, minimalem Platzangebot, unerreichbarem Stroh und einer Eisenkette als angebliche Beschäftigung – und Kritik am Tierwohl-Siegel.",
-      "Gegenbild vom Lebenshof: Schweine brauchen Wühlen, Suhlen, Kauen, Sozialkontakt und Bewegungsfreiheit."
-     ]
-    },
-    {
-     "label": "Kastenstände und Agrarpolitik",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "0:53:07",
-     "end": "0:57:42",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Rückblick auf den öffentlichen Streit mit der Landwirtschaftsministerin über die Kastenstandhaltung von Sauen, bei der lediglich zehn Zentimeter mehr Platz durchgesetzt wurden.",
-      "Bericht vom Treffen mit einem Schweinehalter, der Sachzwänge, Preisdruck und gesellschaftliche Erwartungen schildert und einräumt, mit 300 gut gehaltenen Tieren ähnlich viel verdienen zu können wie mit 3.500."
-     ]
-    },
-    {
-     "label": "Haltungsbedingungen von Sauen",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "1:00:45",
-     "end": "1:01:35",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Beschrieben werden ausrutschende, überschwere Muttersauen auf Plastikgittern und Mastschweine auf Betonspalten ohne Möglichkeit, Individualdistanz zu halten."
-     ]
-    },
-    {
-     "label": "Platzangebot für Mastschweine",
-     "episode": "mina-017",
-     "number": 17,
-     "title": "OnlyFans für Murmeltiere",
-     "start": "0:24:32",
-     "end": "0:24:59",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Martin veranschaulicht Passanten anhand eines präparierten Schweins das geringe Platzangebot in der Schweinemast."
-     ]
-    }
-   ],
-   "episodeCount": 5
-  },
-  {
    "id": "tierschutz-vermittlung",
    "label": "Seniorhunde aus dem Tierschutz",
    "category": "Tierschutz & Ethik",
@@ -33682,106 +33938,6 @@
      "kind": "discussion",
      "summaries": [
       "Martin beschreibt, wie Spürhunde Zielgerüche mit einer Spielbelohnung verknüpfen, und widerspricht dem Mythos, Drogenspürhunde würden von Drogen abhängig gemacht."
-     ]
-    }
-   ],
-   "episodeCount": 5
-  },
-  {
-   "id": "therapiehunde",
-   "label": "Therapie- und Besuchshunde",
-   "category": "Mensch-Hund-Beziehung",
-   "description": "Wie Therapie-, Therapiebegleit- und Besuchshunde ausgebildet werden und in Senioren- und Pflegeeinrichtungen wirken.",
-   "entries": [
-    {
-     "label": "Therapiebegleithunde im Seniorenheim",
-     "episode": "rtl-summer-a01",
-     "number": "Summer Edition #1",
-     "title": "Garnelenfieber",
-     "start": "1:06:36",
-     "end": "1:08:23",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Eine Hörerin engagiert sich ehrenamtlich mit ihrer zum Therapiebegleithund ausgebildeten Hündin in einem Seniorenwohnheim; das Thema Assistenz- und Therapiehunde wird für eine eigene Folge angekündigt."
-     ]
-    },
-    {
-     "label": "Therapiebegleithunde und tiergestützte Arbeit",
-     "episode": "rtl-156",
-     "number": 156,
-     "title": "Garnelenfieber",
-     "start": "0:51:12",
-     "end": "0:54:09",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Eine Hörerin lässt ihre Hündin zum Therapiebegleithund ausbilden und bietet ehrenamtliche Einsätze in einem Seniorenheim für Flutopfer an; die beiden kündigen eine eigene Folge zu Assistenz- und Therapiehunden an."
-     ]
-    },
-    {
-     "label": "Therapie- und Besuchshunde",
-     "episode": "rtl-137",
-     "number": 137,
-     "title": "Der Weltmester",
-     "start": "0:04:58",
-     "end": "0:06:51",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Es wird beschrieben, wie Therapie- und Besuchshunde bei Menschen mit Behinderung für Entspannung sorgen und wie die Schwester des Gastes tiergestützte Therapie anbietet."
-     ]
-    },
-    {
-     "label": "Tiergestützte Therapie – Hinweis",
-     "episode": "rtl-137",
-     "number": 137,
-     "title": "Der Weltmester",
-     "start": "1:21:24",
-     "end": "1:22:09",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Abschließender Hinweis auf das Angebot tiergestützter Therapie mit Hunden durch die Schwester des Gastes."
-     ]
-    },
-    {
-     "label": "Besuchshunde im Ehrenamt",
-     "episode": "rtl-106",
-     "number": 106,
-     "title": "Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking",
-     "start": "0:05:29",
-     "end": "0:08:07",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Eine Hörerin berichtet, wie sie mit ihrem Labrador eine Ausbildung zum Besuchshundeteam beim Malteser Hilfsdienst gemacht hat, um in einem Altenheim ehrenamtlich tätig zu sein."
-     ]
-    },
-    {
-     "label": "Begriff Therapiehund",
-     "episode": "rtl-106",
-     "number": 106,
-     "title": "Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking",
-     "start": "0:37:44",
-     "end": "0:38:40",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Martin Rütter kritisiert den pauschalen Begriff Therapiehund, da die Aufgaben von Kuschelkontakt bis zur Begleitung autistischer Menschen extrem unterschiedlich sind."
-     ]
-    },
-    {
-     "label": "Smoky: Kriegs- und früher Therapiehund",
-     "episode": "rtl-084",
-     "number": 84,
-     "title": "Beef, vegane Wurst & Schutzhund-Training mit Nebenwirkungen",
-     "start": "0:41:07",
-     "end": "0:42:41",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Die Yorkshire-Terrier-Hündin Smoky wurde im Zweiten Weltkrieg in Neuguinea gefunden, warnte vor Angriffen, zog Kabel durch Rohre und gilt als einer der ersten Therapiehunde in den USA."
      ]
     }
    ],
@@ -36944,6 +37100,67 @@
    "episodeCount": 4
   },
   {
+   "id": "kognitive-dissonanz-tierkonsum",
+   "label": "Kognitive Dissonanz beim Tierkonsum",
+   "category": "Tierschutz & Ethik",
+   "description": "Die Lücke zwischen dem Mitgefühl für einzelne Tiere und dem eigenen Konsum von Fleisch, Fisch oder Pelz.",
+   "entries": [
+    {
+     "label": "Mitgefühl für Schweine und eigener Fleischkonsum",
+     "episode": "mina-017",
+     "number": 17,
+     "title": "OnlyFans für Murmeltiere",
+     "start": "0:25:02",
+     "end": "0:28:10",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Gespräche vor einer Metzgerei zeigen den Widerspruch zwischen Mitgefühl für Schweine und Fleischkonsum sowie veränderte Essgewohnheiten."
+     ]
+    },
+    {
+     "label": "Walrettung als Anlass für Nutztier- und Pelzdebatte",
+     "episode": "mina-012",
+     "number": 12,
+     "title": "Was geschah mit Timmy? Exklusive Sonderfolge mit Dr. Kirsten Tönnies",
+     "start": "1:33:42",
+     "end": "1:36:24",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Wie Tönnies Pressefragen nutzte, um über Echtpelz, Fischbrötchen, Tiertransporte und das Tierversuchsgesetz zu sprechen."
+     ]
+    },
+    {
+     "label": "Mitleid mit dem Wal und Fischkonsum",
+     "episode": "mina-007",
+     "number": 7,
+     "title": "Von Walen und Menschen",
+     "start": "0:23:04",
+     "end": "0:25:20",
+     "weight": "main",
+     "kind": "expert",
+     "summaries": [
+      "Thilo Maack und Rütter beschreiben die Lücke zwischen Mitgefühl für ein Einzeltier und dem eigenen Konsumverhalten, etwa Fischbrötchen essen direkt neben dem sterbenden Wal."
+     ]
+    },
+    {
+     "label": "Tierschutz und das Schnitzel auf dem eigenen Teller",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:18:57",
+     "end": "0:25:17",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Martin und Katharina sprechen über den Schweinebraten bei einer Tierärztetagung und darüber, weshalb der eigene Fleischkonsum oft weniger Fragen auslöst als der Umgang mit vertrauten Haustieren."
+     ]
+    }
+   ],
+   "episodeCount": 4
+  },
+  {
    "id": "kotproben",
    "label": "Kot- und Urinproben",
    "category": "Gesundheit & Medizin",
@@ -40074,6 +40291,54 @@
    "episodeCount": 3
   },
   {
+   "id": "tierethik-grundfragen",
+   "label": "Ethik der Tierhaltung",
+   "category": "Tierschutz & Ethik",
+   "description": "Die grundsätzliche Frage, ob Haltung und Nutzung von Tieren, vom Hund über das Pferd bis zum Aquarienfisch, ethisch vertretbar sind.",
+   "entries": [
+    {
+     "label": "Darf man Tiere halten und auf Fluchttiere steigen?",
+     "episode": "rtl-023",
+     "number": 23,
+     "title": "Skandale im Reitsport",
+     "start": "1:07:41",
+     "end": "1:11:43",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Grundsätzliche ethische Frage, ob Reiten und Tierhaltung vertretbar sind, mit Beispielen aus der Arbeitsreitweise mit Rindern, Hütehunden und dem Verzicht auf Fleisch."
+     ]
+    },
+    {
+     "label": "Darf der Mensch Tiere nutzen?",
+     "episode": "rtl-006",
+     "number": 6,
+     "title": "Was dürfen wir mit Tieren machen?",
+     "start": "0:02:38",
+     "end": "0:03:51",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Grundsätzliche ethische Frage, ob Hundehaltung, Reiten oder Aquarienfische überhaupt vertretbar sind."
+     ]
+    },
+    {
+     "label": "Haus-, Nutz- und Versuchstiere im Museum",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:15:52",
+     "end": "0:16:45",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Katharina beschreibt, wie eine Wiener Ausstellung den Blick auf Tiere verändert, etwa mit einem Mops im Porträt, einem Eisbärgehege und einem Rollentausch zwischen Menschen und Laborratten."
+     ]
+    }
+   ],
+   "episodeCount": 3
+  },
+  {
    "id": "fehlverknuepfung",
    "label": "Fehlverknüpfungen",
    "category": "Verhalten & Kommunikation",
@@ -40260,6 +40525,54 @@
      "kind": "discussion",
      "summaries": [
       "Kritik an der Flexileine wegen unkalkulierbarer Länge, ständigem Widerstand, der Leinenziehen antrainiert, und Unfallgefahr im Straßenverkehr; als Alternative wird die Schleppleine aus Biothane empfohlen."
+     ]
+    }
+   ],
+   "episodeCount": 3
+  },
+  {
+   "id": "freilauf-in-der-stadt",
+   "label": "Freilauf und Verantwortung",
+   "category": "Erziehung & Training",
+   "description": "Wann Freilauf verantwortbar ist und warum ein Hund ohne Leine nie außer Sicht- und Einflussweite laufen sollte.",
+   "entries": [
+    {
+     "label": "Rückruf, Sichtkontakt und Verantwortung im Freilauf",
+     "episode": "rtl-135",
+     "number": 135,
+     "title": "Herbstanfang",
+     "start": "0:24:20",
+     "end": "0:26:17",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Kritik an inszenierten Rückruf-Videos von Petfluencern und Plädoyer dafür, den Hund nie außer Sichtweite laufen zu lassen, um Einfluss nehmen und Rücksicht auf andere Menschen nehmen zu können."
+     ]
+    },
+    {
+     "label": "Hunde ohne Leine in der Stadt",
+     "episode": "rtl-015",
+     "number": 15,
+     "title": "Blaualgenvergiftung, Freilaufende Hunde in der Stadt & Heidis Füße",
+     "start": "0:11:21",
+     "end": "0:13:53",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Diskussion über den in Berliner Bezirken verbreiteten Freilauf an Straßen, die Selbstüberschätzung der Halter und Rütters eigene Erfahrung, als seine Hündin Mina einem Kaninchen über eine Straße nachjagte."
+     ]
+    },
+    {
+     "label": "Freilauf und plötzliche Jagdreize in der Stadt",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "1:34:41",
+     "end": "1:35:39",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Martin erinnert sich an Spaziergänge ohne Leine mit Mina und erklärt, weshalb er sich im Stadtverkehr heute auch bei einem gut trainierten Hund anders entscheidet."
      ]
     }
    ],
@@ -41631,54 +41944,6 @@
      "kind": "discussion",
      "summaries": [
       "Ausgehend von einem Kind, das eine Nacktschnecke als Lebewesen erkennt, diskutieren die beiden, ab welchem Alter und wie man Kindern erklären sollte, dass für Wurst und Fleisch Tiere sterben, und kritisieren militante Aktionen gegen Fleischesser vor Metzgereien."
-     ]
-    }
-   ],
-   "episodeCount": 3
-  },
-  {
-   "id": "kognitive-dissonanz-tierkonsum",
-   "label": "Kognitive Dissonanz beim Tierkonsum",
-   "category": "Tierschutz & Ethik",
-   "description": "Die Lücke zwischen dem Mitgefühl für einzelne Tiere und dem eigenen Konsum von Fleisch, Fisch oder Pelz.",
-   "entries": [
-    {
-     "label": "Mitgefühl für Schweine und eigener Fleischkonsum",
-     "episode": "mina-017",
-     "number": 17,
-     "title": "OnlyFans für Murmeltiere",
-     "start": "0:25:02",
-     "end": "0:28:10",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Gespräche vor einer Metzgerei zeigen den Widerspruch zwischen Mitgefühl für Schweine und Fleischkonsum sowie veränderte Essgewohnheiten."
-     ]
-    },
-    {
-     "label": "Walrettung als Anlass für Nutztier- und Pelzdebatte",
-     "episode": "mina-012",
-     "number": 12,
-     "title": "Was geschah mit Timmy? Exklusive Sonderfolge mit Dr. Kirsten Tönnies",
-     "start": "1:33:42",
-     "end": "1:36:24",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Wie Tönnies Pressefragen nutzte, um über Echtpelz, Fischbrötchen, Tiertransporte und das Tierversuchsgesetz zu sprechen."
-     ]
-    },
-    {
-     "label": "Mitleid mit dem Wal und Fischkonsum",
-     "episode": "mina-007",
-     "number": 7,
-     "title": "Von Walen und Menschen",
-     "start": "0:23:04",
-     "end": "0:25:20",
-     "weight": "main",
-     "kind": "expert",
-     "summaries": [
-      "Thilo Maack und Rütter beschreiben die Lücke zwischen Mitgefühl für ein Einzeltier und dem eigenen Konsumverhalten, etwa Fischbrötchen essen direkt neben dem sterbenden Wal."
      ]
     }
    ],
@@ -44865,6 +45130,41 @@
    "episodeCount": 2
   },
   {
+   "id": "belastungstest-zucht",
+   "label": "Belastungstests für kurzköpfige Rassen",
+   "category": "Zucht & Rassen",
+   "description": "Belastungstests als Zuchtvoraussetzung für kurzköpfige Rassen und die Kritik an ihrer geringen Aussagekraft.",
+   "entries": [
+    {
+     "label": "Belastungstests für kurzköpfige Rassen",
+     "episode": "rtl-062",
+     "number": 62,
+     "title": "Tierschutzhundeverordnung, Strohhalmtest & Zwingerhaltung",
+     "start": "0:12:04",
+     "end": "0:14:48",
+     "weight": "main",
+     "kind": "expert",
+     "summaries": [
+      "Die als Zuchtzulassung genutzten Belastungstests (ein Kilometer in elf Minuten) werden als viel zu anspruchslos und wenig aussagekräftig kritisiert, zumal klinische Folgen der Kurzköpfigkeit oft erst Jahre später auftreten."
+     ]
+    },
+    {
+     "label": "Was sagt ein Laufversuch beim Mops aus?",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:42:43",
+     "end": "0:43:26",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Martin erinnert sich an einen früheren Laufversuch zur Zuchttauglichkeit von Möpsen und an den Vergleich, mit dem seine Reportage dessen Aussagekraft hinterfragte."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
    "id": "grosskatzenhaltung",
    "label": "Beschäftigung von Großkatzen",
    "category": "Andere Tiere",
@@ -44894,6 +45194,41 @@
      "kind": "anecdote",
      "summaries": [
       "Bericht über Tiger in einem kleinen Gehege, die aus Langeweile litten, und selbstgebaute Beschäftigungsformen wie eine riesige Reizangel sowie das Vorbeiführen eines rennenden Hundes."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
+   "id": "beschaeftigung-zuhause",
+   "label": "Beschäftigung zu Hause",
+   "category": "Haltung & Pflege",
+   "description": "Wie Tricks und kleine Aufgaben Hunde bei schlechtem Wetter oder im Alter in der Wohnung sinnvoll beschäftigen.",
+   "entries": [
+    {
+     "label": "Hundebeschäftigung für zu Hause",
+     "episode": "rtl-230",
+     "number": 230,
+     "title": "Wildkatzen, Wurstkriege & der Targetstick",
+     "start": "0:30:38",
+     "end": "0:34:05",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Tricks und kleine Konditionierungsaufgaben werden als sinnvolle Beschäftigung bei schlechtem Wetter und bis ins hohe Alter empfohlen; Halter lernen ihren Hund dabei oft neu kennen, während Beziehungsthemen wie Schutz bieten nicht über Konditionierung trainierbar sind."
+     ]
+    },
+    {
+     "label": "Trudis Futterspiel aus Papprollen",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:07:17",
+     "end": "0:08:43",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Katharina füllt aufgehängte Papprollen mit Leckerchen und beobachtet, dass Trudi zuerst bei ihr Hilfe sucht, obwohl sie die Rollen selbst drehen könnte."
      ]
     }
    ],
@@ -45525,41 +45860,6 @@
    "episodeCount": 2
   },
   {
-   "id": "tierethik-grundfragen",
-   "label": "Ethik der Tierhaltung",
-   "category": "Tierschutz & Ethik",
-   "description": "Die grundsätzliche Frage, ob Haltung und Nutzung von Tieren, vom Hund über das Pferd bis zum Aquarienfisch, ethisch vertretbar sind.",
-   "entries": [
-    {
-     "label": "Darf man Tiere halten und auf Fluchttiere steigen?",
-     "episode": "rtl-023",
-     "number": 23,
-     "title": "Skandale im Reitsport",
-     "start": "1:07:41",
-     "end": "1:11:43",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Grundsätzliche ethische Frage, ob Reiten und Tierhaltung vertretbar sind, mit Beispielen aus der Arbeitsreitweise mit Rindern, Hütehunden und dem Verzicht auf Fleisch."
-     ]
-    },
-    {
-     "label": "Darf der Mensch Tiere nutzen?",
-     "episode": "rtl-006",
-     "number": 6,
-     "title": "Was dürfen wir mit Tieren machen?",
-     "start": "0:02:38",
-     "end": "0:03:51",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Grundsätzliche ethische Frage, ob Hundehaltung, Reiten oder Aquarienfische überhaupt vertretbar sind."
-     ]
-    }
-   ],
-   "episodeCount": 2
-  },
-  {
    "id": "gespaltene-ethik-tiermedizin",
    "label": "Ethik in der Tiermedizin",
    "category": "Tierschutz & Ethik",
@@ -46118,41 +46418,6 @@
      "kind": "anecdote",
      "summaries": [
       "Anhand mehrerer Beispiele aus dem eigenen Rudel wird gezeigt, dass Hunde andere Hunde gezielt austricksen, vorausschauend planen und Emotionen wie Neid oder Missgunst zeigen; Hörer werden um eigene Geschichten gebeten."
-     ]
-    }
-   ],
-   "episodeCount": 2
-  },
-  {
-   "id": "freilauf-in-der-stadt",
-   "label": "Freilauf und Verantwortung",
-   "category": "Erziehung & Training",
-   "description": "Wann Freilauf verantwortbar ist und warum ein Hund ohne Leine nie außer Sicht- und Einflussweite laufen sollte.",
-   "entries": [
-    {
-     "label": "Rückruf, Sichtkontakt und Verantwortung im Freilauf",
-     "episode": "rtl-135",
-     "number": 135,
-     "title": "Herbstanfang",
-     "start": "0:24:20",
-     "end": "0:26:17",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Kritik an inszenierten Rückruf-Videos von Petfluencern und Plädoyer dafür, den Hund nie außer Sichtweite laufen zu lassen, um Einfluss nehmen und Rücksicht auf andere Menschen nehmen zu können."
-     ]
-    },
-    {
-     "label": "Hunde ohne Leine in der Stadt",
-     "episode": "rtl-015",
-     "number": 15,
-     "title": "Blaualgenvergiftung, Freilaufende Hunde in der Stadt & Heidis Füße",
-     "start": "0:11:21",
-     "end": "0:13:53",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Diskussion über den in Berliner Bezirken verbreiteten Freilauf an Straßen, die Selbstüberschätzung der Halter und Rütters eigene Erfahrung, als seine Hündin Mina einem Kaninchen über eine Straße nachjagte."
      ]
     }
    ],
@@ -48193,6 +48458,41 @@
    "episodeCount": 2
   },
   {
+   "id": "kaufentscheidung-rassewahl",
+   "label": "Kaufentscheidung für Qualzuchtrassen",
+   "category": "Zucht & Rassen",
+   "description": "Warum Menschen trotz Leid und hoher Tierarztkosten erneut Hunde kranker Rassen kaufen.",
+   "entries": [
+    {
+     "label": "Kaufentscheidung trotz kranker Rasse",
+     "episode": "rtl-145",
+     "number": 145,
+     "title": "Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)",
+     "start": "0:18:04",
+     "end": "0:18:43",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Beispiel einer Halterin, die trotz hoher Tierarztkosten und Leiden ihres Cavalier King Charles Spaniels dieselbe Rasse erneut kaufen würde."
+     ]
+    },
+    {
+     "label": "Nach einem kranken Cavalier wieder dieselbe Rasse kaufen",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:43:26",
+     "end": "0:45:10",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Am Fall eines Cavalier King Charles Spaniels mit starken Schmerzen sprechen die drei darüber, warum die Halterin trotz dieser Erfahrung erneut einen Hund derselben Rasse kaufen wollte."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
    "id": "kindchenschema",
    "label": "Kindchenschema",
    "category": "Zucht & Rassen",
@@ -48222,6 +48522,42 @@
      "kind": "discussion",
      "summaries": [
       "Katharina beschreibt den Impuls, niedliche Tiere zu drücken, und bespricht mögliche Erklärungen als Emotionsregulation. Sie betont die unsichere Beweislage evolutionärer Deutungen und berichtet von Experimenten zu niedlichen Tierbildern und Konzentration. Martin unterscheidet solche Bilder vom bedrängenden Anfassen eines Lebewesens."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
+   "id": "klicker-alternativen",
+   "label": "Klickertraining",
+   "category": "Erziehung & Training",
+   "description": "Wie Klicker, Markerwörter und Targetstick beim Formen von Verhalten helfen und für welche Hunde sich die Methode eignet.",
+   "entries": [
+    {
+     "label": "Targetstick und Klickertraining",
+     "episode": "rtl-230",
+     "number": 230,
+     "title": "Wildkatzen, Wurstkriege & der Targetstick",
+     "start": "0:24:37",
+     "end": "0:30:38",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Erklärt wird, wie Hunde per Konditionierung Nase oder Pfote an einen Targetstick führen, wie Shaping beim Klickern funktioniert, wozu der Targetstick als Vorstufe für Aufgaben wie Lichtschalter-Bedienen dient und warum nicht jeder Hund für jede Trainingsmethode geeignet ist.",
+      "Statt eines Klickers kann auch ein gesprochenes Signalwort als Marker genutzt werden, was den Vorteil hat, dass man kein Gerät mitführen muss."
+     ]
+    },
+    {
+     "label": "Klickertraining mit einer Hündin, die auf ein Signal wartet",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:11:37",
+     "end": "0:13:02",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Ein angehender Trainer möchte Mina beibringen, die Pfote auf einen Karton zu stellen, doch die Hündin wartet auf eine Anweisung und bietet von sich aus kaum Verhalten an."
      ]
     }
    ],
@@ -48837,6 +49173,54 @@
    "episodeCount": 2
   },
   {
+   "id": "milchviehhaltung",
+   "label": "Milchproduktion",
+   "category": "Tierschutz & Ethik",
+   "description": "Die Trennung von Kuh und Kalb und weitere Probleme der Milchproduktion sowie der kritische Blick auf den Konsum von Kuhmilch.",
+   "entries": [
+    {
+     "label": "Trennung von Kuh und Kalb",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "0:37:11",
+     "end": "0:38:19",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Im Milchviehbetrieb wird das Kalb kurz nach der Geburt von der Mutter getrennt, in einer Box mit Milchaustauscher aufgezogen, während die Kuh nach ihm ruft – für die Beteiligten Routine, für den Beobachter erschütternd."
+     ]
+    },
+    {
+     "label": "Milch als Nahrungsmittel hinterfragt",
+     "episode": "rtl-011",
+     "number": 11,
+     "title": "Abhaken & Aufräumen",
+     "start": "0:43:03",
+     "end": "0:44:24",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Diskussion darüber, dass der Mensch das einzige Säugetier ist, das als Erwachsener Milch einer anderen Art trinkt, und wie sich der eigene Milchkonsum nach den Einblicken in die Milchproduktion reduziert hat."
+     ]
+    },
+    {
+     "label": "Bullenkälber in der Milchwirtschaft",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:29:55",
+     "end": "0:31:16",
+     "weight": "main",
+     "kind": "expert",
+     "summaries": [
+      "Bei Dreharbeiten auf einem früheren Milchbetrieb erklärt Karim die Trennung von Kuh und Kalb und den Weiterverkauf männlicher Kälber und erzählt, weshalb die Begegnung mit einem Kalb für ihn persönlich den Ausschlag gab."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
    "id": "mondioring",
    "label": "Mondioring",
    "category": "Hundesport & Arbeitshunde",
@@ -49347,6 +49731,41 @@
      "kind": "expert",
      "summaries": [
       "Empfehlung einer Dokumentation über 24 Verhaltensweisen, mit denen gerittene Pferde Schmerz und Lahmheit anzeigen, inklusive bildgebender Diagnostik."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
+   "id": "pferdekutschen",
+   "label": "Pferdekutschen",
+   "category": "Tierschutz & Ethik",
+   "description": "Der Ersatz von Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen.",
+   "entries": [
+    {
+     "label": "Elektrokutschen statt Pferdekutschen",
+     "episode": "rtl-184",
+     "number": 184,
+     "title": "Wo ist Wilma?",
+     "start": "0:26:17",
+     "end": "0:27:20",
+     "weight": "main",
+     "kind": "news",
+     "summaries": [
+      "Städte wie Münster und belgische Kommunen ersetzen Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen, was angesichts von Hitzebelastung für Pferde als Fortschritt gelobt wird."
+     ]
+    },
+    {
+     "label": "Fiaker im Wiener Innenstadtverkehr",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:16:59",
+     "end": "0:17:59",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Vom Museumsfenster aus sieht Katharina die Fiaker am Stephansdom und erzählt von zwei durchgegangenen Pferden und den vielen Reizen im weihnachtlichen Stadtverkehr."
      ]
     }
    ],
@@ -49989,6 +50408,41 @@
    "episodeCount": 2
   },
   {
+   "id": "schleppleine",
+   "label": "Schleppleine",
+   "category": "Erziehung & Training",
+   "description": "Richtiger Umgang mit der Schleppleine und warum sie am Geschirr statt am Halsband befestigt wird.",
+   "entries": [
+    {
+     "label": "Arbeit mit der Schleppleine",
+     "episode": "rtl-008",
+     "number": 8,
+     "title": "Böse Hunde, gute Hunde",
+     "start": "0:23:07",
+     "end": "0:24:06",
+     "weight": "side",
+     "kind": "anecdote",
+     "summaries": [
+      "Rütter räumt ein, in Sendungen fälschlich eine Schleppleine am Halsband befestigt zu haben, und erklärt die korrekte Befestigung am Geschirr."
+     ]
+    },
+    {
+     "label": "Schleppleinen führen, ohne dass sich Schlaufen zuziehen",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "1:31:26",
+     "end": "1:33:44",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Eine Frage zum Training im Wald führt zu einem Beispiel mit einem Rhodesian Ridgeback und dazu, wie sich die Leinenlänge laufend an den Abstand zum Hund anpassen lässt."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
    "id": "schliefanlagen",
    "label": "Schliefanlagen",
    "category": "Tierschutz & Ethik",
@@ -50158,6 +50612,41 @@
      "kind": "anecdote",
      "summaries": [
       "Anhand eines Labradors und eines Dackels, die Weihnachtsschokolade fraßen, wird gewarnt, dass Schokolade für Hunde giftig ist und Versteckplätze hundesicher sein müssen."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
+   "id": "selbstwirksamkeit",
+   "label": "Selbstwirksamkeit bei Hunden und Kindern",
+   "category": "Mensch-Hund-Beziehung",
+   "description": "Warum Junghunde wie Kinder eigene Lösungsstrategien entwickeln sollten, angepasst an ihren Charakter.",
+   "entries": [
+    {
+     "label": "Selbstwirksamkeit bei Hunden und Kindern",
+     "episode": "mina-014",
+     "number": 14,
+     "title": "Gebrauchsanweisung fürs Gehirn",
+     "start": "0:27:03",
+     "end": "0:28:45",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Übertragung des Prinzips eigener Lösungsstrategien von Junghunden auf Kinder, jeweils angepasst an den individuellen Charakter."
+     ]
+    },
+    {
+     "label": "Wie viel Hilfe braucht der Hund beim Lernen?",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:09:52",
+     "end": "0:11:37",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Trudis Warten am Futterspiel bringt Martin auf seine erste Hündin Mina, der er rückblickend mehr Gelegenheit gegeben hätte, selbst etwas auszuprobieren."
      ]
     }
    ],
@@ -51245,6 +51734,41 @@
    "episodeCount": 2
   },
   {
+   "id": "troedeln-im-freilauf",
+   "label": "Trödeln im Freilauf",
+   "category": "Erziehung & Training",
+   "description": "Warum Hunde unterwegs trödeln und zurückbleiben und wie man sie in der eigenen Nähe hält.",
+   "entries": [
+    {
+     "label": "Trödeln und Zurückbleiben im Freilauf",
+     "episode": "rtl-135",
+     "number": 135,
+     "title": "Herbstanfang",
+     "start": "0:21:58",
+     "end": "0:31:58",
+     "weight": "main",
+     "kind": "listener_question",
+     "summaries": [
+      "Eine Hörerin fragt, wie ihr Hund lernen kann, in ihrer Nähe zu bleiben; erklärt wird, dass Trödeln meist antrainiert ist, weil Zurückbleiben Aufmerksamkeit und Leckerli bringt, und dass Tempowechsel, Verschwinden und echte Attraktivität des Halters helfen."
+     ]
+    },
+    {
+     "label": "Wenn der Hund zurückbleibt und auf den Rückruf wartet",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:08:52",
+     "end": "0:09:52",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "An Trudi und am Beispiel des West Highland White Terriers erklärt Martin, wie ein Hund lernen kann, dass sich der Abstand zum Menschen durch dessen Rückruf und eine Belohnung lohnt."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
    "id": "hundetraining-alltagsprobleme",
    "label": "Typische Trainingsbaustellen",
    "category": "Erziehung & Training",
@@ -51309,6 +51833,54 @@
      "kind": "discussion",
      "summaries": [
       "Martin erklärt das mafiöse Geschäftsmodell rumänischer Tötungsstationen: abgerechnete, aber nie erbrachte Leistungen, brutale Tötungen statt Euthanasie und Handel mit Ketamin, finanziert aus EU-Mitteln."
+     ]
+    }
+   ],
+   "episodeCount": 2
+  },
+  {
+   "id": "umdenken-halter",
+   "label": "Umdenken bei Qualzucht-Haltern",
+   "category": "Zucht & Rassen",
+   "description": "Wie Halter von Qualzuchtrassen durch Information und emotionale Ansprache zum Umdenken bewegt werden können.",
+   "entries": [
+    {
+     "label": "Umdenken bei Haltern von Qualzuchtrassen",
+     "episode": "rtl-145",
+     "number": 145,
+     "title": "Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)",
+     "start": "1:22:37",
+     "end": "1:24:10",
+     "weight": "main",
+     "kind": "anecdote",
+     "summaries": [
+      "Am Beispiel eines bekannten Halters wird gezeigt, dass Menschen ihre Haltung zu Qualzucht ändern können, wenn sie informiert und emotional mitgenommen werden."
+     ]
+    },
+    {
+     "label": "Kognitive Dissonanz bei der Haltung von Möpsen",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:38:36",
+     "end": "0:42:43",
+     "weight": "main",
+     "kind": "expert",
+     "summaries": [
+      "Karim erklärt kognitive Dissonanz und bespricht mit den Hosts, warum manche Halter die Atemprobleme ihres Mopses anders beurteilen und auf Kritik mit Abwehr reagieren."
+     ]
+    },
+    {
+     "label": "Wie Halter über die Folgen der Zucht sprechen können",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:45:10",
+     "end": "0:48:02",
+     "weight": "main",
+     "kind": "discussion",
+     "summaries": [
+      "Die Gesprächsrunde bespricht, wie Halter ihre Erfahrungen mit einem erkrankten Hund weitergeben und bei der Entscheidung für den nächsten Hund andere Wege gehen können."
      ]
     }
    ],
@@ -53913,28 +54485,6 @@
    "episodeCount": 1
   },
   {
-   "id": "belastungstest-zucht",
-   "label": "Belastungstests für kurzköpfige Rassen",
-   "category": "Zucht & Rassen",
-   "description": "Belastungstests als Zuchtvoraussetzung für kurzköpfige Rassen und die Kritik an ihrer geringen Aussagekraft.",
-   "entries": [
-    {
-     "label": "Belastungstests für kurzköpfige Rassen",
-     "episode": "rtl-062",
-     "number": 62,
-     "title": "Tierschutzhundeverordnung, Strohhalmtest & Zwingerhaltung",
-     "start": "0:12:04",
-     "end": "0:14:48",
-     "weight": "main",
-     "kind": "expert",
-     "summaries": [
-      "Die als Zuchtzulassung genutzten Belastungstests (ein Kilometer in elf Minuten) werden als viel zu anspruchslos und wenig aussagekräftig kritisiert, zumal klinische Folgen der Kurzköpfigkeit oft erst Jahre später auftreten."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
    "id": "hundemythen",
    "label": "Beruhigungsmusik für Hunde",
    "category": "Verhalten & Kommunikation",
@@ -53951,28 +54501,6 @@
      "kind": "anecdote",
      "summaries": [
       "Martin erzählt von einem ehemaligen Löwendompteur, der eine CD mit Klaviermusik und Hundeschmatzen als Beruhigungsmittel für alleingelassene Hunde vermarktete."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
-   "id": "beschaeftigung-zuhause",
-   "label": "Beschäftigung zu Hause",
-   "category": "Haltung & Pflege",
-   "description": "Wie Tricks und kleine Aufgaben Hunde bei schlechtem Wetter oder im Alter in der Wohnung sinnvoll beschäftigen.",
-   "entries": [
-    {
-     "label": "Hundebeschäftigung für zu Hause",
-     "episode": "rtl-230",
-     "number": 230,
-     "title": "Wildkatzen, Wurstkriege & der Targetstick",
-     "start": "0:30:38",
-     "end": "0:34:05",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Tricks und kleine Konditionierungsaufgaben werden als sinnvolle Beschäftigung bei schlechtem Wetter und bis ins hohe Alter empfohlen; Halter lernen ihren Hund dabei oft neu kennen, während Beziehungsthemen wie Schutz bieten nicht über Konditionierung trainierbar sind."
      ]
     }
    ],
@@ -58240,6 +58768,28 @@
    "episodeCount": 1
   },
   {
+   "id": "jagdverhalten-bonobos",
+   "label": "Jagdverhalten von Bonobos",
+   "category": "Wissenschaft & Forschung",
+   "description": "Beobachtungen an jagenden Bonobos und die Rolle der Weibchen bei der Jagd in der Gruppe.",
+   "entries": [
+    {
+     "label": "Bonobo-Weibchen führen Jagdgruppen an",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "1:41:48",
+     "end": "1:43:19",
+     "weight": "main",
+     "kind": "news",
+     "summaries": [
+      "Katharina stellt eine Langzeitbeobachtung vor und berichtet, dass Weibchen häufig die gemeinsame Jagd anführten, auch wenn sie ein Jungtier trugen."
+     ]
+    }
+   ],
+   "episodeCount": 1
+  },
+  {
    "id": "verhaltensforschung-geschichte",
    "label": "Jane Goodall und die Verhaltensforschung",
    "category": "Wissenschaft & Forschung",
@@ -58667,28 +59217,6 @@
    "episodeCount": 1
   },
   {
-   "id": "kaufentscheidung-rassewahl",
-   "label": "Kaufentscheidung für Qualzuchtrassen",
-   "category": "Zucht & Rassen",
-   "description": "Warum Menschen trotz Leid und hoher Tierarztkosten erneut Hunde kranker Rassen kaufen.",
-   "entries": [
-    {
-     "label": "Kaufentscheidung trotz kranker Rasse",
-     "episode": "rtl-145",
-     "number": 145,
-     "title": "Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)",
-     "start": "0:18:04",
-     "end": "0:18:43",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Beispiel einer Halterin, die trotz hoher Tierarztkosten und Leiden ihres Cavalier King Charles Spaniels dieselbe Rasse erneut kaufen würde."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
    "id": "kennzeichnungspflicht-hunde",
    "label": "Kennzeichnungs- und Registrierungspflicht",
    "category": "Recht & Politik",
@@ -58838,29 +59366,6 @@
      "summaries": [
       "Es wird darüber gesprochen, warum Kompromisse im Tierschutz wertvoll sind, und Martin vergleicht dies mit dem Wandel im Hundetraining, das in 30 Jahren gesellschaftlich normal wurde.",
       "Kari beschreibt, wie hart und langwierig Tierschutzarbeit ist und wie das mögliche Scheitern der Novelle die langjährig Beteiligten trifft."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
-   "id": "klicker-alternativen",
-   "label": "Klickertraining",
-   "category": "Erziehung & Training",
-   "description": "Wie Klicker, Markerwörter und Targetstick beim Formen von Verhalten helfen und für welche Hunde sich die Methode eignet.",
-   "entries": [
-    {
-     "label": "Targetstick und Klickertraining",
-     "episode": "rtl-230",
-     "number": 230,
-     "title": "Wildkatzen, Wurstkriege & der Targetstick",
-     "start": "0:24:37",
-     "end": "0:30:38",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Erklärt wird, wie Hunde per Konditionierung Nase oder Pfote an einen Targetstick führen, wie Shaping beim Klickern funktioniert, wozu der Targetstick als Vorstufe für Aufgaben wie Lichtschalter-Bedienen dient und warum nicht jeder Hund für jede Trainingsmethode geeignet ist.",
-      "Statt eines Klickers kann auch ein gesprochenes Signalwort als Marker genutzt werden, was den Vorteil hat, dass man kein Gerät mitführen muss."
      ]
     }
    ],
@@ -59898,41 +60403,6 @@
    "episodeCount": 1
   },
   {
-   "id": "milchviehhaltung",
-   "label": "Milchproduktion",
-   "category": "Tierschutz & Ethik",
-   "description": "Die Trennung von Kuh und Kalb und weitere Probleme der Milchproduktion sowie der kritische Blick auf den Konsum von Kuhmilch.",
-   "entries": [
-    {
-     "label": "Trennung von Kuh und Kalb",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "0:37:11",
-     "end": "0:38:19",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Im Milchviehbetrieb wird das Kalb kurz nach der Geburt von der Mutter getrennt, in einer Box mit Milchaustauscher aufgezogen, während die Kuh nach ihm ruft – für die Beteiligten Routine, für den Beobachter erschütternd."
-     ]
-    },
-    {
-     "label": "Milch als Nahrungsmittel hinterfragt",
-     "episode": "rtl-011",
-     "number": 11,
-     "title": "Abhaken & Aufräumen",
-     "start": "0:43:03",
-     "end": "0:44:24",
-     "weight": "main",
-     "kind": "discussion",
-     "summaries": [
-      "Diskussion darüber, dass der Mensch das einzige Säugetier ist, das als Erwachsener Milch einer anderen Art trinkt, und wie sich der eigene Milchkonsum nach den Einblicken in die Milchproduktion reduziert hat."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
    "id": "mimik-hund",
    "label": "Mimik des Hundes",
    "category": "Verhalten & Kommunikation",
@@ -60777,28 +61247,6 @@
      "kind": "anecdote",
      "summaries": [
       "Annika Hansen erinnert sich an Kinderfragen wie die nach dem Metall im Pferdemaul, an Schwitzen und Angstausdruck bei Turnierpferden und an ein ängstliches Schulpferd, dem sie mit viel Zeit das Wasser näherbrachte."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
-   "id": "pferdekutschen",
-   "label": "Pferdekutschen",
-   "category": "Tierschutz & Ethik",
-   "description": "Der Ersatz von Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen.",
-   "entries": [
-    {
-     "label": "Elektrokutschen statt Pferdekutschen",
-     "episode": "rtl-184",
-     "number": 184,
-     "title": "Wo ist Wilma?",
-     "start": "0:26:17",
-     "end": "0:27:20",
-     "weight": "main",
-     "kind": "news",
-     "summaries": [
-      "Städte wie Münster und belgische Kommunen ersetzen Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen, was angesichts von Hitzebelastung für Pferde als Fortschritt gelobt wird."
      ]
     }
    ],
@@ -61721,28 +62169,6 @@
    "episodeCount": 1
   },
   {
-   "id": "schleppleine",
-   "label": "Schleppleine",
-   "category": "Erziehung & Training",
-   "description": "Richtiger Umgang mit der Schleppleine und warum sie am Geschirr statt am Halsband befestigt wird.",
-   "entries": [
-    {
-     "label": "Arbeit mit der Schleppleine",
-     "episode": "rtl-008",
-     "number": 8,
-     "title": "Böse Hunde, gute Hunde",
-     "start": "0:23:07",
-     "end": "0:24:06",
-     "weight": "side",
-     "kind": "anecdote",
-     "summaries": [
-      "Rütter räumt ein, in Sendungen fälschlich eine Schleppleine am Halsband befestigt zu haben, und erklärt die korrekte Befestigung am Geschirr."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
    "id": "schmerzerkennung-kleintiere",
    "label": "Schmerzen bei Kaninchen erkennen",
    "category": "Andere Tiere",
@@ -62108,28 +62534,6 @@
    "episodeCount": 1
   },
   {
-   "id": "selbstwirksamkeit",
-   "label": "Selbstwirksamkeit bei Hunden und Kindern",
-   "category": "Mensch-Hund-Beziehung",
-   "description": "Warum Junghunde wie Kinder eigene Lösungsstrategien entwickeln sollten, angepasst an ihren Charakter.",
-   "entries": [
-    {
-     "label": "Selbstwirksamkeit bei Hunden und Kindern",
-     "episode": "mina-014",
-     "number": 14,
-     "title": "Gebrauchsanweisung fürs Gehirn",
-     "start": "0:27:03",
-     "end": "0:28:45",
-     "weight": "side",
-     "kind": "discussion",
-     "summaries": [
-      "Übertragung des Prinzips eigener Lösungsstrategien von Junghunden auf Kinder, jeweils angepasst an den individuellen Charakter."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
    "id": "welpenaufzucht-muttertier",
    "label": "Selektion kranker Welpen durch die Mutter",
    "category": "Verhalten & Kommunikation",
@@ -62256,6 +62660,28 @@
      "kind": "discussion",
      "summaries": [
       "Empfohlen werden Recherche zu Bewertungen, Prüfung der Eintragung als Verein, persönlicher Kontakt und das eigene Bauchgefühl als Kriterien zur Beurteilung von Tierschutzorganisationen."
+     ]
+    }
+   ],
+   "episodeCount": 1
+  },
+  {
+   "id": "siamkatzen",
+   "label": "Siamkatzen",
+   "category": "Andere Tiere",
+   "description": "Aussehen und Erkennungsmerkmale der Siamkatze.",
+   "entries": [
+    {
+     "label": "Die Siamkatze im Bonusrätsel",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:59:11",
+     "end": "1:03:04",
+     "weight": "side",
+     "kind": "discussion",
+     "summaries": [
+      "Karim lässt das Publikum anhand von Schwanz, kurzem Fell, großen Ohren und keilförmigem Kopf eine Siamkatze erraten."
      ]
     }
    ],
@@ -63138,6 +63564,28 @@
    "episodeCount": 1
   },
   {
+   "id": "tierschutzkommunikation",
+   "label": "Tierschutz vermitteln",
+   "category": "Tierschutz & Ethik",
+   "description": "Wie Tierschützer mit Bildern, Gesprächen und Beispielen unterschiedliche Menschen erreichen.",
+   "entries": [
+    {
+     "label": "Wen erreichen drastische Bilder von Tierleid?",
+     "episode": "mina-022",
+     "number": 22,
+     "title": "Glück auf, Gelsenkirchen!",
+     "start": "0:33:33",
+     "end": "0:36:21",
+     "weight": "main",
+     "kind": "expert",
+     "summaries": [
+      "Karim und Martin vergleichen konfrontative Tierschutzaktionen mit einem behutsamen Einstieg in Reportagen und beschreiben, warum sie damit unterschiedliche Menschen erreichen."
+     ]
+    }
+   ],
+   "episodeCount": 1
+  },
+  {
    "id": "tierwanderungen",
    "label": "Tierwanderungen",
    "category": "Andere Tiere",
@@ -63371,28 +63819,6 @@
    "episodeCount": 1
   },
   {
-   "id": "troedeln-im-freilauf",
-   "label": "Trödeln im Freilauf",
-   "category": "Erziehung & Training",
-   "description": "Warum Hunde unterwegs trödeln und zurückbleiben und wie man sie in der eigenen Nähe hält.",
-   "entries": [
-    {
-     "label": "Trödeln und Zurückbleiben im Freilauf",
-     "episode": "rtl-135",
-     "number": 135,
-     "title": "Herbstanfang",
-     "start": "0:21:58",
-     "end": "0:31:58",
-     "weight": "main",
-     "kind": "listener_question",
-     "summaries": [
-      "Eine Hörerin fragt, wie ihr Hund lernen kann, in ihrer Nähe zu bleiben; erklärt wird, dass Trödeln meist antrainiert ist, weil Zurückbleiben Aufmerksamkeit und Leckerli bringt, und dass Tempowechsel, Verschwinden und echte Attraktivität des Halters helfen."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
    "id": "uhus",
    "label": "Uhus",
    "category": "Andere Tiere",
@@ -63409,28 +63835,6 @@
      "kind": "discussion",
      "summaries": [
       "Katharina stellt den Uhu vor und spricht über Größenunterschiede zwischen Weibchen und Männchen, die Rufe, die Herbstbalz, das nächtliche Jagen und die Erholung der Bestände durch Schutzmaßnahmen."
-     ]
-    }
-   ],
-   "episodeCount": 1
-  },
-  {
-   "id": "umdenken-halter",
-   "label": "Umdenken bei Qualzucht-Haltern",
-   "category": "Zucht & Rassen",
-   "description": "Wie Halter von Qualzuchtrassen durch Information und emotionale Ansprache zum Umdenken bewegt werden können.",
-   "entries": [
-    {
-     "label": "Umdenken bei Haltern von Qualzuchtrassen",
-     "episode": "rtl-145",
-     "number": 145,
-     "title": "Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)",
-     "start": "1:22:37",
-     "end": "1:24:10",
-     "weight": "main",
-     "kind": "anecdote",
-     "summaries": [
-      "Am Beispiel eines bekannten Halters wird gezeigt, dass Menschen ihre Haltung zu Qualzucht ändern können, wenn sie informiert und emotional mitgenommen werden."
      ]
     }
    ],

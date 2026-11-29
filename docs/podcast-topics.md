@@ -1,23 +1,23 @@
 # Themen im Podcast „Tierisch Menschlich“
 
-Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitangaben beziehen sich auf die ausgewertete Audiofassung; durch Werbung oder abweichende Fassungen können Spotify-Zeitmarken abweichen. Erzeugt mit `scripts/podcast_index` (`python -m podcast_index build`).
+Automatisch erstellter Themenindex: 1112 Themen aus 266 von 266 Folgen. Zeitangaben beziehen sich auf die ausgewertete Audiofassung; durch Werbung oder abweichende Fassungen können Spotify-Zeitmarken abweichen. Erzeugt mit `scripts/podcast_index` (`python -m podcast_index build`).
 
 ## Übersicht
 
 | Kategorie | Themen | Themen mit ≥ 3 Folgen |
 |---|---|---|
 | Verhalten & Kommunikation | 122 | 40 |
-| Erziehung & Training | 95 | 38 |
+| Erziehung & Training | 95 | 39 |
 | Gesundheit & Medizin | 112 | 31 |
 | Ernährung | 26 | 7 |
 | Haltung & Pflege | 95 | 31 |
 | Zucht & Rassen | 88 | 32 |
-| Tierschutz & Ethik | 161 | 69 |
+| Tierschutz & Ethik | 162 | 70 |
 | Recht & Politik | 43 | 13 |
 | Hundesport & Arbeitshunde | 37 | 14 |
 | Mensch-Hund-Beziehung | 55 | 18 |
-| Wissenschaft & Forschung | 113 | 11 |
-| Andere Tiere | 162 | 40 |
+| Wissenschaft & Forschung | 114 | 11 |
+| Andere Tiere | 163 | 40 |
 
 ## Alle Themen nach Anzahl der Folgen
 
@@ -44,25 +44,26 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Zuchtauswahl nach Wesen](#zuchtselektion-wesen) | Zucht & Rassen | 16 |
 | [Graureiher am Gartenteich](#reiher-am-gartenteich) | Andere Tiere | 15 |
 | [Jagd](#jagd) | Tierschutz & Ethik | 15 |
+| [Jagdverhalten im Training](#jagdverhalten) | Erziehung & Training | 15 |
 | [Silvester](#silvester) | Verhalten & Kommunikation | 15 |
 | [Fischhaltung](#fischhaltung) | Andere Tiere | 14 |
-| [Jagdverhalten im Training](#jagdverhalten) | Erziehung & Training | 14 |
+| [Fleischkonsum und Fleischverzicht](#fleischkonsum) | Tierschutz & Ethik | 14 |
 | [Zecken und Zeckenschutz](#zecken-und-parasiten) | Gesundheit & Medizin | 14 |
-| [Fleischkonsum und Fleischverzicht](#fleischkonsum) | Tierschutz & Ethik | 13 |
 | [Kupieren](#kupieren) | Zucht & Rassen | 13 |
 | [Lebenshöfe und Gnadenhöfe](#lebenshof) | Tierschutz & Ethik | 13 |
 | [Aggressionsverhalten](#aggressionsverhalten) | Verhalten & Kommunikation | 12 |
 | [Einschläfern](#abschied-vom-hund) | Gesundheit & Medizin | 12 |
 | [Finanzierung von Tierheimen](#tierheime) | Tierschutz & Ethik | 12 |
 | [Gewalt und Zwang im Hundetraining](#gewalt-im-hundetraining) | Erziehung & Training | 12 |
+| [Hundebegegnungen](#hundebegegnungen) | Verhalten & Kommunikation | 12 |
 | [Modehunde](#modehunde) | Zucht & Rassen | 12 |
 | [Tierversuche](#tierversuche) | Tierschutz & Ethik | 12 |
+| [Vegane Hundeernährung](#vegane-hundeernaehrung) | Ernährung | 12 |
 | [Angsthunde](#angsthunde) | Verhalten & Kommunikation | 11 |
 | [Assistenzhunde](#assistenzhunde) | Hundesport & Arbeitshunde | 11 |
-| [Hundebegegnungen](#hundebegegnungen) | Verhalten & Kommunikation | 11 |
 | [Kastration](#kastration) | Gesundheit & Medizin | 11 |
 | [Novelle des Tierschutzgesetzes](#tierschutzgesetz) | Recht & Politik | 11 |
-| [Vegane Hundeernährung](#vegane-hundeernaehrung) | Ernährung | 11 |
+| [Territorialverhalten](#territorialverhalten) | Verhalten & Kommunikation | 11 |
 | [Welpenkauf und seriöse Züchter](#welpenkauf) | Zucht & Rassen | 11 |
 | [Wildtiere und Exoten in Privathaltung](#wildtiere-als-haustiere) | Tierschutz & Ethik | 11 |
 | [Zwingerhaltung](#zwingerhaltung) | Haltung & Pflege | 11 |
@@ -77,7 +78,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Rassestandards](#rassestandards) | Zucht & Rassen | 10 |
 | [Schwer vermittelbare Hunde](#vermittlung-schwieriger-hunde) | Tierschutz & Ethik | 10 |
 | [Straßenhunde](#strassenhunde) | Tierschutz & Ethik | 10 |
-| [Territorialverhalten](#territorialverhalten) | Verhalten & Kommunikation | 10 |
 | [Tierhilfe in Kriegsgebieten](#tierhilfe-ukraine) | Tierschutz & Ethik | 10 |
 | [Blühflächen für Insekten](#insektenfreundlicher-garten) | Andere Tiere | 9 |
 | [Domestikation und Abstammung des Hundes](#domestikation) | Wissenschaft & Forschung | 9 |
@@ -85,6 +85,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Geräuschangst](#geraeuschangst) | Verhalten & Kommunikation | 9 |
 | [Hundeführerschein](#hundefuehrerschein) | Recht & Politik | 9 |
 | [Hundekot und Kotbeutel](#hundekot-entsorgung) | Haltung & Pflege | 9 |
+| [Hundeschule und Trainerwahl](#hundeschule) | Erziehung & Training | 9 |
 | [Hütehunde](#huetehunde) | Hundesport & Arbeitshunde | 9 |
 | [Leinenführigkeit](#leinenfuehrigkeit) | Erziehung & Training | 9 |
 | [Tiere in Film und Fernsehen](#tiere-in-film-und-fernsehen) | Tierschutz & Ethik | 9 |
@@ -103,8 +104,8 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Hund im heißen Auto](#hund-im-auto) | Haltung & Pflege | 8 |
 | [Hund vom Züchter oder aus dem Tierschutz](#welpe-oder-erwachsener-hund) | Tierschutz & Ethik | 8 |
 | [Hundebetreuung durch Dritte](#hundebetreuung) | Haltung & Pflege | 8 |
-| [Hundeschule und Trainerwahl](#hundeschule) | Erziehung & Training | 8 |
 | [Hundesteuer](#hundesteuer) | Recht & Politik | 8 |
+| [Intelligenz und Verhalten von Schweinen](#schweine-intelligenz) | Andere Tiere | 8 |
 | [Katzenverhalten](#katzenverhalten) | Andere Tiere | 8 |
 | [Konditionierung](#konditionierung) | Verhalten & Kommunikation | 8 |
 | [Senioren als Hundehalter](#hundevermittlung-an-senioren) | Mensch-Hund-Beziehung | 8 |
@@ -124,7 +125,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Giftköder und Fressen vom Boden](#giftkoeder) | Erziehung & Training | 7 |
 | [Hund abgeben](#hundeabgabe) | Tierschutz & Ethik | 7 |
 | [Hundediebstahl](#hundediebstahl) | Tierschutz & Ethik | 7 |
-| [Intelligenz und Verhalten von Schweinen](#schweine-intelligenz) | Andere Tiere | 7 |
 | [Lebenserwartung](#lebenserwartung-hund) | Gesundheit & Medizin | 7 |
 | [Medizinische Ursachen von Verhaltensproblemen](#verhaltensdiagnostik-medizin) | Gesundheit & Medizin | 7 |
 | [Reisen und Urlaub mit Hund](#reisen-mit-hund) | Haltung & Pflege | 7 |
@@ -152,8 +152,10 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Rassebeschreibungen](#rassebeschreibungen-kritik) | Zucht & Rassen | 6 |
 | [Regeln, Grenzen und Konsequenz](#regeln-und-grenzen) | Erziehung & Training | 6 |
 | [Reizschwelle und Nervenstärke](#sensible-hunde) | Verhalten & Kommunikation | 6 |
+| [Schweinehaltung](#schweinehaltung) | Andere Tiere | 6 |
 | [Show- und Arbeitslinien](#zuchtlinien) | Zucht & Rassen | 6 |
 | [Spielverhalten](#spielverhalten) | Verhalten & Kommunikation | 6 |
+| [Therapie- und Besuchshunde](#therapiehunde) | Mensch-Hund-Beziehung | 6 |
 | [Tiergestützte Therapie](#tiergestuetzte-therapie) | Mensch-Hund-Beziehung | 6 |
 | [Tierkommunikation](#tierkommunikation) | Wissenschaft & Forschung | 6 |
 | [Tiermedizinische Hilfe für Bedürftige](#mobile-tierarztpraxis) | Tierschutz & Ethik | 6 |
@@ -175,12 +177,10 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Neuer Hund nach dem Verlust](#neuer-hund-nach-verlust) | Mensch-Hund-Beziehung | 5 |
 | [Orcas](#orcas) | Andere Tiere | 5 |
 | [Ressourcenverteidigung](#ressourcenverteidigung) | Verhalten & Kommunikation | 5 |
-| [Schweinehaltung](#schweinehaltung) | Andere Tiere | 5 |
 | [Seniorhunde aus dem Tierschutz](#tierschutz-vermittlung) | Tierschutz & Ethik | 5 |
 | [Spenden im Tierschutz](#tierschutz-spenden) | Tierschutz & Ethik | 5 |
 | [Sprachverständnis von Hunden](#wortverstaendnis-hund) | Wissenschaft & Forschung | 5 |
 | [Spürhunde](#spuerhunde) | Hundesport & Arbeitshunde | 5 |
-| [Therapie- und Besuchshunde](#therapiehunde) | Mensch-Hund-Beziehung | 5 |
 | [Tiere im Flugzeug](#tiertransport-flugzeug) | Haltung & Pflege | 5 |
 | [Tierleid in sozialen Medien](#tierquaelerei-social-media) | Tierschutz & Ethik | 5 |
 | [Tiermedizinstudium](#tiermedizinstudium) | Tierschutz & Ethik | 5 |
@@ -228,6 +228,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Impfungen](#impfungen) | Gesundheit & Medizin | 4 |
 | [Impulskontrolle](#impulskontrolle) | Erziehung & Training | 4 |
 | [Klimawandel und Tierwelt](#klimakrise-und-tiere) | Wissenschaft & Forschung | 4 |
+| [Kognitive Dissonanz beim Tierkonsum](#kognitive-dissonanz-tierkonsum) | Tierschutz & Ethik | 4 |
 | [Kot- und Urinproben](#kotproben) | Gesundheit & Medizin | 4 |
 | [Lebensweise von Wölfen](#woelfe) | Andere Tiere | 4 |
 | [Leinenaggression](#leinenaggression) | Verhalten & Kommunikation | 4 |
@@ -283,10 +284,12 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Ehrliche Rasseinformation von Züchtern](#zuechterauswahl) | Zucht & Rassen | 3 |
 | [Empathie bei Tieren](#empathie-bei-tieren) | Wissenschaft & Forschung | 3 |
 | [Erbrechen beim Hund](#erbrechen-beim-hund) | Gesundheit & Medizin | 3 |
+| [Ethik der Tierhaltung](#tierethik-grundfragen) | Tierschutz & Ethik | 3 |
 | [Fehlverknüpfungen](#fehlverknuepfung) | Verhalten & Kommunikation | 3 |
 | [Ferndiagnosen](#ferndiagnose) | Erziehung & Training | 3 |
 | [Fleischindustrie](#fleischindustrie) | Tierschutz & Ethik | 3 |
 | [Flexileine](#flexileine) | Erziehung & Training | 3 |
+| [Freilauf und Verantwortung](#freilauf-in-der-stadt) | Erziehung & Training | 3 |
 | [Futterklau](#futterklau) | Verhalten & Kommunikation | 3 |
 | [Futtermittelallergie und -unverträglichkeit](#futtermittelallergie) | Ernährung | 3 |
 | [Futterverweigerung](#futterverweigerung) | Ernährung | 3 |
@@ -313,7 +316,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Katzen](#katzen) | Andere Tiere | 3 |
 | [Kettenhaltung](#kettenhaltung) | Haltung & Pflege | 3 |
 | [Kindern die Nutztierhaltung erklären](#bildung-tierschutz-kinder) | Tierschutz & Ethik | 3 |
-| [Kognitive Dissonanz beim Tierkonsum](#kognitive-dissonanz-tierkonsum) | Tierschutz & Ethik | 3 |
 | [Kryptorchismus](#kryptorchismus) | Gesundheit & Medizin | 3 |
 | [Kälteschutz für Hunde](#hundemantel-kaelteschutz) | Haltung & Pflege | 3 |
 | [Körperbau im Rassestandard](#koerperbau-hund) | Zucht & Rassen | 3 |
@@ -381,7 +383,9 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Bauchgefühl im Umgang mit dem Hund](#mensch-hund-beziehung-emotionen) | Mensch-Hund-Beziehung | 2 |
 | [Bedürfnisse des Hundes verstehen](#beduerfnisse-des-hundes) | Mensch-Hund-Beziehung | 2 |
 | [Belastung der Meere](#meere-belastung) | Tierschutz & Ethik | 2 |
+| [Belastungstests für kurzköpfige Rassen](#belastungstest-zucht) | Zucht & Rassen | 2 |
 | [Beschäftigung von Großkatzen](#grosskatzenhaltung) | Andere Tiere | 2 |
+| [Beschäftigung zu Hause](#beschaeftigung-zuhause) | Haltung & Pflege | 2 |
 | [Beutelwolf](#beutelwolf) | Andere Tiere | 2 |
 | [Biber](#biber) | Andere Tiere | 2 |
 | [Blinde Hunde](#blinde-hunde) | Haltung & Pflege | 2 |
@@ -399,7 +403,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Erfolg und Scheitern von Adoptionen](#tierheimvermittlung) | Tierschutz & Ethik | 2 |
 | [Ergrauen durch Stress](#ergrauen-durch-stress) | Wissenschaft & Forschung | 2 |
 | [Erlernte Hilflosigkeit](#erlernte-hilflosigkeit) | Verhalten & Kommunikation | 2 |
-| [Ethik der Tierhaltung](#tierethik-grundfragen) | Tierschutz & Ethik | 2 |
 | [Ethik in der Tiermedizin](#gespaltene-ethik-tiermedizin) | Tierschutz & Ethik | 2 |
 | [Euthanasie großer Wildtiere](#euthanasie-wildtiere) | Andere Tiere | 2 |
 | [Evolution und Aussterben](#evolution) | Wissenschaft & Forschung | 2 |
@@ -415,7 +418,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Forderungsverhalten und Verwöhnung](#beeinflussung-mensch-hund) | Mensch-Hund-Beziehung | 2 |
 | [Forschung zur Mensch-Tier-Beziehung](#mensch-tier-beziehung) | Wissenschaft & Forschung | 2 |
 | [Frans de Waal](#frans-de-waal) | Wissenschaft & Forschung | 2 |
-| [Freilauf und Verantwortung](#freilauf-in-der-stadt) | Erziehung & Training | 2 |
 | [Frustrationstoleranz](#frustrationstoleranz) | Verhalten & Kommunikation | 2 |
 | [Fuchsjagd](#fuchsjagd) | Tierschutz & Ethik | 2 |
 | [Fuchswelpen erkennen](#fuchswelpen-erkennen) | Andere Tiere | 2 |
@@ -471,7 +473,9 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Kastenstand und Ferkelschutzkorb](#kastenstand) | Tierschutz & Ethik | 2 |
 | [Katzen einfangen und sichern](#katzen-einfangen) | Andere Tiere | 2 |
 | [Kauartikel](#kauartikel) | Ernährung | 2 |
+| [Kaufentscheidung für Qualzuchtrassen](#kaufentscheidung-rassewahl) | Zucht & Rassen | 2 |
 | [Kindchenschema](#kindchenschema) | Zucht & Rassen | 2 |
+| [Klickertraining](#klicker-alternativen) | Erziehung & Training | 2 |
 | [Kognitionsforschung beim Hund](#kognitionsforschung-hund) | Wissenschaft & Forschung | 2 |
 | [Kommunikation von Katzen](#katzensprache) | Andere Tiere | 2 |
 | [Kopfhalfter und Führgeschirr](#halti-kopfhalfter) | Haltung & Pflege | 2 |
@@ -489,6 +493,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Läufigkeit und Verhalten](#laeufigkeit) | Verhalten & Kommunikation | 2 |
 | [Medical Training](#medical-training) | Erziehung & Training | 2 |
 | [Menschen im Tierschutz](#tierschutzarbeit-mit-menschen) | Tierschutz & Ethik | 2 |
+| [Milchproduktion](#milchviehhaltung) | Tierschutz & Ethik | 2 |
 | [Mondioring](#mondioring) | Hundesport & Arbeitshunde | 2 |
 | [Moorschutz](#moorschutz) | Wissenschaft & Forschung | 2 |
 | [Mythos: Ein Wurf tut der Hündin gut](#mythos-wurf-gesundheit) | Gesundheit & Medizin | 2 |
@@ -503,6 +508,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Persönlichkeit von Hunden](#persoenlichkeit-hunde) | Verhalten & Kommunikation | 2 |
 | [Pferde im Mittelalter](#pferde-geschichte) | Andere Tiere | 2 |
 | [Pferdegesundheit](#pferdegesundheit) | Andere Tiere | 2 |
+| [Pferdekutschen](#pferdekutschen) | Tierschutz & Ethik | 2 |
 | [Pflanzliches Eiweiß](#ernaehrung-protein) | Ernährung | 2 |
 | [Privates Engagement im Tierschutz](#tierschutz-engagement) | Tierschutz & Ethik | 2 |
 | [Qualität von Hundefutter](#hundefutter) | Ernährung | 2 |
@@ -520,11 +526,13 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Schlafverhalten](#schlafverhalten) | Verhalten & Kommunikation | 2 |
 | [Schlangen](#schlangen) | Andere Tiere | 2 |
 | [Schlechtes Gewissen und Verbote](#verbote-verstehen) | Verhalten & Kommunikation | 2 |
+| [Schleppleine](#schleppleine) | Erziehung & Training | 2 |
 | [Schliefanlagen](#schliefanlagen) | Tierschutz & Ethik | 2 |
 | [Schmerzempfinden bei Tieren](#schmerzempfinden-tiere) | Wissenschaft & Forschung | 2 |
 | [Schmerzen erkennen](#schmerzen-erkennen) | Gesundheit & Medizin | 2 |
 | [Schnappen bei Körperkontakt](#aggression-ursachen) | Verhalten & Kommunikation | 2 |
 | [Schokolade als Gift für Hunde](#schokolade-giftig) | Ernährung | 2 |
+| [Selbstwirksamkeit bei Hunden und Kindern](#selbstwirksamkeit) | Mensch-Hund-Beziehung | 2 |
 | [Sexualverhalten von Rüden](#sexualverhalten-rueden) | Verhalten & Kommunikation | 2 |
 | [Sicherheit am Wasser](#hund-am-wasser) | Haltung & Pflege | 2 |
 | [Sicherung ängstlicher Hunde](#angsthunde-sicherung) | Haltung & Pflege | 2 |
@@ -554,8 +562,10 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Treibhunde](#treibhunde-huetehunde) | Hundesport & Arbeitshunde | 2 |
 | [Treppensteigen](#treppenlaufen) | Haltung & Pflege | 2 |
 | [Trophäenjagd](#jagd-trophaeenjagd) | Tierschutz & Ethik | 2 |
+| [Trödeln im Freilauf](#troedeln-im-freilauf) | Erziehung & Training | 2 |
 | [Typische Trainingsbaustellen](#hundetraining-alltagsprobleme) | Erziehung & Training | 2 |
 | [Tötungsstationen](#toetungsstationen) | Tierschutz & Ethik | 2 |
+| [Umdenken bei Qualzucht-Haltern](#umdenken-halter) | Zucht & Rassen | 2 |
 | [Umweltgewöhnung](#umweltgewoehnung) | Erziehung & Training | 2 |
 | [Umzug und Veränderungen im Zuhause](#hoererfrage-umzug-mit-hund) | Haltung & Pflege | 2 |
 | [Unerwünschten Hundekontakt ablehnen](#grenzen-setzen-hundekontakt) | Mensch-Hund-Beziehung | 2 |
@@ -646,9 +656,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Begleitung schwerkranker Hunde](#schwerkranker-hund-begleiten) | Gesundheit & Medizin | 1 |
 | [Begriff Kampfhund](#kampfhund-begriff) | Zucht & Rassen | 1 |
 | [Beißhemmung](#beisshemmung-und-eskalation) | Verhalten & Kommunikation | 1 |
-| [Belastungstests für kurzköpfige Rassen](#belastungstest-zucht) | Zucht & Rassen | 1 |
 | [Beruhigungsmusik für Hunde](#hundemythen) | Verhalten & Kommunikation | 1 |
-| [Beschäftigung zu Hause](#beschaeftigung-zuhause) | Haltung & Pflege | 1 |
 | [Beutetrieb im Hundesport](#beutetrieb) | Hundesport & Arbeitshunde | 1 |
 | [Binturong](#binturong) | Andere Tiere | 1 |
 | [Biodiversität und Landwirtschaft](#biodiversitaet-landwirtschaft) | Wissenschaft & Forschung | 1 |
@@ -840,6 +848,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Jagdhunde in Jägerhand](#jagdhunde-in-jaegerhand) | Hundesport & Arbeitshunde | 1 |
 | [Jagdhundeausbildung](#jagdhundeausbildung) | Hundesport & Arbeitshunde | 1 |
 | [Jagdstrategien im Tierreich](#tierische-jagdstrategien) | Andere Tiere | 1 |
+| [Jagdverhalten von Bonobos](#jagdverhalten-bonobos) | Wissenschaft & Forschung | 1 |
 | [Jane Goodall und die Verhaltensforschung](#verhaltensforschung-geschichte) | Wissenschaft & Forschung | 1 |
 | [Junger oder erwachsener Hund](#jungerhund-energie) | Haltung & Pflege | 1 |
 | [Jungfernzeugung](#jungfernzeugung) | Wissenschaft & Forschung | 1 |
@@ -857,7 +866,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Kastrationschip](#kastrationschip) | Gesundheit & Medizin | 1 |
 | [Kastrationszeitpunkt](#kastrationszeitpunkt) | Gesundheit & Medizin | 1 |
 | [Katzenerziehung](#katzenverhalten-training) | Andere Tiere | 1 |
-| [Kaufentscheidung für Qualzuchtrassen](#kaufentscheidung-rassewahl) | Zucht & Rassen | 1 |
 | [Kennzeichnungs- und Registrierungspflicht](#kennzeichnungspflicht-hunde) | Recht & Politik | 1 |
 | [Kinder auf den Hundeeinzug vorbereiten](#kind-und-hund-einzug) | Mensch-Hund-Beziehung | 1 |
 | [Kinder beim Gassigehen](#kinder-gassi) | Haltung & Pflege | 1 |
@@ -865,7 +873,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Kinderleinen](#kinderleine-vergleich-hund) | Mensch-Hund-Beziehung | 1 |
 | [Klassische Reitlehre](#reitlehre) | Andere Tiere | 1 |
 | [Kleine Schritte im Tierschutz](#tierschutz-kompromisse) | Tierschutz & Ethik | 1 |
-| [Klickertraining](#klicker-alternativen) | Erziehung & Training | 1 |
 | [Klimaresiliente Wälder](#klimaresiliente-waelder) | Wissenschaft & Forschung | 1 |
 | [Klimaschutz](#klimaschutz-und-tiere) | Recht & Politik | 1 |
 | [Kommunikation über Kotgeruch](#kot-geruch-kommunikation) | Wissenschaft & Forschung | 1 |
@@ -911,7 +918,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Messbare Tierwohl-Indikatoren](#tierwohl-indikatoren-forschung) | Wissenschaft & Forschung | 1 |
 | [Meute und Rudel](#meute-und-rudel) | Verhalten & Kommunikation | 1 |
 | [Mikrobiom](#mikrobiom) | Wissenschaft & Forschung | 1 |
-| [Milchproduktion](#milchviehhaltung) | Tierschutz & Ethik | 1 |
 | [Mimik des Hundes](#mimik-hund) | Verhalten & Kommunikation | 1 |
 | [Missstände in der Schweinemast](#schweinemast) | Tierschutz & Ethik | 1 |
 | [Mit Hund in Seenot](#hund-auf-hochsee) | Mensch-Hund-Beziehung | 1 |
@@ -950,7 +956,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Pferde im Karneval](#pferde-im-karneval) | Tierschutz & Ethik | 1 |
 | [Pferdeanhänger im Straßenverkehr](#tiertransport) | Andere Tiere | 1 |
 | [Pferdeausbildung und Gebiss](#pferdeausbildung) | Andere Tiere | 1 |
-| [Pferdekutschen](#pferdekutschen) | Tierschutz & Ethik | 1 |
 | [Pflanzenintelligenz](#pflanzenintelligenz) | Wissenschaft & Forschung | 1 |
 | [Pfotengesundheit](#pfotengesundheit) | Gesundheit & Medizin | 1 |
 | [Pfotenpflege](#pfotenpflege) | Haltung & Pflege | 1 |
@@ -992,7 +997,6 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Schildkröten](#schildkroeten) | Andere Tiere | 1 |
 | [Schlafbedürfnis von Welpen](#welpen-schlafbeduerfnis) | Haltung & Pflege | 1 |
 | [Schlaufzügel](#schlaufzuegel) | Tierschutz & Ethik | 1 |
-| [Schleppleine](#schleppleine) | Erziehung & Training | 1 |
 | [Schmerzen bei Kaninchen erkennen](#schmerzerkennung-kleintiere) | Andere Tiere | 1 |
 | [Schnecken](#schnecken) | Andere Tiere | 1 |
 | [Schonkost bei Durchfall](#durchfall-hund) | Ernährung | 1 |
@@ -1009,13 +1013,13 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Seepferdchen](#seepferdchen) | Andere Tiere | 1 |
 | [Selbstbefriedigung bei Hunden](#masturbation-hund) | Verhalten & Kommunikation | 1 |
 | [Selbstmedikation bei Tieren](#selbstmedikation-tiere) | Wissenschaft & Forschung | 1 |
-| [Selbstwirksamkeit bei Hunden und Kindern](#selbstwirksamkeit) | Mensch-Hund-Beziehung | 1 |
 | [Selektion kranker Welpen durch die Mutter](#welpenaufzucht-muttertier) | Verhalten & Kommunikation | 1 |
 | [Selfies mit Wildtieren](#wildtier-selfies) | Tierschutz & Ethik | 1 |
 | [Seminare für Hundehalter](#hundewissen-seminar) | Erziehung & Training | 1 |
 | [Sender an Walen](#wal-tracking) | Wissenschaft & Forschung | 1 |
 | [Sensible Sozialisierungsphase](#sozialisierungsphase) | Verhalten & Kommunikation | 1 |
 | [Seriöse Tierschutzvereine erkennen](#serioeser-tierschutzverein) | Tierschutz & Ethik | 1 |
+| [Siamkatzen](#siamkatzen) | Andere Tiere | 1 |
 | [Sicht der Landwirte](#landwirte-perspektive) | Tierschutz & Ethik | 1 |
 | [Sichtbarkeit im Dunkeln](#sichtbarkeit-dunkelheit) | Haltung & Pflege | 1 |
 | [Sichtzeichen und Pfeifsignale](#koerpersprache-signale) | Erziehung & Training | 1 |
@@ -1054,6 +1058,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Tierfilme drehen](#tierfilm-produktion) | Andere Tiere | 1 |
 | [Tierheime und politische Haltung](#tierheime-und-politik) | Tierschutz & Ethik | 1 |
 | [Tiermisshandlung durch Kinder und Jugendliche](#tiermisshandlung) | Tierschutz & Ethik | 1 |
+| [Tierschutz vermitteln](#tierschutzkommunikation) | Tierschutz & Ethik | 1 |
 | [Tierwanderungen](#tierwanderungen) | Andere Tiere | 1 |
 | [Tierwelt der Antarktis](#antarktis-tierwelt) | Andere Tiere | 1 |
 | [Tierwissen in Höhlenmalereien](#tierwissen-hoehlenmalerei) | Wissenschaft & Forschung | 1 |
@@ -1064,9 +1069,7 @@ Automatisch erstellter Themenindex: 1109 Themen aus 265 von 265 Folgen. Zeitanga
 | [Trauma nach Hundeangriffen](#hundeattacken-trauma) | Verhalten & Kommunikation | 1 |
 | [Tränen bei Hunden](#weinende-hunde) | Wissenschaft & Forschung | 1 |
 | [Tränenkanäle](#traenenkanaele) | Gesundheit & Medizin | 1 |
-| [Trödeln im Freilauf](#troedeln-im-freilauf) | Erziehung & Training | 1 |
 | [Uhus](#uhus) | Andere Tiere | 1 |
-| [Umdenken bei Qualzucht-Haltern](#umdenken-halter) | Zucht & Rassen | 1 |
 | [Umgang mit Rindern in der Tiermedizin](#rinderbehandlung) | Tierschutz & Ethik | 1 |
 | [Umwelteinflüsse auf den Charakter](#praegung-und-umwelteinfluss) | Verhalten & Kommunikation | 1 |
 | [Umweltgifte](#umweltgifte-und-tiere) | Tierschutz & Ethik | 1 |
@@ -1237,6 +1240,23 @@ _Aggression als biologisch normales Verhalten beim Hund und ihre Eskalationsstuf
 - Folge 52 „Richtig Helfen, fliegende Kotbeutel & der Weimaraner“ ab 0:52:27: Fallbeispiel eines Weimaraners, der schnappt: Rütter erklärt die Abgrenzung von Futter- und Beuteaggression und wie rassetypische Wehrhaftigkeit bei Fehlhaltung eskaliert.
 - Folge 8 „Böse Hunde, gute Hunde“ ab 0:07:32: Erläuterung des Aggressionsmodells von Dorit Feddersen-Petersen von Drohen auf Distanz bis ungehemmtes Beschädigen und das Problem weggezüchteter Zwischenstufen bei Terriern.
 
+<a id="hundebegegnungen"></a>
+#### Hundebegegnungen · 12 Folgen
+_Wie man sich bei Begegnungen mit fremden oder aufdringlichen Hunden verhält und seinen eigenen Hund schützt._
+
+- Folge 237 „Der Pudelschreck von Italien“ ab 0:24:16: Anlass einer aufdringlichen Hundebegegnung in Italien: Martin erklärt, dass Hunde Schutz durch den Menschen brauchen und empfiehlt eine Moxon-Leine, um fremde Hunde deeskalierend aus der Situation zu führen.
+- Folge 150 „Eine Laune der Natur“ ab 0:01:53: Zuschrift einer Halterin eines Tierschutz-Malinois-Mischlings über einen unangeleinten Fremdhund; Martin Rütter appelliert, vor Begegnungen zu kommunizieren, Hunde anzuleinen und Halter schwieriger Hunde zu unterstützen.
+- Folge 149 „Sexmonster, Filmtiere & Schildkröten-Urteil“ ab 0:53:46: Martin schildert eine Begegnung mit einem stark sexuell motivierten, unkontrollierten Rüden, das deutliche Abwehrverhalten seiner Hündin Emma, deren Trainingsfortschritt sowie den Streit mit der uneinsichtigen Halterin und den Hinweis auf Kastration.
+- Folge 105 „Geiselnahme, skurrile Wildtiere & 1,5 Grad wärmer“ ab 1:06:11: Rütter schildert gehäufte Unverträglichkeiten bei Dalmatinern gegenüber Artgenossen und empfiehlt frühe Sozialisierung sowie konsequentes Unterbinden von Rüpeleien.
+- Folge 93 „Ebay, Aquadom & Frohe Weihnachten“ ab 0:00:37: Katharina berichtet von einem fremden, aufdringlich schnüffelnden Kleinhund, der nicht abrufbar war, und wie sie versuchte, sich körperlich dazwischen zu stellen.
+- Folge 85 „Suppenattacke, Rudelbegegnung & 1 eiliger Aufruf!!“ ab 0:33:47: Unterschied zwischen Rudel und Aggregation, warum lose Hundegruppen dynamischer und stressiger für den angeleinten Hund sind, und praktische Strategien wie Tempo rausnehmen, Anleinen, Moxon-Leine oder Ablenkung mit Futter.
+- Folge 83 „Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten“ ab 1:15:01 (kurz): Katharina Adick beobachtet, dass spontane Kontakte zu fremden Hunden heute seltener sind, weil Halter Begegnungen bewusster vermeiden.
+- Folge 29 „Ein Charthit, ein Hundetrockenzelt und ein Tipp, der Leben rettet“ ab 0:48:14: Antwort auf eine Hörerfrage: Dynamik herausnehmen, stehen bleiben, direkten Blickkontakt meiden, seitlich wegdrehen und ruhig rückwärts gehen statt Weglaufen oder gespieltes Selbstbewusstsein.
+- Folge 19 „Handgemenge auf der Hundewiese, Ursachen für Aggression & Training mit einem misshandelten Hund“ ab 0:19:30: Kritik daran, dass Halter mit freilaufenden Hunden absichtlich dicht an angeleinte, unsichere Hunde herangehen, obwohl die Leine ein klares Signal für den Wunsch nach Distanz ist.
+- Folge 12 „Die ganze Wahrheit“ ab 0:50:30: Marleen berichtet von einer engen Begegnung, bei der ihre junge Hündin einen Rüden bedrängte und der Halter spontan eine Verpaarung vorschlug; nebenbei wird die Geschlechtsreife von Welpen thematisiert.
+- Folge 9 „Verquerdenker, Hundepubertät & eine bittere Niederlage“ ab 0:47:28: Kritik am Satz, Hunde würden Konflikte selbst regeln: ohne Rudelverband gibt es nichts zu regeln, Mobbing führt zu defensiver und später offensiver Aggression, Halter sollten Hunde abrufen, anleinen und sich kurz absprechen.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:13:13 (kurz): Martin erklärt, warum er das Gehen auf beiden Seiten übt und sich bei einer Begegnung zwischen den eigenen und den entgegenkommenden Hund stellt.
+
 <a id="angsthunde"></a>
 #### Angsthunde · 11 Folgen
 _Wie man sehr ängstlichen und unsicheren Hunden im Alltag hilft, sich ihnen ohne Bedrängen nähert und sie kleinschrittig trainiert._
@@ -1256,21 +1276,22 @@ _Wie man sehr ängstlichen und unsicheren Hunden im Alltag hilft, sich ihnen ohn
 - Folge 15 „Fettige Ohren und Albtraumbabys“ ab 0:23:36: Martin beschreibt den Fall eines von Jugendlichen gequälten Australian Shepherd und das schrittweise Training, bei dem die Halterin Menschen dirigierte, damit der Hund lernt, sich auf sie zu verlassen.
 - Folge 7 „Von Walen und Menschen“ ab 0:49:29: Rütter erzählt von einem Clown, dessen Border Collie aus der Arbeitslinie schlecht sozialisiert war, Angst vor herankommenden Kindern zeigte und kein Bleib im Ruhehaus halten konnte.
 
-<a id="hundebegegnungen"></a>
-#### Hundebegegnungen · 11 Folgen
-_Wie man sich bei Begegnungen mit fremden oder aufdringlichen Hunden verhält und seinen eigenen Hund schützt._
+<a id="territorialverhalten"></a>
+#### Territorialverhalten · 11 Folgen
+_Wie Hunde ihr Revier verteidigen, woran man territoriales Drohen erkennt und wie man es im Training kontrolliert._
 
-- Folge 237 „Der Pudelschreck von Italien“ ab 0:24:16: Anlass einer aufdringlichen Hundebegegnung in Italien: Martin erklärt, dass Hunde Schutz durch den Menschen brauchen und empfiehlt eine Moxon-Leine, um fremde Hunde deeskalierend aus der Situation zu führen.
-- Folge 150 „Eine Laune der Natur“ ab 0:01:53: Zuschrift einer Halterin eines Tierschutz-Malinois-Mischlings über einen unangeleinten Fremdhund; Martin Rütter appelliert, vor Begegnungen zu kommunizieren, Hunde anzuleinen und Halter schwieriger Hunde zu unterstützen.
-- Folge 149 „Sexmonster, Filmtiere & Schildkröten-Urteil“ ab 0:53:46: Martin schildert eine Begegnung mit einem stark sexuell motivierten, unkontrollierten Rüden, das deutliche Abwehrverhalten seiner Hündin Emma, deren Trainingsfortschritt sowie den Streit mit der uneinsichtigen Halterin und den Hinweis auf Kastration.
-- Folge 105 „Geiselnahme, skurrile Wildtiere & 1,5 Grad wärmer“ ab 1:06:11: Rütter schildert gehäufte Unverträglichkeiten bei Dalmatinern gegenüber Artgenossen und empfiehlt frühe Sozialisierung sowie konsequentes Unterbinden von Rüpeleien.
-- Folge 93 „Ebay, Aquadom & Frohe Weihnachten“ ab 0:00:37: Katharina berichtet von einem fremden, aufdringlich schnüffelnden Kleinhund, der nicht abrufbar war, und wie sie versuchte, sich körperlich dazwischen zu stellen.
-- Folge 85 „Suppenattacke, Rudelbegegnung & 1 eiliger Aufruf!!“ ab 0:33:47: Unterschied zwischen Rudel und Aggregation, warum lose Hundegruppen dynamischer und stressiger für den angeleinten Hund sind, und praktische Strategien wie Tempo rausnehmen, Anleinen, Moxon-Leine oder Ablenkung mit Futter.
-- Folge 83 „Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten“ ab 1:15:01 (kurz): Katharina Adick beobachtet, dass spontane Kontakte zu fremden Hunden heute seltener sind, weil Halter Begegnungen bewusster vermeiden.
-- Folge 29 „Ein Charthit, ein Hundetrockenzelt und ein Tipp, der Leben rettet“ ab 0:48:14: Antwort auf eine Hörerfrage: Dynamik herausnehmen, stehen bleiben, direkten Blickkontakt meiden, seitlich wegdrehen und ruhig rückwärts gehen statt Weglaufen oder gespieltes Selbstbewusstsein.
-- Folge 19 „Handgemenge auf der Hundewiese, Ursachen für Aggression & Training mit einem misshandelten Hund“ ab 0:19:30: Kritik daran, dass Halter mit freilaufenden Hunden absichtlich dicht an angeleinte, unsichere Hunde herangehen, obwohl die Leine ein klares Signal für den Wunsch nach Distanz ist.
-- Folge 12 „Die ganze Wahrheit“ ab 0:50:30: Marleen berichtet von einer engen Begegnung, bei der ihre junge Hündin einen Rüden bedrängte und der Halter spontan eine Verpaarung vorschlug; nebenbei wird die Geschlechtsreife von Welpen thematisiert.
-- Folge 9 „Verquerdenker, Hundepubertät & eine bittere Niederlage“ ab 0:47:28: Kritik am Satz, Hunde würden Konflikte selbst regeln: ohne Rudelverband gibt es nichts zu regeln, Mobbing führt zu defensiver und später offensiver Aggression, Halter sollten Hunde abrufen, anleinen und sich kurz absprechen.
+- Folge 236 „Sternzeichen Bergziege“ ab 0:20:47 (kurz): Mastiffs gelten als phlegmatisch und reizfest, können aber bei territorialem Verhalten kaum gehalten werden, weshalb Training auf Impulskontrolle statt Körperkraft setzen muss.
+- Folge 185 „Genug ist genug“ ab 0:31:57: Erklärt wird das rassetypische Anschleichen mit gesenktem Nasenrücken bei Rhodesian Ridgeback, Hovawart oder Schäferhund als territoriales Drohen und wie sich daraus über Jahre ernste Konflikte entwickeln können.
+- Folge 166 „Zwingerclub“ ab 0:25:37 (kurz): Luna zeigt starke Wachsamkeit und Jagdpassion und meldet einen Traktor, der an untypischer Stelle fährt.
+- Folge 111 „"Hundjes", Schreckreiz & Italopop“ ab 0:44:16: Erläuterung, wie beim Leonberger durch freien Gartenzugang ein starkes Territorialverhalten entsteht, und welche frühe Sozialisierung mit fremden Menschen und Hunden nötig ist, um übermäßige Aggression zu vermeiden.
+- Folge 97 „Blue Monday, warme Omas & Karnevalspferde“ ab 0:17:48: Erläutert wird, wie ausgeprägte Wachsamkeit und Territorialaggression beim Cane Corso zum Problem werden können, welche Rolle Zucht, Erziehung und Sozialisierung spielen und welche Krankheiten (HD, ED, Herz, Augen) typisch sind.
+- Folge 44 „Geteiltes Sorgerecht für Tiere, falsches Mäusegulasch & Zwangspause für Polizeihunde“ ab 0:56:42: Rütter beschreibt den Ridgeback als sehr sensiblen, territorialen und wachsamen Hund ohne Unterwolle, der viel Hundeerfahrung, Konsequenz und Wetterschutz braucht. Rütter erklärt am Beispiel junger Ridgebacks und Hovawarts, dass das nach vorn abgeduckte Anschleichen auf andere Hunde eine territoriale Drohung aus dem Jagdverhalten ist und früh beeinflusst werden muss.
+- Folge 31 „Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst“ ab 0:17:45: Im Urlaub zeigt Alma wieder territoriale Tendenzen und geht Menschen an, die sich schnell durch die Wohnung bewegen – für Außenstehende wirkt das freundlich, ist aber Drohverhalten.
+- Folge 31 „Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst“ ab 0:20:25: Hunde beanspruchen Territorium auch unterwegs – vom Biergartentisch bis zum Hotelflur – wobei Hovawart, Leonberger oder Herdenschutzhunde deutlich stärker dazu neigen als Labrador oder Golden Retriever.
+- Folge 3 „Spielverderber, Drogen und der Klimawandel“ ab 0:16:02 (kurz): Erklärung, wie aus Territorialaggression gegenüber dem wiederkehrenden Postboten Frustrationsaggression werden kann.
+- Folge 1 „Wie alles begann“ ab 0:03:30 (kurz): Katharina Adick beschreibt, wie ihre Hündin aufstehende Gäste sofort mit der Nase kontrolliert, was als territoriales bzw. maßregelndes Verhalten gedeutet wird.
+- Folge 1 „Wir sind wieder da -  Tierisch Menschlich kehrt zurück!“ ab 0:22:41: Wie sich territoriale Skepsis bei jungen Hunden zunächst unauffällig zeigt und erst mit der Reife zu vehementem Verhalten führen kann.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 1:26:06: Martin erläutert am Beispiel des Kleinpudels, wie die Halterin den ersten Kontakt mit Besuchern übernehmen und ihren Hund erst danach zur Begrüßung dazuholen kann.
 
 <a id="angst-vor-hunden"></a>
 #### Angst vor Hunden · 10 Folgen
@@ -1302,22 +1323,6 @@ _Wie mehrere Hunde in einem Haushalt miteinander umgehen, wann Konflikte entsteh
 - Folge 65 „Ein Keks mit Folgen, Körpersprache für Hunde & schöne Geschenke“ ab 1:01:56: Rütter schildert eine Beißerei zwischen seinen Hündinnen Emma und Luna wegen eines übersehenen Kekses, die Rolle von Emmas Futteraggression und mangelnder Sozialisierung sowie sein Management über 48 Stunden mit Box, Nähe, Regeln und getrennten Erfahrungen.
 - Folge 11 „Abhaken & Aufräumen“ ab 0:30:45: Beschrieben wird, wie die hundeunerfahrene Emma sich erst an den Welpen Luna gewöhnen musste und die beiden heute kernig, aber verträglich spielen, obwohl Emma kein Gruppenhund ist.
 - Folge 5 „Wolf & Hund, Futterbeuteltraining und eine besondere Gästin“ ab 0:19:42: Martin schildert, wie die unsichere Emma auf den Welpen Luna reagierte und über Lunas klare Kommunikation selbst Hundesprache nachlernte.
-
-<a id="territorialverhalten"></a>
-#### Territorialverhalten · 10 Folgen
-_Wie Hunde ihr Revier verteidigen, woran man territoriales Drohen erkennt und wie man es im Training kontrolliert._
-
-- Folge 236 „Sternzeichen Bergziege“ ab 0:20:47 (kurz): Mastiffs gelten als phlegmatisch und reizfest, können aber bei territorialem Verhalten kaum gehalten werden, weshalb Training auf Impulskontrolle statt Körperkraft setzen muss.
-- Folge 185 „Genug ist genug“ ab 0:31:57: Erklärt wird das rassetypische Anschleichen mit gesenktem Nasenrücken bei Rhodesian Ridgeback, Hovawart oder Schäferhund als territoriales Drohen und wie sich daraus über Jahre ernste Konflikte entwickeln können.
-- Folge 166 „Zwingerclub“ ab 0:25:37 (kurz): Luna zeigt starke Wachsamkeit und Jagdpassion und meldet einen Traktor, der an untypischer Stelle fährt.
-- Folge 111 „"Hundjes", Schreckreiz & Italopop“ ab 0:44:16: Erläuterung, wie beim Leonberger durch freien Gartenzugang ein starkes Territorialverhalten entsteht, und welche frühe Sozialisierung mit fremden Menschen und Hunden nötig ist, um übermäßige Aggression zu vermeiden.
-- Folge 97 „Blue Monday, warme Omas & Karnevalspferde“ ab 0:17:48: Erläutert wird, wie ausgeprägte Wachsamkeit und Territorialaggression beim Cane Corso zum Problem werden können, welche Rolle Zucht, Erziehung und Sozialisierung spielen und welche Krankheiten (HD, ED, Herz, Augen) typisch sind.
-- Folge 44 „Geteiltes Sorgerecht für Tiere, falsches Mäusegulasch & Zwangspause für Polizeihunde“ ab 0:56:42: Rütter beschreibt den Ridgeback als sehr sensiblen, territorialen und wachsamen Hund ohne Unterwolle, der viel Hundeerfahrung, Konsequenz und Wetterschutz braucht. Rütter erklärt am Beispiel junger Ridgebacks und Hovawarts, dass das nach vorn abgeduckte Anschleichen auf andere Hunde eine territoriale Drohung aus dem Jagdverhalten ist und früh beeinflusst werden muss.
-- Folge 31 „Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst“ ab 0:17:45: Im Urlaub zeigt Alma wieder territoriale Tendenzen und geht Menschen an, die sich schnell durch die Wohnung bewegen – für Außenstehende wirkt das freundlich, ist aber Drohverhalten.
-- Folge 31 „Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst“ ab 0:20:25: Hunde beanspruchen Territorium auch unterwegs – vom Biergartentisch bis zum Hotelflur – wobei Hovawart, Leonberger oder Herdenschutzhunde deutlich stärker dazu neigen als Labrador oder Golden Retriever.
-- Folge 3 „Spielverderber, Drogen und der Klimawandel“ ab 0:16:02 (kurz): Erklärung, wie aus Territorialaggression gegenüber dem wiederkehrenden Postboten Frustrationsaggression werden kann.
-- Folge 1 „Wie alles begann“ ab 0:03:30 (kurz): Katharina Adick beschreibt, wie ihre Hündin aufstehende Gäste sofort mit der Nase kontrolliert, was als territoriales bzw. maßregelndes Verhalten gedeutet wird.
-- Folge 1 „Wir sind wieder da -  Tierisch Menschlich kehrt zurück!“ ab 0:22:41: Wie sich territoriale Skepsis bei jungen Hunden zunächst unauffällig zeigt und erst mit der Reife zu vehementem Verhalten führen kann.
 
 <a id="geraeuschangst"></a>
 #### Geräuschangst · 9 Folgen
@@ -2170,7 +2175,7 @@ _Aufbau und Training eines zuverlässigen Rückrufs, auch unter Ablenkung, mit P
 - Folge 18 „Chaos, Linsen, Leberwurst“ ab 0:21:31: Katharina beschreibt Trudis Interesse an bewegten Tieren und die Suche nach einer besonders attraktiven Futterbelohnung für den Rückruf unter Ablenkung.
 
 <a id="jagdverhalten"></a>
-#### Jagdverhalten im Training · 14 Folgen
+#### Jagdverhalten im Training · 15 Folgen
 _Wie man Jagdinteresse früh erkennt, Jagdverhalten etwa an der Schleppleine abbricht und über Ersatzhandlungen wie Apportieren umlenkt._
 
 - Folge 232 „Willkommen, Trudi!“ ab 0:15:47: Die beiden besprechen Anzeichen von Jagdinteresse und die Idee, es über dynamische Ersatzhandlungen wie Apportieren umzulenken.
@@ -2187,6 +2192,7 @@ _Wie man Jagdinteresse früh erkennt, Jagdverhalten etwa an der Schleppleine abb
 - Folge 8 „Böse Hunde, gute Hunde“ ab 0:24:06: Fallgeschichte eines Hundes, der aus Jagdtrieb ausbüxte, mit Apportiertraining an der Schleppleine vor der Haustür und einem misslungenen Trainingsschritt.
 - Folge 3 „Spielverderber, Drogen und der Klimawandel“ ab 0:33:29: Anhand von Begegnungen mit Enten, Rothirschen und Hasen wird erörtert, wann Hetzen problematisch ist und wie wichtig ein zuverlässiger Pfiff zum Abrufen ist.
 - Folge 13 „Meeresungeheuer, Horrorwölfe und blinde Dackel“ ab 0:18:27: Analyse eines Videos, in dem Trudi an der Schleppleine zu Enten zieht und auf Sitz reagiert: frühzeitiges Eingreifen vor dem Erregungsaufbau, keine Sanktion und eine dynamische Belohnung in die Gegenrichtung statt nur Futter aus der Hand.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 1:33:44: Martin beschreibt, worauf er vor dem Ansetzen zur Jagd achtet, um den Hund rechtzeitig umzulenken oder ruhiges Beobachten zu belohnen.
 
 <a id="gewalt-im-hundetraining"></a>
 #### Gewalt und Zwang im Hundetraining · 12 Folgen
@@ -2204,6 +2210,20 @@ _Kritik an Trainern und Methoden, die mit Gewalt, Druck und erzwungenen Kommando
 - Folge 103 „Feindliche Natur, Jagdverhalten & Hundehomöopathie“ ab 0:33:14: Rütter beschreibt einen Halter, der seine junge Vizsla-Hündin auf kaltem, nassem Boden zum Platz zwingen wollte, deutet deren Beschwichtigungs- und Ausweichsignale und kritisiert die Haltung, ein Kommando müsse ohne Rücksicht auf Befinden und Belohnung befolgt werden.
 - Folge 44 „Geteiltes Sorgerecht für Tiere, falsches Mäusegulasch & Zwangspause für Polizeihunde“ ab 0:24:31: Katharina Adick berichtet von einer Halterin, die ihren Hund bei Hundebegegnungen massiv ins Rückenfell kneift, angeblich auf Anraten einer Hundeschule. Rütter lobt das insgesamt hohe Niveau deutscher Hundeschulen, berichtet aber von weiterhin empfohlenen Gewaltmethoden wie Alpha-Wurf, Schütteln und Leinenrucken und erklärt sie als Ausdruck von Hilflosigkeit.
 - Folge 3 „Spielverderber, Drogen und der Klimawandel“ ab 1:13:24: Ausführliche Kritik an Cesar Millan: Leinenruck, Tritte, Stromhalsband, Provozieren von Hunden bis zur Eskalation, Schnitt in den TV-Formaten und Auftrittsverbote in anderen Ländern.
+
+<a id="hundeschule"></a>
+#### Hundeschule und Trainerwahl · 9 Folgen
+_Wie man eine passende Hundeschule und einen seriösen Trainer findet, der fachlich begründet arbeitet, ehrlich berät und Grenzen des Trainings benennt._
+
+- Folge 191 „How to: Martin Rütter Hundetrainer:in“ ab 0:23:21: Es geht darum, wie Larissa eine gute Hundeschule fand, welche Rolle die Trainingsphilosophie spielte und warum sie sich für ein etabliertes Netzwerk statt einer eigenen kleinen Schule entschied.
+- Folge 146 „Jahresrückblick (mit Conny Sporrer)“ ab 1:26:45 (kurz): Conny Sporrer empfiehlt, den Jahresbeginn für Hundeschulbesuche zu nutzen, um die Lebensqualität von Mensch und Hund zu verbessern.
+- Folge 116 „Martin startet Modelkarriere als „Curvy Best-Ager““ ab 1:11:03 (kurz): Der Kontakt zum Gast entstand über den Hund Ben, der in einer Hundeschule des Rütter-Netzwerks trainiert wird.
+- Folge 94 „Menschen, Biber, Emotionen“ ab 1:16:49: Rütter plädiert dafür, nicht erst bei Problemen in die Hundeschule zu gehen, vergleicht das mit dem Führerschein und beschreibt Angebote wie Social Walks und Ferien mit Hund.
+- Folge 83 „Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten“ ab 0:27:05: Rütter erklärt, dass seriöse Trainer Probleme effizient lösen, Grenzen benennen und auch unangenehme Wahrheiten wie eine nötige Abgabe des Hundes aussprechen müssen.
+- Folge 61 „Ein Helm für Chihuahuas, Kack-Typen & Mähroboter“ ab 0:10:16: Kritik an einer Instagram-Hundetrainerin, die Rückruf allein über 'Liebe' erklärt und Impulskontrolle für unnatürlich hält.
+- Folge 31 „Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst“ ab 0:36:23: Martin betont, dass ein Trainer offen sagen muss, wenn ein Hund nur bis zu einem bestimmten Punkt entwickelt werden kann, statt Kunden jahrelang hinzuhalten.
+- Folge 20 „Popcornpfoten, Hirschlausfliege & Klickertraining für Kinder“ ab 0:26:03: Über die Arbeit im Trainernetzwerk, Fortbildungen und warum die Persönlichkeit eines Trainers neben Fachwissen entscheidend für den Trainingserfolg ist.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 1:19:15 (kurz): Auf eine Publikumsfrage erzählt Martin, weshalb eine Trainingsgruppe lieber bei seiner Kollegin blieb und welche Rolle Vertrauen und die Bereitschaft zum Üben für den Erfolg spielen.
 
 <a id="leinenfuehrigkeit"></a>
 #### Leinenführigkeit · 9 Folgen
@@ -2234,19 +2254,6 @@ _Wie man Hundetrainer wird, was eine gute Aus- und Weiterbildung ausmacht und wa
 - Folge 102 „Amsel-Angriff, Bleimunition & Trainerausbildung“ ab 0:46:52: Rütter erklärt Umfang, Kosten und Praxisanteil der Trainerausbildung sowie die Möglichkeit, nebenberuflich in einer Partnerschule zu arbeiten.
 - Folge 62 „Tierschutzhundeverordnung, Strohhalmtest & Zwingerhaltung“ ab 0:48:17: Holland und Rütter kritisieren, dass der Titel Hundetrainer nicht geschützt ist, ein kurzes Paragraf-11-Seminar genügt, und fordern einen standardisierten Ausbildungsberuf sowie einen bundesweiten Hundeführerschein.
 - Folge 8 „Von großer Politik und ziemlich nackten Hunden“ ab 0:45:47: Rückblick auf ein Fachseminar mit 600 Teilnehmenden zum Thema Beziehung und Bindung zwischen Mensch und Hund, bei dem mehrere Trainer des Netzwerks eigene Schwerpunkte wie Tierschutzhunde vortrugen.
-
-<a id="hundeschule"></a>
-#### Hundeschule und Trainerwahl · 8 Folgen
-_Wie man eine passende Hundeschule und einen seriösen Trainer findet, der fachlich begründet arbeitet, ehrlich berät und Grenzen des Trainings benennt._
-
-- Folge 191 „How to: Martin Rütter Hundetrainer:in“ ab 0:23:21: Es geht darum, wie Larissa eine gute Hundeschule fand, welche Rolle die Trainingsphilosophie spielte und warum sie sich für ein etabliertes Netzwerk statt einer eigenen kleinen Schule entschied.
-- Folge 146 „Jahresrückblick (mit Conny Sporrer)“ ab 1:26:45 (kurz): Conny Sporrer empfiehlt, den Jahresbeginn für Hundeschulbesuche zu nutzen, um die Lebensqualität von Mensch und Hund zu verbessern.
-- Folge 116 „Martin startet Modelkarriere als „Curvy Best-Ager““ ab 1:11:03 (kurz): Der Kontakt zum Gast entstand über den Hund Ben, der in einer Hundeschule des Rütter-Netzwerks trainiert wird.
-- Folge 94 „Menschen, Biber, Emotionen“ ab 1:16:49: Rütter plädiert dafür, nicht erst bei Problemen in die Hundeschule zu gehen, vergleicht das mit dem Führerschein und beschreibt Angebote wie Social Walks und Ferien mit Hund.
-- Folge 83 „Kriegsschrecken, Kommunikationsmöhren & falsche Schildkröten“ ab 0:27:05: Rütter erklärt, dass seriöse Trainer Probleme effizient lösen, Grenzen benennen und auch unangenehme Wahrheiten wie eine nötige Abgabe des Hundes aussprechen müssen.
-- Folge 61 „Ein Helm für Chihuahuas, Kack-Typen & Mähroboter“ ab 0:10:16: Kritik an einer Instagram-Hundetrainerin, die Rückruf allein über 'Liebe' erklärt und Impulskontrolle für unnatürlich hält.
-- Folge 31 „Weihnachtstrauma, wenn Hunde Urlaub machen & ein extremer Fall von Angst“ ab 0:36:23: Martin betont, dass ein Trainer offen sagen muss, wenn ein Hund nur bis zu einem bestimmten Punkt entwickelt werden kann, statt Kunden jahrelang hinzuhalten.
-- Folge 20 „Popcornpfoten, Hirschlausfliege & Klickertraining für Kinder“ ab 0:26:03: Über die Arbeit im Trainernetzwerk, Fortbildungen und warum die Persönlichkeit eines Trainers neben Fachwissen entscheidend für den Trainingserfolg ist.
 
 <a id="aversive-hilfsmittel"></a>
 #### Starkzwangmittel · 8 Folgen
@@ -2459,6 +2466,14 @@ _Gefahren der Roll- oder Flexileine und in welchen Fällen ihr Einsatz nachvollz
 - Folge 155 „Biologisch logisch“ ab 0:30:54: Anlass einer Hörerzusendung ist eine Flexileine mit Befestigung am Stuhlbein; Rütter erklärt anhand von Beispielen die Gefahren des Verhakens und räumt ein, dass die Leine bei alten, wenig orientierten Hunden manchmal nachvollziehbar eingesetzt wird.
 - Folge 5 „Wolf & Hund, Futterbeuteltraining und eine besondere Gästin“ ab 0:54:47: Kritik an der Flexileine wegen unkalkulierbarer Länge, ständigem Widerstand, der Leinenziehen antrainiert, und Unfallgefahr im Straßenverkehr; als Alternative wird die Schleppleine aus Biothane empfohlen.
 
+<a id="freilauf-in-der-stadt"></a>
+#### Freilauf und Verantwortung · 3 Folgen
+_Wann Freilauf verantwortbar ist und warum ein Hund ohne Leine nie außer Sicht- und Einflussweite laufen sollte._
+
+- Folge 135 „Herbstanfang“ ab 0:24:20 (kurz): Kritik an inszenierten Rückruf-Videos von Petfluencern und Plädoyer dafür, den Hund nie außer Sichtweite laufen zu lassen, um Einfluss nehmen und Rücksicht auf andere Menschen nehmen zu können.
+- Folge 15 „Blaualgenvergiftung, Freilaufende Hunde in der Stadt & Heidis Füße“ ab 0:11:21: Diskussion über den in Berliner Bezirken verbreiteten Freilauf an Straßen, die Selbstüberschätzung der Halter und Rütters eigene Erfahrung, als seine Hündin Mina einem Kaninchen über eine Straße nachjagte.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 1:34:41 (kurz): Martin erinnert sich an Spaziergänge ohne Leine mit Mina und erklärt, weshalb er sich im Stadtverkehr heute auch bei einem gut trainierten Hund anders entscheidet.
+
 <a id="hundetraining-grundlagen"></a>
 #### Grundsätze guten Hundetrainings · 3 Folgen
 _Was gutes Hundetraining ausmacht: Menschen das Lesen von Hunden beibringen und Alltagsstrukturen verändern statt auf schnelle Techniken zu setzen._
@@ -2554,13 +2569,6 @@ _Wie Halter die Aufmerksamkeit ihres Hundes draußen und in vertrauten Situation
 - Folge 3 „Spielverderber, Drogen und der Klimawandel“ ab 1:03:09: Auf eine Hörerfrage erklärt Rütter, dass Hunde draußen abschalten, wenn sie zu Hause jede Zuwendung bekommen, und schlägt vor, Zuwendung und Interaktion nach draußen zu verlagern.
 - Folge 1 „Wir sind wieder da -  Tierisch Menschlich kehrt zurück!“ ab 0:30:30: Warum Hunde in vertrauter Umgebung scheinbar schlechter reagieren als in fremden Situationen und warum Martin Rütter im Alltag Rückfragen des Hundes zulässt.
 
-<a id="freilauf-in-der-stadt"></a>
-#### Freilauf und Verantwortung · 2 Folgen
-_Wann Freilauf verantwortbar ist und warum ein Hund ohne Leine nie außer Sicht- und Einflussweite laufen sollte._
-
-- Folge 135 „Herbstanfang“ ab 0:24:20 (kurz): Kritik an inszenierten Rückruf-Videos von Petfluencern und Plädoyer dafür, den Hund nie außer Sichtweite laufen zu lassen, um Einfluss nehmen und Rücksicht auf andere Menschen nehmen zu können.
-- Folge 15 „Blaualgenvergiftung, Freilaufende Hunde in der Stadt & Heidis Füße“ ab 0:11:21: Diskussion über den in Berliner Bezirken verbreiteten Freilauf an Straßen, die Selbstüberschätzung der Halter und Rütters eigene Erfahrung, als seine Hündin Mina einem Kaninchen über eine Straße nachjagte.
-
 <a id="futterbeutel"></a>
 #### Futterbeuteltraining · 2 Folgen
 _Wie der Futterbeutel als Ersatz-Jagdspiel funktioniert und für welche Hunde er sich eignet._
@@ -2581,6 +2589,13 @@ _Umgang mit Hunden, die Radfahrern, Joggern oder Kindern auf Rollern nachsetzen,
 
 - Folge 4 „Drohgebärden im Freilauf, eine Emma sieht rot & Beauty Tipps“ ab 0:40:33: Statt Radfahrer-Hetzen zu bestrafen, empfiehlt Rütter Distanzbleib und Reizangelarbeit, um das Hetzbedürfnis kontrolliert und bedürfnisgerecht auszuleben.
 - Folge 15 „Fettige Ohren und Albtraumbabys“ ab 0:28:29: Katharina berichtet vom Training mit ihrem Neffen, damit Trudi Kinder auf Rollern nicht selbst sortiert; Martin ordnet Trudis Reizempfänglichkeit, Rückruf und Impulskontrolle ein.
+
+<a id="klicker-alternativen"></a>
+#### Klickertraining · 2 Folgen
+_Wie Klicker, Markerwörter und Targetstick beim Formen von Verhalten helfen und für welche Hunde sich die Methode eignet._
+
+- Folge 230 „Wildkatzen, Wurstkriege & der Targetstick“ ab 0:24:37: Erklärt wird, wie Hunde per Konditionierung Nase oder Pfote an einen Targetstick führen, wie Shaping beim Klickern funktioniert, wozu der Targetstick als Vorstufe für Aufgaben wie Lichtschalter-Bedienen dient und warum nicht jeder Hund für jede Trainingsmethode geeignet ist. Statt eines Klickers kann auch ein gesprochenes Signalwort als Marker genutzt werden, was den Vorteil hat, dass man kein Gerät mitführen muss.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:11:37 (kurz): Ein angehender Trainer möchte Mina beibringen, die Pfote auf einen Karton zu stellen, doch die Hündin wartet auf eine Anweisung und bietet von sich aus kaum Verhalten an.
 
 <a id="leckmatte"></a>
 #### Leckmatte · 2 Folgen
@@ -2632,6 +2647,13 @@ _Wie feste Abläufe Sicherheit geben, starre Rituale aber Erwartungen wecken, di
 - Folge 30 „Demenz beim Hund, Wäschesäcke für Katzen & Aufreger Nackenschütteln“ ab 0:16:48: Während starre Routinen bei jungen Hunden die Aufmerksamkeit und Erziehung untergraben, geben feste Abläufe alten und demenzkranken Hunden Sicherheit.
 - Folge 15 „Blaualgenvergiftung, Freilaufende Hunde in der Stadt & Heidis Füße“ ab 0:56:04: Rütter erklärt anhand von Fußballtrainern, Obdachlosenhunden und einem Agility-Hund, dass Routine die Aufmerksamkeit senkt, und empfiehlt wechselnde Wege, Zeiten und Reize, damit der Hund am Menschen orientiert bleibt. Am Beispiel einer Basset-Hündin, die abends stets drei Leckerchen bekam und beim fehlenden dritten Keks das Mobiliar durchsuchte, wird erklärt, wie starre Rituale Erwartung, Frust und eine Automatenrolle des Menschen erzeugen.
 
+<a id="schleppleine"></a>
+#### Schleppleine · 2 Folgen
+_Richtiger Umgang mit der Schleppleine und warum sie am Geschirr statt am Halsband befestigt wird._
+
+- Folge 8 „Böse Hunde, gute Hunde“ ab 0:23:07 (kurz): Rütter räumt ein, in Sendungen fälschlich eine Schleppleine am Halsband befestigt zu haben, und erklärt die korrekte Befestigung am Geschirr.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 1:31:26: Eine Frage zum Training im Wald führt zu einem Beispiel mit einem Rhodesian Ridgeback und dazu, wie sich die Leinenlänge laufend an den Abstand zum Hund anpassen lässt.
+
 <a id="signalaufbau"></a>
 #### Signalaufbau · 2 Folgen
 _Warum Hunde vor allem auf Tonfall reagieren und kurze, gleichbleibende Signalwörter im Training sinnvoll sind._
@@ -2645,6 +2667,13 @@ _Wie Welpen und erwachsene Hunde stubenrein werden und wie man mit Rückschritte
 
 - Folge 236 „Sternzeichen Bergziege“ ab 0:23:25: Trudis erneutes Urinieren in der Wohnung wird als normaler Rückschritt eingeordnet und der Aufbau der Stubenreinheit wie beim Welpen neu gestartet: lückenlose Beobachtung, häufiges Rausgehen und zurückhaltendes Loben ohne Leckerchen-Ritual.
 - Folge 2 „Emmas Gummikuh, Internet-Pöbeleien und Lakritzschlümpfe“ ab 0:22:09: Hörerfrage zu einem zwölf Wochen alten Terriermix: Welpen nach Schlafen, Fressen, Trinken und Spielen sofort nach draußen bringen, Missgeschicke nicht bestrafen, Anzeichen wie Schnüffeln erkennen, Schlafplatz neben dem Bett, und Strategien für Hunde, die nur drinnen lösen.
+
+<a id="troedeln-im-freilauf"></a>
+#### Trödeln im Freilauf · 2 Folgen
+_Warum Hunde unterwegs trödeln und zurückbleiben und wie man sie in der eigenen Nähe hält._
+
+- Folge 135 „Herbstanfang“ ab 0:21:58: Eine Hörerin fragt, wie ihr Hund lernen kann, in ihrer Nähe zu bleiben; erklärt wird, dass Trödeln meist antrainiert ist, weil Zurückbleiben Aufmerksamkeit und Leckerli bringt, und dass Tempowechsel, Verschwinden und echte Attraktivität des Halters helfen.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:08:52 (kurz): An Trudi und am Beispiel des West Highland White Terriers erklärt Martin, wie ein Hund lernen kann, dass sich der Abstand zum Menschen durch dessen Rückruf und eine Belohnung lohnt.
 
 <a id="hundetraining-alltagsprobleme"></a>
 #### Typische Trainingsbaustellen · 2 Folgen
@@ -2777,12 +2806,6 @@ _Wie Hunde eingeschränkte Reaktionsfähigkeit ihrer Halter bemerken und Grenzen
 
 - Folge 43 „Frittierunfälle, gute Vorsätze und: wenn Frauchen krank wird“ ab 0:45:45 (kurz): Martin erzählt, dass seine Hündin Mina während seiner Zeit auf Krücken verstärkt Mülltonnen und Fressgelegenheiten austestete, weil sie seine eingeschränkte Reaktionsfähigkeit ausnutzte.
 
-<a id="klicker-alternativen"></a>
-#### Klickertraining · 1 Folgen
-_Wie Klicker, Markerwörter und Targetstick beim Formen von Verhalten helfen und für welche Hunde sich die Methode eignet._
-
-- Folge 230 „Wildkatzen, Wurstkriege & der Targetstick“ ab 0:24:37: Erklärt wird, wie Hunde per Konditionierung Nase oder Pfote an einen Targetstick führen, wie Shaping beim Klickern funktioniert, wozu der Targetstick als Vorstufe für Aufgaben wie Lichtschalter-Bedienen dient und warum nicht jeder Hund für jede Trainingsmethode geeignet ist. Statt eines Klickers kann auch ein gesprochenes Signalwort als Marker genutzt werden, was den Vorteil hat, dass man kein Gerät mitführen muss.
-
 <a id="koerpersprachliches-blocken"></a>
 #### Körpersprachliches Blocken · 1 Folgen
 _Wann körpersprachliches Blocken als Grenzsetzung sinnvoll ist und warum dauerhaftes Bedrängen gefährlich wird._
@@ -2831,12 +2854,6 @@ _Wie Rituale, spezielles Geschirr und eng definierte Signale dem Hund zeigen, wa
 
 - Folge 95 „Schutzhundesport“ ab 0:33:07: Tina beschreibt, wie Aufwärmrituale, spezielles Geschirr und ein eng definiertes Auslösesignal dem Hund signalisieren, wann Schutzdienst erlaubt ist.
 
-<a id="schleppleine"></a>
-#### Schleppleine · 1 Folgen
-_Richtiger Umgang mit der Schleppleine und warum sie am Geschirr statt am Halsband befestigt wird._
-
-- Folge 8 „Böse Hunde, gute Hunde“ ab 0:23:07 (kurz): Rütter räumt ein, in Sendungen fälschlich eine Schleppleine am Halsband befestigt zu haben, und erklärt die korrekte Befestigung am Geschirr.
-
 <a id="hundewissen-seminar"></a>
 #### Seminare für Hundehalter · 1 Folgen
 _Welche Themen Seminare für Hundehalter abdecken, von Entwicklungsphasen über Bindung bis zur Körpersprache._
@@ -2872,12 +2889,6 @@ _Warum Trainingseinheiten mit einer leichten, sicher gelingenden Übung enden so
 _Wie Untergrund, Wetter und Umgebung die Mitarbeit des Hundes im Training beeinflussen._
 
 - Folge 25 „Stress, Fellbutter & Schulsport“ ab 0:42:20: Beispiele zeigen, wie nach Urin riechende Wiesen, nasser oder kalter Boden bei kurzhaarigen Rassen wie dem Rhodesian Ridgeback das Ablegen erschweren und wie eine mitgebrachte Decke dem Hund faire Mitarbeit ermöglicht.
-
-<a id="troedeln-im-freilauf"></a>
-#### Trödeln im Freilauf · 1 Folgen
-_Warum Hunde unterwegs trödeln und zurückbleiben und wie man sie in der eigenen Nähe hält._
-
-- Folge 135 „Herbstanfang“ ab 0:21:58: Eine Hörerin fragt, wie ihr Hund lernen kann, in ihrer Nähe zu bleiben; erklärt wird, dass Trödeln meist antrainiert ist, weil Zurückbleiben Aufmerksamkeit und Leckerli bringt, und dass Tempowechsel, Verschwinden und echte Attraktivität des Halters helfen.
 
 <a id="umweltunsicherheit"></a>
 #### Umweltunsicherheit · 1 Folgen
@@ -3807,7 +3818,7 @@ _Wie Krankheitserreger wie die Vogelgrippe zwischen Tierarten und auf den Mensch
 ### Ernährung
 
 <a id="vegane-hundeernaehrung"></a>
-#### Vegane Hundeernährung · 11 Folgen
+#### Vegane Hundeernährung · 12 Folgen
 _Ob und wie Hunde mit pflanzenbasiertem Futter bedarfsgerecht ernährt werden können und was Studien dazu zeigen._
 
 - Folge 228 „Verona, Veggiefutter & Vorsorge“ ab 0:12:36: Eine neue Studie der Uni Nottingham vergleicht veganes und fleischhaltiges Hundefutter: Die Nährstoffversorgung ist ähnlich, bei pflanzenbasiertem Futter fehlen häufiger Jod und B-Vitamine, die aber zugesetzt werden können.
@@ -3821,6 +3832,7 @@ _Ob und wie Hunde mit pflanzenbasiertem Futter bedarfsgerecht ernährt werden k�
 - Folge 33 „Kastrieren oder nicht?“ ab 0:00:41 (kurz): Martin Rütter berichtet über die große Hörerreaktion auf seine Bitte um Informationen zur veganen Ernährung.
 - Folge 11 „Abhaken & Aufräumen“ ab 0:51:46 (kurz): Ein Schweinehalter fragt in einer Videobotschaft, wie viele Tiere für die Ernährung von Millionen Hunden gehalten werden und wie Rütter zu veganer Hundeernährung steht.
 - Folge 10 „Überwundener Sigmatismus und Nackenprobleme“ ab 0:59:57: Martin erläutert, dass vegane Hundeernährung wissenschaftlich als möglich gilt, wie schwer ein solches Produkt im Markt durchzusetzen ist und wie Akzeptanztests mit verschiedenen Futterchargen ablaufen.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:26:50 (kurz): Karim vergleicht seine Recherchen zur veganen Ernährung von Hunden und Katzen und beschreibt, wo ihm bei Katzen belastbare Erkenntnisse fehlten.
 
 <a id="vegane-ernaehrung"></a>
 #### Vegane Ernährung und Fleischersatz · 8 Folgen
@@ -4391,6 +4403,13 @@ _Was artgerechte Haltung beim Hund bedeuten kann, wenn Hunde in einer von Mensch
 - Folge 40 „Die vergessenen Hühner“ ab 0:49:04: Der Begriff artgerecht sei bei Hunden irreführend; man kann Bedürfnisse nur so weit wie möglich erfüllen, weil Hunde in einer Menschengesellschaft leben.
 - Folge 33 „Kastrieren oder nicht?“ ab 0:36:30 (kurz): Martin Rütter argumentiert, dass Hundehaltung grundsätzlich nicht natürlich ist und Hunde in unserem Umfeld dauerhaft sexuellem Reizdruck ausgesetzt sind.
 
+<a id="beschaeftigung-zuhause"></a>
+#### Beschäftigung zu Hause · 2 Folgen
+_Wie Tricks und kleine Aufgaben Hunde bei schlechtem Wetter oder im Alter in der Wohnung sinnvoll beschäftigen._
+
+- Folge 230 „Wildkatzen, Wurstkriege & der Targetstick“ ab 0:30:38: Tricks und kleine Konditionierungsaufgaben werden als sinnvolle Beschäftigung bei schlechtem Wetter und bis ins hohe Alter empfohlen; Halter lernen ihren Hund dabei oft neu kennen, während Beziehungsthemen wie Schutz bieten nicht über Konditionierung trainierbar sind.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:07:17 (kurz): Katharina füllt aufgehängte Papprollen mit Leckerchen und beobachtet, dass Trudi zuerst bei ihr Hilfe sucht, obwohl sie die Rollen selbst drehen könnte.
+
 <a id="blinde-hunde"></a>
 #### Blinde Hunde · 2 Folgen
 _Wie man erblindende und blinde Hunde im Alltag führt, schützt und beschäftigt._
@@ -4564,12 +4583,6 @@ _Wie man Hunde ans Autofahren gewöhnt und Pausen auf längeren Fahrten sicher g
 
 - Folge 224 „Abschied von Emma“ ab 0:23:16: Empfehlungen zu hundefreundlichen Rastplätzen, konsequentem Anleinen in Autobahnnähe, Gefahr des Aufnehmens von Müll und der individuellen Frage, ob ein Hund überhaupt Pausen braucht.
 - Folge 224 „Abschied von Emma“ ab 0:36:43 (kurz): Hunde gewöhnt man über kurze, entspannte Fahrten ans Auto; wer eine Stunde ruhig liegt, schafft meist auch längere Strecken.
-
-<a id="beschaeftigung-zuhause"></a>
-#### Beschäftigung zu Hause · 1 Folgen
-_Wie Tricks und kleine Aufgaben Hunde bei schlechtem Wetter oder im Alter in der Wohnung sinnvoll beschäftigen._
-
-- Folge 230 „Wildkatzen, Wurstkriege & der Targetstick“ ab 0:30:38: Tricks und kleine Konditionierungsaufgaben werden als sinnvolle Beschäftigung bei schlechtem Wetter und bis ins hohe Alter empfohlen; Halter lernen ihren Hund dabei oft neu kennen, während Beziehungsthemen wie Schutz bieten nicht über Konditionierung trainierbar sind.
 
 <a id="buerohund"></a>
 #### Bürohund · 1 Folgen
@@ -5310,6 +5323,13 @@ _Welche Hunde sich für Ersthundehalter eignen und warum gute Vorbereitung wicht
 - Folge 54 „Starke Frauen, eine blutige Nase & der American Staffordshire Terrier“ ab 0:38:16: Diskussion, dass der Staffordshire durch Menschenbezogenheit ein toller Familienhund ist, bei schlechter Zucht aber explosiv wird und daher Erfahrung im Lesen von Hundesprache verlangt.
 - Folge 11 „Abhaken & Aufräumen“ ab 0:20:14: Erfahrung in Jahren sagt wenig aus: entscheidend sind gute Vorbereitung, Wissen und Intuition, weshalb auch Ersthundehalter mit komplexen Rassen klarkommen können, ein Dackel aber kein leichter Einstieg ist.
 
+<a id="belastungstest-zucht"></a>
+#### Belastungstests für kurzköpfige Rassen · 2 Folgen
+_Belastungstests als Zuchtvoraussetzung für kurzköpfige Rassen und die Kritik an ihrer geringen Aussagekraft._
+
+- Folge 62 „Tierschutzhundeverordnung, Strohhalmtest & Zwingerhaltung“ ab 0:12:04: Die als Zuchtzulassung genutzten Belastungstests (ein Kilometer in elf Minuten) werden als viel zu anspruchslos und wenig aussagekräftig kritisiert, zumal klinische Folgen der Kurzköpfigkeit oft erst Jahre später auftreten.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:42:43 (kurz): Martin erinnert sich an einen früheren Laufversuch zur Zuchttauglichkeit von Möpsen und an den Vergleich, mit dem seine Reportage dessen Aussagekraft hinterfragte.
+
 <a id="co-ownership"></a>
 #### Co-Ownership und Züchterverträge · 2 Folgen
 _Züchterverträge, bei denen Züchter Miteigentum am verkauften Hund behalten, und die Erfahrungen von Haltern damit._
@@ -5373,6 +5393,13 @@ _Die Geschichte von Hunde- und Tierkämpfen und wie sie die Zucht bestimmter Ras
 - Folge 236 „Sternzeichen Bergziege“ ab 0:18:22: Historischer Abriss zum Mastiff als Kriegs- und Kampfhund, seiner Verwendung in römischen Arenen sowie zu Bären- und Bullenkämpfen im England des 16. Jahrhunderts.
 - Folge 54 „Starke Frauen, eine blutige Nase & der American Staffordshire Terrier“ ab 0:21:47 (kurz): Herkunft des American Staffordshire Terrier aus importierten Bull Terriern für Hundekämpfe in den USA und Veränderung der Zuchtauswahl nach dem Verbot um 1900.
 
+<a id="kaufentscheidung-rassewahl"></a>
+#### Kaufentscheidung für Qualzuchtrassen · 2 Folgen
+_Warum Menschen trotz Leid und hoher Tierarztkosten erneut Hunde kranker Rassen kaufen._
+
+- Folge 145 „Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)“ ab 0:18:04 (kurz): Beispiel einer Halterin, die trotz hoher Tierarztkosten und Leiden ihres Cavalier King Charles Spaniels dieselbe Rasse erneut kaufen würde.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:43:26: Am Fall eines Cavalier King Charles Spaniels mit starken Schmerzen sprechen die drei darüber, warum die Halterin trotz dieser Erfahrung erneut einen Hund derselben Rasse kaufen wollte.
+
 <a id="kindchenschema"></a>
 #### Kindchenschema · 2 Folgen
 _Wie runde Köpfe und große Augen menschliches Fürsorgeverhalten auslösen und so die Nachfrage nach kurzköpfigen Hunden antreiben._
@@ -5422,6 +5449,14 @@ _Die robuste, unerschrockene Mentalität von Terriern und was sie für Training 
 
 - Folge 235 „Das bisschen Blut!“ ab 0:56:02: Anekdote über den Border Terrier Oskar, der im Alltag vorbildlich war, aber Rüden sofort massiv angriff, und was gutes Lesen des Hundes sowie rechtzeitiges Eingreifen bedeuten.
 - Folge 88 „Ich bremse auch für Kinder“ ab 0:36:07: Martin Rütter erläutert die robuste, unerschütterliche Mentalität von Terriern, die für die Baujagd nötige Härte sowie seine Trainingserfahrung mit Scottish Terriern hinsichtlich Wachsamkeit und Verträglichkeit.
+
+<a id="umdenken-halter"></a>
+#### Umdenken bei Qualzucht-Haltern · 2 Folgen
+_Wie Halter von Qualzuchtrassen durch Information und emotionale Ansprache zum Umdenken bewegt werden können._
+
+- Folge 145 „Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)“ ab 1:22:37: Am Beispiel eines bekannten Halters wird gezeigt, dass Menschen ihre Haltung zu Qualzucht ändern können, wenn sie informiert und emotional mitgenommen werden.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:38:36: Karim erklärt kognitive Dissonanz und bespricht mit den Hosts, warum manche Halter die Atemprobleme ihres Mopses anders beurteilen und auf Kritik mit Abwehr reagieren.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:45:10: Die Gesprächsrunde bespricht, wie Halter ihre Erfahrungen mit einem erkrankten Hund weitergeben und bei der Entscheidung für den nächsten Hund andere Wege gehen können.
 
 <a id="unkontrollierte-vermehrung"></a>
 #### Unkontrollierte Vermehrung · 2 Folgen
@@ -5489,12 +5524,6 @@ _Ob und wie der Begriff Kampfhund sachlich verwendet werden kann, da viele Rasse
 
 - Folge 54 „Starke Frauen, eine blutige Nase & der American Staffordshire Terrier“ ab 0:23:36: Martin Rütter verteidigt die sachliche Verwendung des Begriffs Kampfhund, da viele Rassen historisch zum Kämpfen gezüchtet wurden, und wehrt sich gegen Unterstellungen, er sei Gegner dieser Rassen.
 
-<a id="belastungstest-zucht"></a>
-#### Belastungstests für kurzköpfige Rassen · 1 Folgen
-_Belastungstests als Zuchtvoraussetzung für kurzköpfige Rassen und die Kritik an ihrer geringen Aussagekraft._
-
-- Folge 62 „Tierschutzhundeverordnung, Strohhalmtest & Zwingerhaltung“ ab 0:12:04: Die als Zuchtzulassung genutzten Belastungstests (ein Kilometer in elf Minuten) werden als viel zu anspruchslos und wenig aussagekräftig kritisiert, zumal klinische Folgen der Kurzköpfigkeit oft erst Jahre später auftreten.
-
 <a id="bracken-verhalten"></a>
 #### Bracken und Laufhunde · 1 Folgen
 _Wesen, Bewegungs- und Nasenbedürfnis von Bracken und anderen Laufhunden._
@@ -5542,12 +5571,6 @@ _Wie sich Hütehunde und Herdenschutzhunde im Verhalten unterscheiden, vor allem
 _Wie Ausstellungen und Trends extreme Farb- und Ohrenvarianten bei Kaninchen fördern und was mit aussortierten Tieren geschieht._
 
 - Folge 78 „Mehr Herz für Kleinsäuger!“ ab 0:40:12: Ausstellungen und Trends treiben extreme Farb- und Ohrenvarianten; da Kaninchen als Lebensmittel gelten, verschwindet „Ausschussware“ unauffällig in der Schlachtung.
-
-<a id="kaufentscheidung-rassewahl"></a>
-#### Kaufentscheidung für Qualzuchtrassen · 1 Folgen
-_Warum Menschen trotz Leid und hoher Tierarztkosten erneut Hunde kranker Rassen kaufen._
-
-- Folge 145 „Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)“ ab 0:18:04 (kurz): Beispiel einer Halterin, die trotz hoher Tierarztkosten und Leiden ihres Cavalier King Charles Spaniels dieselbe Rasse erneut kaufen würde.
 
 <a id="brachyzephalie-kaninchen"></a>
 #### Kurzköpfigkeit bei Kaninchen · 1 Folgen
@@ -5620,12 +5643,6 @@ _Die gespaltene Nase mancher Rassen als Fehlbildung mit Folgen wie Saugschwäche
 _Das quirlige, arbeitsfreudige Temperament von Spaniels und wie man sie über Nasen- und Apportierarbeit auslastet._
 
 - Folge 144 „Stark wie ein Regenwurm“ ab 0:47:07: Martin beschreibt Spaniels als sehr quirlig, reizempfänglich und arbeitspassioniert, gut über Fährten- und Apportierarbeit auslastbar, und erklärt, warum sich Halter durch das plüschige Aussehen oft verschätzen.
-
-<a id="umdenken-halter"></a>
-#### Umdenken bei Qualzucht-Haltern · 1 Folgen
-_Wie Halter von Qualzuchtrassen durch Information und emotionale Ansprache zum Umdenken bewegt werden können._
-
-- Folge 145 „Wahnsinn Reinrassigkeit (mit Prof. Achim Gruber)“ ab 1:22:37: Am Beispiel eines bekannten Halters wird gezeigt, dass Menschen ihre Haltung zu Qualzucht ändern können, wenn sie informiert und emotional mitgenommen werden.
 
 <a id="urtypische-hunde"></a>
 #### Urtypische Hunde · 1 Folgen
@@ -5851,7 +5868,7 @@ _Jagdpraxis und Freizeitjagd, die Frage, ob Jäger mit der Hege tatsächlich Wal
 - Folge 89 „Bitte nicht nachmachen!“ ab 0:16:03: Kritische Diskussion über Hobbyjagd, Jagdtrophäen, Fuchs- und Fallenjagd, Fütterung von Wildschweinen, ökologische Argumente zur Bestandsregulierung sowie Tierleid und Hundeeinsatz bei Drückjagden.
 
 <a id="fleischkonsum"></a>
-#### Fleischkonsum und Fleischverzicht · 13 Folgen
+#### Fleischkonsum und Fleischverzicht · 14 Folgen
 _Wie selbstverständlich täglicher Fleischkonsum geworden ist, was Ernährungsempfehlungen dazu sagen und warum weniger oder kein Fleisch zu essen gelebter Tierschutz ist._
 
 - Folge 240 „Weniger Tierschutz für Versuchstiere?“ ab 0:12:52: Diskussion darüber, dass Tierschutz beim Essen beginnt, dass schon weniger tierische Produkte helfen und dass Haltungsstufen beim Einkauf beachtet werden sollten.
@@ -5868,6 +5885,7 @@ _Wie selbstverständlich täglicher Fleischkonsum geworden ist, was Ernährungse
 - Folge 11 „Abhaken & Aufräumen“ ab 0:39:45: Martin schildert, wie der Dreh im Milchviehbetrieb den Anstoß gab, zunächst drei Monate und inzwischen dreieinhalb Jahre auf Fleisch zu verzichten, ohne andere missionieren zu wollen.
 - Folge 11 „Abhaken & Aufräumen“ ab 1:08:48: Beide plädieren für Dialog statt Missionieren, kritisieren militante und elitäre Auftritte mancher Veganer und halten schon eine bewusste Reduktion des Fleischkonsums für einen Gewinn.
 - Folge 8 „Von großer Politik und ziemlich nackten Hunden“ ab 0:26:26: Das Argument der Ernährungssicherheit gegen mehr Tierwohl wird zurückgewiesen; höhere Fleischpreise und ein geringerer Konsum werden als notwendige Konsequenz beschrieben.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:28:14 (kurz): Karim und Martin erzählen, wie Erinnerungen an den Geschmack von Fleisch oder Käse geblieben sind und sich ihre Entscheidung beim Essen trotzdem verändert hat.
 
 <a id="lebenshof"></a>
 #### Lebenshöfe und Gnadenhöfe · 13 Folgen
@@ -6337,6 +6355,15 @@ _Der Streit um die Freigabe geschützter Fischotter zum Abschuss und der Konflik
 - Folge 157 „Otterjagd & Dackelkatzen“ ab 0:43:28: Diskussion über politische Forderungen, Fischotter zu bejagen, weil ein Tier bis zu 1,2 Kilo Fisch am Tag frisst und Teichwirte Schäden melden.
 - Folge 109 „Fliewatüüt, Fettfilter & Ferien“ ab 1:05:00 (kurz): Anekdote über eine absurde Bärenauswilderung, bei der das narkotisierte Tier von einem Tätowierer markiert wurde.
 
+<a id="kognitive-dissonanz-tierkonsum"></a>
+#### Kognitive Dissonanz beim Tierkonsum · 4 Folgen
+_Die Lücke zwischen dem Mitgefühl für einzelne Tiere und dem eigenen Konsum von Fleisch, Fisch oder Pelz._
+
+- Folge 17 „OnlyFans für Murmeltiere“ ab 0:25:02: Gespräche vor einer Metzgerei zeigen den Widerspruch zwischen Mitgefühl für Schweine und Fleischkonsum sowie veränderte Essgewohnheiten.
+- Folge 12 „Was geschah mit Timmy? Exklusive Sonderfolge mit Dr. Kirsten Tönnies“ ab 1:33:42: Wie Tönnies Pressefragen nutzte, um über Echtpelz, Fischbrötchen, Tiertransporte und das Tierversuchsgesetz zu sprechen.
+- Folge 7 „Von Walen und Menschen“ ab 0:23:04: Thilo Maack und Rütter beschreiben die Lücke zwischen Mitgefühl für ein Einzeltier und dem eigenen Konsumverhalten, etwa Fischbrötchen essen direkt neben dem sterbenden Wal.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:18:57: Martin und Katharina sprechen über den Schweinebraten bei einer Tierärztetagung und darüber, weshalb der eigene Fleischkonsum oft weniger Fragen auslöst als der Umgang mit vertrauten Haustieren.
+
 <a id="pflegestelle"></a>
 #### Pflegestellen · 4 Folgen
 _Wie private Pflegestellen Tierschutzhunde aufnehmen, auf ein neues Zuhause vorbereiten und die Vermittlung unterstützen._
@@ -6409,6 +6436,14 @@ _Kritik am spektakulären Dressurstil, an übertriebenen Bewegungen, am Ehrgeiz 
 - Summer Edition #7 „Hobby Horsing for Olympia!“ ab 0:01:26: Martin Rütter kritisiert die unkritische Olympia-Berichterstattung zum Dressur- und Springreiten, schildert die heftigen Reaktionen darauf und erklärt, warum er die Produktion der Pferdeprofis eingestellt hat; Katharina ordnet verschärfte Trainingsmethoden durch die Bewertung exaltierter Bewegungen ein.
 - Folge 6 „Was dürfen wir mit Tieren machen?“ ab 0:22:56: Kritik am spektakulär ausgerichteten Dressurstil und am menschlichen Ehrgeiz, der Tagesform und natürliche Grenzen von Pferd und Hund ignoriert.
 
+<a id="tierethik-grundfragen"></a>
+#### Ethik der Tierhaltung · 3 Folgen
+_Die grundsätzliche Frage, ob Haltung und Nutzung von Tieren, vom Hund über das Pferd bis zum Aquarienfisch, ethisch vertretbar sind._
+
+- Folge 23 „Skandale im Reitsport“ ab 1:07:41: Grundsätzliche ethische Frage, ob Reiten und Tierhaltung vertretbar sind, mit Beispielen aus der Arbeitsreitweise mit Rindern, Hütehunden und dem Verzicht auf Fleisch.
+- Folge 6 „Was dürfen wir mit Tieren machen?“ ab 0:02:38: Grundsätzliche ethische Frage, ob Hundehaltung, Reiten oder Aquarienfische überhaupt vertretbar sind.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:15:52 (kurz): Katharina beschreibt, wie eine Wiener Ausstellung den Blick auf Tiere verändert, etwa mit einem Mops im Porträt, einem Eisbärgehege und einem Rollentausch zwischen Menschen und Laborratten.
+
 <a id="fleischindustrie"></a>
 #### Fleischindustrie · 3 Folgen
 _Profitlogik, Lobby und globale Lieferketten der Fleisch- und Milchindustrie und ihre auf die Allgemeinheit abgewälzten Kosten._
@@ -6458,14 +6493,6 @@ _Wie und ab wann man Kindern ehrlich zeigt, wie Nutztiere gehalten werden und da
 - Folge 193 „Tierschutzgesetz auf der Kippe? Mit Ariane Désirée Kari“ ab 0:26:28 (kurz): Martin plädiert dafür, Kindern die Realität von Massentierhaltung und Fleischproduktion nicht zu verschweigen, da ihnen der Bezug völlig fehlt.
 - Folge 143 „Tierleid in der Nutztierhaltung - warum tut sich nichts?“ ab 0:16:26: Diskutiert wird, Kindern echte Tiere und reale Haltungsbedingungen altersgerecht zu zeigen, statt verklärte Bauernhofbilder in Kinderbüchern zu verwenden, damit sie Schweine als soziale Wesen begreifen.
 - Folge 67 „Hasskommentare, jaulende Hunde & Vogelnester“ ab 0:00:39: Ausgehend von einem Kind, das eine Nacktschnecke als Lebewesen erkennt, diskutieren die beiden, ab welchem Alter und wie man Kindern erklären sollte, dass für Wurst und Fleisch Tiere sterben, und kritisieren militante Aktionen gegen Fleischesser vor Metzgereien.
-
-<a id="kognitive-dissonanz-tierkonsum"></a>
-#### Kognitive Dissonanz beim Tierkonsum · 3 Folgen
-_Die Lücke zwischen dem Mitgefühl für einzelne Tiere und dem eigenen Konsum von Fleisch, Fisch oder Pelz._
-
-- Folge 17 „OnlyFans für Murmeltiere“ ab 0:25:02: Gespräche vor einer Metzgerei zeigen den Widerspruch zwischen Mitgefühl für Schweine und Fleischkonsum sowie veränderte Essgewohnheiten.
-- Folge 12 „Was geschah mit Timmy? Exklusive Sonderfolge mit Dr. Kirsten Tönnies“ ab 1:33:42: Wie Tönnies Pressefragen nutzte, um über Echtpelz, Fischbrötchen, Tiertransporte und das Tierversuchsgesetz zu sprechen.
-- Folge 7 „Von Walen und Menschen“ ab 0:23:04: Thilo Maack und Rütter beschreiben die Lücke zwischen Mitgefühl für ein Einzeltier und dem eigenen Konsumverhalten, etwa Fischbrötchen essen direkt neben dem sterbenden Wal.
 
 <a id="schlachtung"></a>
 #### Schlachtung · 3 Folgen
@@ -6595,13 +6622,6 @@ _Forschung zu gelingenden und gescheiterten Hundeadoptionen und warum Hunde ihr 
 - Folge 167 „Ameisen-Waschstraße“ ab 0:53:14 (kurz): Verweis auf eine wissenschaftliche Umfrage zu Erfolgsaussichten bei der Vermittlung von Hunden an Menschen, für die Teilnehmende gesucht werden.
 - Folge 165 „Biber & Bark Date“ ab 0:51:05: Vorstellung einer Studie zu Risikofaktoren für gescheiterte Adoptionen; dazu Überlegungen, warum Hunde erst nach sechs bis zehn Wochen ihr wahres Verhalten zeigen und wie schwer Verhaltenstests im Tierheim zu deuten sind.
 
-<a id="tierethik-grundfragen"></a>
-#### Ethik der Tierhaltung · 2 Folgen
-_Die grundsätzliche Frage, ob Haltung und Nutzung von Tieren, vom Hund über das Pferd bis zum Aquarienfisch, ethisch vertretbar sind._
-
-- Folge 23 „Skandale im Reitsport“ ab 1:07:41: Grundsätzliche ethische Frage, ob Reiten und Tierhaltung vertretbar sind, mit Beispielen aus der Arbeitsreitweise mit Rindern, Hütehunden und dem Verzicht auf Fleisch.
-- Folge 6 „Was dürfen wir mit Tieren machen?“ ab 0:02:38: Grundsätzliche ethische Frage, ob Hundehaltung, Reiten oder Aquarienfische überhaupt vertretbar sind.
-
 <a id="gespaltene-ethik-tiermedizin"></a>
 #### Ethik in der Tiermedizin · 2 Folgen
 _Die Verantwortung von Tierärzten für das Tierwohl, ihre widersprüchliche Haltung zu Heim- und Nutztieren und die Entstehung eines tierärztlichen Ethikkodex._
@@ -6703,6 +6723,21 @@ _Tierpfleger, Ehrenamtliche und Aufklärungsarbeit im Tierschutz und der Wert vo
 
 - Folge 107 „Hunnenhoff, Beutelwolf & Hundemalaria“ ab 0:43:07: Diskussion über Verbitterung gegenüber Menschen im Tierschutz, den Wert von Gassigängern und Ehrenamtlichen sowie Praktika und Jugendaufklärung am Hof.
 - Folge 101 „Jubiläumsfolge live aus dem Walfisch“ ab 1:07:02: Bericht über einen ehemals obdachlosen Tierpfleger, der ohne Ausbildung angstfrei Beziehungen zu schwierigen Hunden aufbaut, und über den Wert von Wertschätzung und Aufgabe für Mitarbeitende.
+
+<a id="milchviehhaltung"></a>
+#### Milchproduktion · 2 Folgen
+_Die Trennung von Kuh und Kalb und weitere Probleme der Milchproduktion sowie der kritische Blick auf den Konsum von Kuhmilch._
+
+- Folge 11 „Abhaken & Aufräumen“ ab 0:37:11: Im Milchviehbetrieb wird das Kalb kurz nach der Geburt von der Mutter getrennt, in einer Box mit Milchaustauscher aufgezogen, während die Kuh nach ihm ruft – für die Beteiligten Routine, für den Beobachter erschütternd.
+- Folge 11 „Abhaken & Aufräumen“ ab 0:43:03: Diskussion darüber, dass der Mensch das einzige Säugetier ist, das als Erwachsener Milch einer anderen Art trinkt, und wie sich der eigene Milchkonsum nach den Einblicken in die Milchproduktion reduziert hat.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:29:55: Bei Dreharbeiten auf einem früheren Milchbetrieb erklärt Karim die Trennung von Kuh und Kalb und den Weiterverkauf männlicher Kälber und erzählt, weshalb die Begegnung mit einem Kalb für ihn persönlich den Ausschlag gab.
+
+<a id="pferdekutschen"></a>
+#### Pferdekutschen · 2 Folgen
+_Der Ersatz von Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen._
+
+- Folge 184 „Wo ist Wilma?“ ab 0:26:17: Städte wie Münster und belgische Kommunen ersetzen Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen, was angesichts von Hitzebelastung für Pferde als Fortschritt gelobt wird.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:16:59 (kurz): Vom Museumsfenster aus sieht Katharina die Fiaker am Stephansdom und erzählt von zwei durchgegangenen Pferden und den vielen Reizen im weihnachtlichen Stadtverkehr.
 
 <a id="tierschutz-engagement"></a>
 #### Privates Engagement im Tierschutz · 2 Folgen
@@ -6970,13 +7005,6 @@ _Warum vor allem Beagle als Versuchshunde eingesetzt werden und was das für die
 
 - Folge 142 „Missstände bei Tierversuchen“ ab 0:35:27: Martin Rütter erläutert die Meutehund-Sozialstruktur des Beagles, die Gruppenhaltung im Labor erleichtert, während die Tierärztin die geringe Duldsamkeit der Tiere bei Behandlungen und die mangelnde Sozialisierung beschreibt.
 
-<a id="milchviehhaltung"></a>
-#### Milchproduktion · 1 Folgen
-_Die Trennung von Kuh und Kalb und weitere Probleme der Milchproduktion sowie der kritische Blick auf den Konsum von Kuhmilch._
-
-- Folge 11 „Abhaken & Aufräumen“ ab 0:37:11: Im Milchviehbetrieb wird das Kalb kurz nach der Geburt von der Mutter getrennt, in einer Box mit Milchaustauscher aufgezogen, während die Kuh nach ihm ruft – für die Beteiligten Routine, für den Beobachter erschütternd.
-- Folge 11 „Abhaken & Aufräumen“ ab 0:43:03: Diskussion darüber, dass der Mensch das einzige Säugetier ist, das als Erwachsener Milch einer anderen Art trinkt, und wie sich der eigene Milchkonsum nach den Einblicken in die Milchproduktion reduziert hat.
-
 <a id="schweinemast"></a>
 #### Missstände in der Schweinemast · 1 Folgen
 _Recherchen über kranke und verletzte Schweine in Mastbetrieben und das Versagen der Kontrollen._
@@ -7000,12 +7028,6 @@ _Warum Reisighaufen vor dem Anzünden umgeschichtet werden sollten, damit darin 
 _Auflagen und Tierschutzprobleme beim Einsatz von Pferden in Karnevalsumzügen._
 
 - Folge 97 „Blue Monday, warme Omas & Karnevalspferde“ ab 0:02:53: Neue Auflagen für Pferde in Karnevalszügen (Alkohol- und Handyverbot für Reitende, maximale Reitdauer, Gewichtsgrenze von 15 Prozent des Pferdegewichts) werden diskutiert und die Sinnhaftigkeit des Pferdeeinsatzes bei Umzügen grundsätzlich infrage gestellt.
-
-<a id="pferdekutschen"></a>
-#### Pferdekutschen · 1 Folgen
-_Der Ersatz von Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen._
-
-- Folge 184 „Wo ist Wilma?“ ab 0:26:17: Städte wie Münster und belgische Kommunen ersetzen Pferdekutschen für Stadtführungen durch elektrisch betriebene Kutschen, was angesichts von Hitzebelastung für Pferde als Fortschritt gelobt wird.
 
 <a id="rassehund-aus-dem-tierschutz"></a>
 #### Rassehunde aus dem Tierschutz · 1 Folgen
@@ -7117,6 +7139,12 @@ _Wie mit Tierschutzeinrichtungen umzugehen ist, die Spenden extremer Parteien an
 _Gewalt von Kindern und Jugendlichen gegen Tiere, wie man darauf reagiert und welche Rolle Vorbilder im Elternhaus spielen._
 
 - Folge 19 „Handgemenge auf der Hundewiese, Ursachen für Aggression & Training mit einem misshandelten Hund“ ab 0:53:34: Über Fälle von Gewalt gegen Hunde durch Kinder und Jugendliche, die Aufforderung zur Anzeige bei Polizei und Tierschutzverein, sowie Imitationslernen im Elternhaus – ein Beispiel zeigt, wie ein Kind über leise geführte Tricks einen anderen Umgang mit dem Hund lernte.
+
+<a id="tierschutzkommunikation"></a>
+#### Tierschutz vermitteln · 1 Folgen
+_Wie Tierschützer mit Bildern, Gesprächen und Beispielen unterschiedliche Menschen erreichen._
+
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:33:33: Karim und Martin vergleichen konfrontative Tierschutzaktionen mit einem behutsamen Einstieg in Reportagen und beschreiben, warum sie damit unterschiedliche Menschen erreichen.
 
 <a id="rinderbehandlung"></a>
 #### Umgang mit Rindern in der Tiermedizin · 1 Folgen
@@ -8001,6 +8029,19 @@ _Wie menschlicher Umgang Hunde prägt und wie sich Hundeerziehung und das Verst�
 - Folge 3 „Spielverderber, Drogen und der Klimawandel“ ab 0:13:01: Diskussion darüber, dass Hundehalter meist gut mit ihrem Hund klarkommen und dass Probleme vor allem durch emotionale Verklärung und Wahrnehmungsverzerrung entstehen, weshalb ein Blick von außen hilft.
 - Folge 10 „Überwundener Sigmatismus und Nackenprobleme“ ab 1:18:17 (kurz): Martin erinnert sich an einen Trainingsbesuch bei Frank Elstner, dessen Hund freundlich entgegenkam und dessen Training vor allem von der Ehefrau umgesetzt wurde.
 
+<a id="therapiehunde"></a>
+#### Therapie- und Besuchshunde · 6 Folgen
+_Wie Therapie-, Therapiebegleit- und Besuchshunde ausgebildet werden und in Senioren- und Pflegeeinrichtungen wirken._
+
+- Summer Edition #1 „Garnelenfieber“ ab 1:06:36: Eine Hörerin engagiert sich ehrenamtlich mit ihrer zum Therapiebegleithund ausgebildeten Hündin in einem Seniorenwohnheim; das Thema Assistenz- und Therapiehunde wird für eine eigene Folge angekündigt.
+- Folge 156 „Garnelenfieber“ ab 0:51:12: Eine Hörerin lässt ihre Hündin zum Therapiebegleithund ausbilden und bietet ehrenamtliche Einsätze in einem Seniorenheim für Flutopfer an; die beiden kündigen eine eigene Folge zu Assistenz- und Therapiehunden an.
+- Folge 137 „Der Weltmester“ ab 0:04:58: Es wird beschrieben, wie Therapie- und Besuchshunde bei Menschen mit Behinderung für Entspannung sorgen und wie die Schwester des Gastes tiergestützte Therapie anbietet.
+- Folge 137 „Der Weltmester“ ab 1:21:24 (kurz): Abschließender Hinweis auf das Angebot tiergestützter Therapie mit Hunden durch die Schwester des Gastes.
+- Folge 106 „Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking“ ab 0:05:29: Eine Hörerin berichtet, wie sie mit ihrem Labrador eine Ausbildung zum Besuchshundeteam beim Malteser Hilfsdienst gemacht hat, um in einem Altenheim ehrenamtlich tätig zu sein.
+- Folge 106 „Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking“ ab 0:37:44 (kurz): Martin Rütter kritisiert den pauschalen Begriff Therapiehund, da die Aufgaben von Kuschelkontakt bis zur Begleitung autistischer Menschen extrem unterschiedlich sind.
+- Folge 84 „Beef, vegane Wurst & Schutzhund-Training mit Nebenwirkungen“ ab 0:41:07: Die Yorkshire-Terrier-Hündin Smoky wurde im Zweiten Weltkrieg in Neuguinea gefunden, warnte vor Angriffen, zog Kabel durch Rohre und gilt als einer der ersten Therapiehunde in den USA.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 1:23:47: Eine Halterin schildert die Arbeit mit ihrem pädagogischen Begleithund, und Martin fragt, woran sich erkennen lässt, ob ein Hund die vielen Kontakte bei solchen Einsätzen gut bewältigt.
+
 <a id="tiergestuetzte-therapie"></a>
 #### Tiergestützte Therapie · 6 Folgen
 _Therapeutisches Reiten und andere tiergestützte Angebote für Kinder und Menschen mit Behinderung._
@@ -8021,18 +8062,6 @@ _Wann nach dem Tod eines Hundes der richtige Zeitpunkt für einen neuen Hund ist
 - Folge 22 „Abschied vom geliebten Hund“ ab 0:42:08: Auf eine Hörerfrage hin wird erörtert, dass es keinen allgemein richtigen Zeitpunkt für einen neuen Hund gibt – manche finden sofort Trost, andere brauchen Jahre.
 - Folge 8 „Von großer Politik und ziemlich nackten Hunden“ ab 1:07:40: Katharina Adick beschreibt, dass der Verlust ihrer Hündin sich noch nah anfühlt und sie keinen neuen Hund plant, während Rütter erzählt, wie seine zunächst rationale Entscheidung für Trudi in eine starke emotionale Bindung kippte.
 - Folge 7 „Von Walen und Menschen“ ab 0:35:32: Rütter erklärt, warum er aus Rumänien keinen Hund mitbringt: Die Entscheidung muss die ganze Familie tragen und die Trauer um Emma ist noch zu frisch für eine Momentaufnahme.
-
-<a id="therapiehunde"></a>
-#### Therapie- und Besuchshunde · 5 Folgen
-_Wie Therapie-, Therapiebegleit- und Besuchshunde ausgebildet werden und in Senioren- und Pflegeeinrichtungen wirken._
-
-- Summer Edition #1 „Garnelenfieber“ ab 1:06:36: Eine Hörerin engagiert sich ehrenamtlich mit ihrer zum Therapiebegleithund ausgebildeten Hündin in einem Seniorenwohnheim; das Thema Assistenz- und Therapiehunde wird für eine eigene Folge angekündigt.
-- Folge 156 „Garnelenfieber“ ab 0:51:12: Eine Hörerin lässt ihre Hündin zum Therapiebegleithund ausbilden und bietet ehrenamtliche Einsätze in einem Seniorenheim für Flutopfer an; die beiden kündigen eine eigene Folge zu Assistenz- und Therapiehunden an.
-- Folge 137 „Der Weltmester“ ab 0:04:58: Es wird beschrieben, wie Therapie- und Besuchshunde bei Menschen mit Behinderung für Entspannung sorgen und wie die Schwester des Gastes tiergestützte Therapie anbietet.
-- Folge 137 „Der Weltmester“ ab 1:21:24 (kurz): Abschließender Hinweis auf das Angebot tiergestützter Therapie mit Hunden durch die Schwester des Gastes.
-- Folge 106 „Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking“ ab 0:05:29: Eine Hörerin berichtet, wie sie mit ihrem Labrador eine Ausbildung zum Besuchshundeteam beim Malteser Hilfsdienst gemacht hat, um in einem Altenheim ehrenamtlich tätig zu sein.
-- Folge 106 „Bibi & Tina, Horoskope und ein absurdes Rasse-Ranking“ ab 0:37:44 (kurz): Martin Rütter kritisiert den pauschalen Begriff Therapiehund, da die Aufgaben von Kuschelkontakt bis zur Begleitung autistischer Menschen extrem unterschiedlich sind.
-- Folge 84 „Beef, vegane Wurst & Schutzhund-Training mit Nebenwirkungen“ ab 0:41:07: Die Yorkshire-Terrier-Hündin Smoky wurde im Zweiten Weltkrieg in Neuguinea gefunden, warnte vor Angriffen, zog Kabel durch Rohre und gilt als einer der ersten Therapiehunde in den USA.
 
 <a id="hundeanschaffung"></a>
 #### Hundeanschaffung vorbereiten · 4 Folgen
@@ -8158,6 +8187,13 @@ _Wie TV-Formate mit Hundetrainern entstehen und was hinter den kurzen Sendeminut
 - Folge 140 „Vermittlungsaufruf & Trainer:in werden (mit Sophie Grethe)“ ab 0:42:03: Es wird geschildert, wie Trainerinnen und Trainer für Fernsehformate gecastet werden und warum Hunde sich beim Dreh nicht nach Drehbuch verhalten.
 - Folge 140 „Vermittlungsaufruf & Trainer:in werden (mit Sophie Grethe)“ ab 0:51:18: Sophie und Martin erklären, dass hinter kurzen Sendeminuten viele Drehstunden und Hausbesuche stehen und Grundlagen wie Deckentraining und Alltagsstrukturen meist im Hintergrund bleiben.
 - Folge 53 „Der Viszla, ein Weltrekord, & Gefahr durch Magendrehung“ ab 0:14:08: Rütter erklärt, dass Hunde beim Testen nie künstlich hochgedreht werden, und erzählt von einer Familie, die den Hund abgeben wollte, weil die Arbeit allein bei der Frau lag.
+
+<a id="selbstwirksamkeit"></a>
+#### Selbstwirksamkeit bei Hunden und Kindern · 2 Folgen
+_Warum Junghunde wie Kinder eigene Lösungsstrategien entwickeln sollten, angepasst an ihren Charakter._
+
+- Folge 14 „Gebrauchsanweisung fürs Gehirn“ ab 0:27:03 (kurz): Übertragung des Prinzips eigener Lösungsstrategien von Junghunden auf Kinder, jeweils angepasst an den individuellen Charakter.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:09:52: Trudis Warten am Futterspiel bringt Martin auf seine erste Hündin Mina, der er rückblickend mehr Gelegenheit gegeben hätte, selbst etwas auszuprobieren.
 
 <a id="grenzen-setzen-hundekontakt"></a>
 #### Unerwünschten Hundekontakt ablehnen · 2 Folgen
@@ -8319,12 +8355,6 @@ _Warum Training kein Abhaken von Baustellen ist, sondern eine Beziehung mit Phas
 _Hunde, die ihre Lehrkraft in den Unterricht begleiten, und welche Aufgaben sie dort haben._
 
 - Folge 166 „Zwingerclub“ ab 0:27:49 (kurz): Ankündigung eines Talkshow-Gastes: eine Lehrerin im Rollstuhl, die ihren Hund in die Schule mitnimmt, und die Frage nach dessen Aufgabe.
-
-<a id="selbstwirksamkeit"></a>
-#### Selbstwirksamkeit bei Hunden und Kindern · 1 Folgen
-_Warum Junghunde wie Kinder eigene Lösungsstrategien entwickeln sollten, angepasst an ihren Charakter._
-
-- Folge 14 „Gebrauchsanweisung fürs Gehirn“ ab 0:27:03 (kurz): Übertragung des Prinzips eigener Lösungsstrategien von Junghunden auf Kinder, jeweils angepasst an den individuellen Charakter.
 
 <a id="spiel-mit-hund"></a>
 #### Spielen mit dem Hund · 1 Folgen
@@ -8839,6 +8869,12 @@ _Wie klug Kraken und Tintenfische sind und welche erstaunlichen Fähigkeiten sie
 
 - Folge 10 „Überwundener Sigmatismus und Nackenprobleme“ ab 1:03:24: Die Rubrik kuriose Kreaturen stellt Kopffüßer vor, die den Marshmallow-Test bestehen und Gegenstände werfen – meist Weibchen gegen aufdringliche Männchen, die die Attacke teilweise vorausahnen – samt Erklärung der Wurftechnik über den Siphon.
 
+<a id="jagdverhalten-bonobos"></a>
+#### Jagdverhalten von Bonobos · 1 Folgen
+_Beobachtungen an jagenden Bonobos und die Rolle der Weibchen bei der Jagd in der Gruppe._
+
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 1:41:48: Katharina stellt eine Langzeitbeobachtung vor und berichtet, dass Weibchen häufig die gemeinsame Jagd anführten, auch wenn sie ein Jungtier trugen.
+
 <a id="verhaltensforschung-geschichte"></a>
 #### Jane Goodall und die Verhaltensforschung · 1 Folgen
 _Wie Jane Goodall mit ihrer Schimpansenforschung die Verhaltensforschung veränderte und Tieren Emotionen zugestand._
@@ -9192,6 +9228,20 @@ _Wie Wildblumenwiesen, heimische Pflanzen und regionales Saatgut in Garten und S
 - Folge 80 „Ticketbetrug, Fakeprofile & Schadstoffe im Hundespielzeug“ ab 1:09:29 (kurz): Tipp, verblühte Stauden über den Winter stehen zu lassen, weil die hohlen Stängel Insekten Unterschlupf bieten.
 - Folge 76 „Unterwegs mit Zug, Fahrrad & Hund: Was geht, was nicht?“ ab 0:32:00 (kurz): Eine Kölnerin bepflanzt Baumbeete in der Innenstadt und beobachtet dort Bienen und andere Insekten – ein kleiner Beitrag zu mehr Stadtnatur.
 
+<a id="schweine-intelligenz"></a>
+#### Intelligenz und Verhalten von Schweinen · 8 Folgen
+_Kognitive Fähigkeiten, Sozialverhalten, Lautkommunikation und Persönlichkeit von Schweinen._
+
+- Summer Edition #3 „Rattenfänger“ ab 0:32:03: Bericht über ein Labyrinth-Experiment, in dem ein wissendes Schwein ein anderes absichtlich in die falsche Richtung lockte, um das Futter allein zu fressen.
+- Folge 183 „Schiebeflöte“ ab 0:47:05 (kurz): Hinweis auf eine ARD-Dokumentation über die Lautkommunikation von Schweinen, über die in einer kommenden Folge berichtet werden soll.
+- Summer Edition #8 „Die schlauesten Tiere der Welt“ ab 0:34:27: Bericht über ausgeprägte Sozialstrukturen und Lernfähigkeit von Schweinen, unter anderem über eigenes Apportiertraining mit Schweinen.
+- Folge 163 „Gute Reflexe, schlechte Reflexe“ ab 0:09:01: Im Gnadenhof lebt ein ausrangierter Zuchteber mit Hängebauchschweinen; die Pfleger beschreiben die ausgeprägten Einzelpersönlichkeiten der Tiere.
+- Folge 158 „Rattenfänger“ ab 0:29:37: Ein Experiment zeigt, dass Schweine Artgenossen bewusst in die falsche Richtung locken, um Futter allein fressen zu können – ein Beleg für komplexe kognitive Fähigkeiten.
+- Folge 34 „Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf“ ab 0:42:30: Schweine verteidigen Futter und Revier, Minischweine werden deutlich größer als erwartet, und Scheinattacken gegen Besucher können bei freier Haltung zum Problem werden.
+- Folge 34 „Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf“ ab 0:49:17: Schweine sind hochintelligent, bilden messbare Bindungen und haben ausgeprägte Charaktere; Kastenstandhaltung bedeutet psychische Misshandlung, und Wohnungshaltung von Minischweinen widerspricht ihrem Wühlbedürfnis.
+- Folge 11 „Abhaken & Aufräumen“ ab 1:05:19: Schweine gelten als intelligente, sozial kompetente Tiere, die in naturnaher Umgebung sofort wieder Wühlen, Nestbau und Suhlen zeigen – Verhaltensweisen, die in konventioneller Haltung unmöglich sind.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:36:44: Karim schildert eine Beobachtung vom Lebenshof, bei der eine Sau zwischen zwei streitende Schweine tritt, während die übrigen Tiere ringsum warten.
+
 <a id="katzenverhalten"></a>
 #### Katzenverhalten · 8 Folgen
 _Wie Katzen sich verhalten, worauf sie reagieren und woran man erkennt, ob ihr Verhalten normal ist._
@@ -9239,19 +9289,6 @@ _Die Rückkehr und Ausbreitung des Wolfs in Deutschland, Risse von Weidetieren, 
 - Folge 7 „Von Walen und Menschen“ ab 0:22:01 (kurz): Rütter vergleicht die Walddebatte mit der Wolfsdiskussion, in der Jagdverbände schnell den Abschuss fordern, obwohl der Wolf Wildbestände reguliert.
 - Folge 4 „Flaute für den Tierschutz“ ab 0:34:28: Diskussion über die Aufnahme des Wolfs ins Jagdrecht, die fehlende wissenschaftliche Grundlage der Angstkampagnen, die Rolle des Wolfs als Regulator von Rotwildbeständen und die realen Sorgen von Weidetierhaltern.
 
-<a id="schweine-intelligenz"></a>
-#### Intelligenz und Verhalten von Schweinen · 7 Folgen
-_Kognitive Fähigkeiten, Sozialverhalten, Lautkommunikation und Persönlichkeit von Schweinen._
-
-- Summer Edition #3 „Rattenfänger“ ab 0:32:03: Bericht über ein Labyrinth-Experiment, in dem ein wissendes Schwein ein anderes absichtlich in die falsche Richtung lockte, um das Futter allein zu fressen.
-- Folge 183 „Schiebeflöte“ ab 0:47:05 (kurz): Hinweis auf eine ARD-Dokumentation über die Lautkommunikation von Schweinen, über die in einer kommenden Folge berichtet werden soll.
-- Summer Edition #8 „Die schlauesten Tiere der Welt“ ab 0:34:27: Bericht über ausgeprägte Sozialstrukturen und Lernfähigkeit von Schweinen, unter anderem über eigenes Apportiertraining mit Schweinen.
-- Folge 163 „Gute Reflexe, schlechte Reflexe“ ab 0:09:01: Im Gnadenhof lebt ein ausrangierter Zuchteber mit Hängebauchschweinen; die Pfleger beschreiben die ausgeprägten Einzelpersönlichkeiten der Tiere.
-- Folge 158 „Rattenfänger“ ab 0:29:37: Ein Experiment zeigt, dass Schweine Artgenossen bewusst in die falsche Richtung locken, um Futter allein fressen zu können – ein Beleg für komplexe kognitive Fähigkeiten.
-- Folge 34 „Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf“ ab 0:42:30: Schweine verteidigen Futter und Revier, Minischweine werden deutlich größer als erwartet, und Scheinattacken gegen Besucher können bei freier Haltung zum Problem werden.
-- Folge 34 „Illegaler Welpenhandel, Futterbeuteltraining mit Schweinen & Emmas neuer Duschkopf“ ab 0:49:17: Schweine sind hochintelligent, bilden messbare Bindungen und haben ausgeprägte Charaktere; Kastenstandhaltung bedeutet psychische Misshandlung, und Wohnungshaltung von Minischweinen widerspricht ihrem Wühlbedürfnis.
-- Folge 11 „Abhaken & Aufräumen“ ab 1:05:19: Schweine gelten als intelligente, sozial kompetente Tiere, die in naturnaher Umgebung sofort wieder Wühlen, Nestbau und Suhlen zeigen – Verhaltensweisen, die in konventioneller Haltung unmöglich sind.
-
 <a id="insekten"></a>
 #### Insekten und Käfer · 6 Folgen
 _Heimische Insekten und Käferarten, ihre Lebensweise und ihre Abwehrstrategien._
@@ -9288,6 +9325,18 @@ _Pferdegerechtes Training über Bodenarbeit, ruhige Kommunikation und positive V
 - Folge 23 „Skandale im Reitsport“ ab 0:59:12: Hackl erklärt, dass Kindern das Pferd oft als Gefahr vermittelt wird, wie Bodenarbeit und ruhige Kommunikation helfen und warum Charakter und Zucht das Verhalten prägen.
 - Folge 23 „Skandale im Reitsport“ ab 1:16:37 (kurz): Hinweis auf ein Webinar zum Aufbau der tragenden Muskulatur des Pferdes durch Bodenarbeit als Voraussetzung für das Reiten.
 - Folge 6 „Was dürfen wir mit Tieren machen?“ ab 0:05:43 (kurz): Beschreibung, wie ein Trainer ein aggressives Pferd am Führstrick mitnimmt und sein eigenes, feinfühliges Pferd die Situation mitregelt.
+
+<a id="schweinehaltung"></a>
+#### Schweinehaltung · 6 Folgen
+_Artgerechte Haltung von Schweinen, gesetzliche Vorgaben für Mastschweine und Schweine im Tierheim._
+
+- Folge 194 „Akani, Igelnot & ein Gerichtsurteil“ ab 0:05:21: Vorgestellt wird der Tierheimeber Norbert, dessen Stimmungswechsel vermutlich auf Langeweile und Unterforderung zurückgehen, und es wird erläutert, was artgerechte Schweinehaltung mit Suhlen, Graben und Beschäftigung bedeutet.
+- Folge 143 „Tierleid in der Nutztierhaltung - warum tut sich nichts?“ ab 0:05:58: Konkrete Vorgaben werden erläutert: 0,75 Quadratmeter für ein ausgewachsenes Mastschwein von über 110 Kilo, bei Tierwohl-Label 0,95 Quadratmeter plus ein Beschäftigungsobjekt wie eine Eisenkette.
+- Folge 40 „Die vergessenen Hühner“ ab 0:05:48: Schilderung eines Ferkelzuchtbetriebs mit Kastenständen, minimalem Platzangebot, unerreichbarem Stroh und einer Eisenkette als angebliche Beschäftigung – und Kritik am Tierwohl-Siegel. Gegenbild vom Lebenshof: Schweine brauchen Wühlen, Suhlen, Kauen, Sozialkontakt und Bewegungsfreiheit.
+- Folge 11 „Abhaken & Aufräumen“ ab 0:53:07: Rückblick auf den öffentlichen Streit mit der Landwirtschaftsministerin über die Kastenstandhaltung von Sauen, bei der lediglich zehn Zentimeter mehr Platz durchgesetzt wurden. Bericht vom Treffen mit einem Schweinehalter, der Sachzwänge, Preisdruck und gesellschaftliche Erwartungen schildert und einräumt, mit 300 gut gehaltenen Tieren ähnlich viel verdienen zu können wie mit 3.500.
+- Folge 11 „Abhaken & Aufräumen“ ab 1:00:45: Beschrieben werden ausrutschende, überschwere Muttersauen auf Plastikgittern und Mastschweine auf Betonspalten ohne Möglichkeit, Individualdistanz zu halten.
+- Folge 17 „OnlyFans für Murmeltiere“ ab 0:24:32 (kurz): Martin veranschaulicht Passanten anhand eines präparierten Schweins das geringe Platzangebot in der Schweinemast.
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:32:15 (kurz): Bei einem Besuch in einem Schweinebetrieb hinterfragen die Hosts die Vorstellung, einem im Stall aufgewachsenen Tier fehle der Auslauf kaum, und beschreiben Wühlen und Suhlen im Freien.
 
 <a id="amphibien-im-gartenteich"></a>
 #### Frösche und Kröten im Gartenteich · 5 Folgen
@@ -9330,17 +9379,6 @@ _Kultur, Werkzeuggebrauch, Jagdverhalten und überraschende Verhaltensweisen ver
 - Folge 117 „Wo bleibt der Hausverstand?“ ab 0:50:11: Diskutiert wird, ob kooperative Jagdstrategien von Orcas und Wölfen wirklich soziale Intelligenz zeigen, dazu Beutteilen, matriarchale Strukturen und das Wellenschlagen gegen Robben auf Eisschollen.
 - Folge 117 „Wo bleibt der Hausverstand?“ ab 0:54:18: Anhand der Vorfälle in der Straße von Gibraltar wird die Forscherthese besprochen, dass ein traumatisiertes Weibchen das Verhalten initiierte und es sich als kulturell weitergegebene Verhaltensweise verbreitet.
 - Folge 7 „Ballverrückte Hunde“ ab 0:06:30: Die beiden sprechen über küstennahe Orca-Populationen, ihre Spezialisierung auf Königslachs, historische Fänge für Freizeitparks, den Rekordwal Granny sowie Überfischung und Umweltgifte als Bestandsrisiken.
-
-<a id="schweinehaltung"></a>
-#### Schweinehaltung · 5 Folgen
-_Artgerechte Haltung von Schweinen, gesetzliche Vorgaben für Mastschweine und Schweine im Tierheim._
-
-- Folge 194 „Akani, Igelnot & ein Gerichtsurteil“ ab 0:05:21: Vorgestellt wird der Tierheimeber Norbert, dessen Stimmungswechsel vermutlich auf Langeweile und Unterforderung zurückgehen, und es wird erläutert, was artgerechte Schweinehaltung mit Suhlen, Graben und Beschäftigung bedeutet.
-- Folge 143 „Tierleid in der Nutztierhaltung - warum tut sich nichts?“ ab 0:05:58: Konkrete Vorgaben werden erläutert: 0,75 Quadratmeter für ein ausgewachsenes Mastschwein von über 110 Kilo, bei Tierwohl-Label 0,95 Quadratmeter plus ein Beschäftigungsobjekt wie eine Eisenkette.
-- Folge 40 „Die vergessenen Hühner“ ab 0:05:48: Schilderung eines Ferkelzuchtbetriebs mit Kastenständen, minimalem Platzangebot, unerreichbarem Stroh und einer Eisenkette als angebliche Beschäftigung – und Kritik am Tierwohl-Siegel. Gegenbild vom Lebenshof: Schweine brauchen Wühlen, Suhlen, Kauen, Sozialkontakt und Bewegungsfreiheit.
-- Folge 11 „Abhaken & Aufräumen“ ab 0:53:07: Rückblick auf den öffentlichen Streit mit der Landwirtschaftsministerin über die Kastenstandhaltung von Sauen, bei der lediglich zehn Zentimeter mehr Platz durchgesetzt wurden. Bericht vom Treffen mit einem Schweinehalter, der Sachzwänge, Preisdruck und gesellschaftliche Erwartungen schildert und einräumt, mit 300 gut gehaltenen Tieren ähnlich viel verdienen zu können wie mit 3.500.
-- Folge 11 „Abhaken & Aufräumen“ ab 1:00:45: Beschrieben werden ausrutschende, überschwere Muttersauen auf Plastikgittern und Mastschweine auf Betonspalten ohne Möglichkeit, Individualdistanz zu halten.
-- Folge 17 „OnlyFans für Murmeltiere“ ab 0:24:32 (kurz): Martin veranschaulicht Passanten anhand eines präparierten Schweins das geringe Platzangebot in der Schweinemast.
 
 <a id="vogelverhalten"></a>
 #### Verhalten von Gartenvögeln · 5 Folgen
@@ -10137,6 +10175,12 @@ _Wie Seeotter Steine als Werkzeug nutzen und in einer Hauttasche aufbewahren._
 _Der Wiederfund des kurzschnäuzigen Seepferdchens im Wattenmeer._
 
 - Folge 46 „Landseer, Seepferdchen und der Hundeprofi in Seenot“ ab 0:48:16: Im Nationalpark Wattenmeer wurden zwei Exemplare des kurzschnäuzigen Seepferdchens gefunden, das dort seit den 1930er Jahren als nahezu ausgestorben galt.
+
+<a id="siamkatzen"></a>
+#### Siamkatzen · 1 Folgen
+_Aussehen und Erkennungsmerkmale der Siamkatze._
+
+- Folge 22 „Glück auf, Gelsenkirchen!“ ab 0:59:11 (kurz): Karim lässt das Publikum anhand von Schwanz, kurzem Fell, großen Ohren und keilförmigem Kopf eine Siamkatze erraten.
 
 <a id="sperriemen"></a>
 #### Sperriemen beim Pferd · 1 Folgen
