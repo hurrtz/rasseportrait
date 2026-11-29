@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.19.3](https://github.com/hurrtz/rasseportrait/compare/v3.19.2...v3.19.3) (2026-11-29)
+
+
+### Features
+
+* add Norwegian Lundehund from episode 022 ([37f4597](https://github.com/hurrtz/rasseportrait/commit/37f4597530dec0f9bc93be7caaa120c2972a923f))
+* credit live audiences in breed quizzes ([12ecb12](https://github.com/hurrtz/rasseportrait/commit/12ecb121bf618ea0fb768d81c6549e2392aa4110))
+* index episode 022 Hundewissen passages ([ab719a0](https://github.com/hurrtz/rasseportrait/commit/ab719a04d29d18cc7471c6497704f40550ed007d))
+
+
+### Bug Fixes
+
+* size breed headings to the available column ([8fe7058](https://github.com/hurrtz/rasseportrait/commit/8fe705801ffe24bec42941029be5cd8ca70ab1c5))
+
 ### [3.19.2](https://github.com/hurrtz/rasseportrait/compare/v3.19.1...v3.19.2) (2026-11-13)
 
 
