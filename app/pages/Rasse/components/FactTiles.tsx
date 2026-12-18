@@ -20,6 +20,9 @@ interface Fact {
 }
 
 const guessFact = (primary: Podcast): Fact => {
+  if (primary.meta.internal !== "portrait") {
+    return { label: "Rassequiz", value: "Entfällt" };
+  }
   const { isGuessable, guessedBy, isGuessedCorrectly } = primary.meta;
   if (!isGuessable || !guessedBy) {
     return { label: "Geraten", value: "Nicht geraten" };
@@ -42,12 +45,12 @@ const getFacts = ({ fci, group, primary }: BreedView): Fact[] => [
   ...(primary
     ? [
         {
-          label: "Vorgestellt",
+          label: primary.meta.internal === "portrait" ? "Vorgestellt" : "Erwähnt",
           value: formatDateShort(primary.meta.airDate),
           only: "desktop" as const,
         },
         {
-          label: "Portrait ab",
+          label: primary.meta.internal === "portrait" ? "Portrait ab" : "Erwähnt ab",
           value: formatTimecode(primary.meta.timecode),
           only: "mobile" as const,
         },

@@ -69,7 +69,7 @@ const PortraitCard = ({ breed }: Props) => {
           <PlayButton
             size={40}
             href={listen.url}
-            label={`${name}: Portrait ab ${timecode} anhören`}
+            label={`${name}: ${notPresented ? "Erwähnung" : "Portrait"} ab ${timecode} anhören`}
             className={classes.play}
             onClick={(event) => {
               event.stopPropagation();

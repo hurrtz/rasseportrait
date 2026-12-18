@@ -85,6 +85,11 @@ describe("PortraitCard", () => {
     renderCard({ details: { isOfficiallyPresented: false } });
 
     expect(screen.getByText("Noch nicht vorgestellt")).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", {
+        name: "Border Collie: Erwähnung ab 44:50 anhören",
+      }),
+    ).toHaveAttribute("href", "https://open.spotify.com/episode/abc?t=2690");
   });
 
   it("shows the first variant and the variant count for grouped breeds", () => {

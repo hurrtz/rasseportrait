@@ -304,8 +304,22 @@ describe("Rasse page", () => {
   });
 
   it("marks breeds that are not officially presented", () => {
+    const episode = makePodcast();
     renderBreed("akita", [
       makeBreed({
+        podcast: [
+          {
+            ...episode,
+            meta: {
+              ...episode.meta,
+              internal: "other",
+              public: "Erwähnung",
+              isGuessable: false,
+              isGuessedCorrectly: undefined,
+              guessedBy: undefined,
+            },
+          },
+        ],
         details: {
           internal: "akita",
           public: ["Akita"],
@@ -317,6 +331,12 @@ describe("Rasse page", () => {
     expect(
       screen.getByText("Noch nicht offiziell vorgestellt"),
     ).toBeInTheDocument();
+    expect(screen.getByText("Erwähnung ab 44:50")).toBeInTheDocument();
+    const facts = screen.getByRole("list", { name: "Steckbrief" });
+    expect(facts).toHaveTextContent("Erwähnt08.04.2026");
+    expect(facts).toHaveTextContent("Erwähnt ab44:50");
+    expect(facts).toHaveTextContent("RassequizEntfällt");
+    expect(facts).not.toHaveTextContent(/Portrait|Vorgestellt/);
   });
 
   it("goes back to the overview it came from, keeping its state", async () => {

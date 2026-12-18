@@ -60,7 +60,10 @@ const PlayerCard = ({ podcast, listen, onPlay }: Props) => {
       <div className={classes.chips}>
         <span className={classes.chip}>
           <IconClock size={16} className={classes.chipIcon} aria-hidden />
-          Portrait startet bei {timecode}
+          {podcast.meta.internal === "portrait"
+            ? "Portrait startet bei"
+            : "Erwähnung ab"}{" "}
+          {timecode}
         </span>
         {listen && (
           <span className={classes.providers}>
