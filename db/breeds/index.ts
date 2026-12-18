@@ -32,6 +32,7 @@ import Bullmastiff from "./157";
 import CanaryMastiff from "./346";
 import CaneCorso from "./343";
 import Catalburun from "./special_3";
+import CavalierKingCharlesSpaniel from "./136";
 import ChesapeakeBayRetriever from "./263";
 import Chihuahua from "./218";
 import ChineseCrestedDog from "./288";
@@ -57,11 +58,13 @@ import EnglishCockerSpaniel from "./5";
 import EnglishSetter from "./2";
 import EnglishSpringerSpaniel from "./125";
 import EntlebucherMountainDog from "./47";
+import EpagneulBreton from "./95";
 import ErdelyiKopo from "./241";
 import Eurasier from "./291";
 import FlatCoatedRetriever from "./121";
 import FoxTerrierSmooth from "./12";
 import FoxTerrierWire from "./169";
+import FrenchBulldog from "./101";
 import GermanBoxer from "./144";
 import GermanJagdterrier from "./103";
 import GermanPinscher from "./184";
@@ -74,6 +77,7 @@ import GiantSchnauzer from "./181";
 import GoldenRetriever from "./111";
 import GrandGasconSaintongeois from "./21";
 import GreatDane from "./235";
+import Greyhound from "./158";
 import GreyNorwegianElkhound from "./242";
 import GriffonNivernais from "./17";
 import Harrier from "./295";
@@ -207,6 +211,7 @@ export default {
   CanaryMastiff,
   CaneCorso,
   Catalburun,
+  CavalierKingCharlesSpaniel,
   ChesapeakeBayRetriever,
   Chihuahua,
   ChineseCrestedDog,
@@ -232,11 +237,13 @@ export default {
   EnglishSetter,
   EnglishSpringerSpaniel,
   EntlebucherMountainDog,
+  EpagneulBreton,
   ErdelyiKopo,
   Eurasier,
   FlatCoatedRetriever,
   FoxTerrierSmooth,
   FoxTerrierWire,
+  FrenchBulldog,
   GermanBoxer,
   GermanJagdterrier,
   GermanPinscher,
@@ -249,6 +256,7 @@ export default {
   GoldenRetriever,
   GrandGasconSaintongeois,
   GreatDane,
+  Greyhound,
   GreyNorwegianElkhound,
   GriffonNivernais,
   Harrier,
