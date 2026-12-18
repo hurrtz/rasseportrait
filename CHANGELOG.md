@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.19.4](https://github.com/hurrtz/rasseportrait/compare/v3.19.3...v3.19.4) (2026-12-18)
+
+
+### Features
+
+* add Greyhound and Epagneul Breton portraits and two breed mentions ([099b939](https://github.com/hurrtz/rasseportrait/commit/099b9397e759097c4d12b469eae3c679c61b78f8))
+* index 72 Hundewissen passages from episodes 023 to 025 ([0b699cc](https://github.com/hurrtz/rasseportrait/commit/0b699cc838a8707e932d4618911ab65304d3d53e))
+
+
+### Bug Fixes
+
+* label breed mentions consistently across cards and detail pages ([c2beb39](https://github.com/hurrtz/rasseportrait/commit/c2beb39539a1c2968162cf207b1aeeea60769cd8))
+
 ### [3.19.3](https://github.com/hurrtz/rasseportrait/compare/v3.19.2...v3.19.3) (2026-11-29)
 
 
