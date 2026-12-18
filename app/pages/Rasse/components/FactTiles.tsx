@@ -45,12 +45,14 @@ const getFacts = ({ fci, group, primary }: BreedView): Fact[] => [
   ...(primary
     ? [
         {
-          label: primary.meta.internal === "portrait" ? "Vorgestellt" : "Erwähnt",
+          label:
+            primary.meta.internal === "portrait" ? "Vorgestellt" : "Erwähnt",
           value: formatDateShort(primary.meta.airDate),
           only: "desktop" as const,
         },
         {
-          label: primary.meta.internal === "portrait" ? "Portrait ab" : "Erwähnt ab",
+          label:
+            primary.meta.internal === "portrait" ? "Portrait ab" : "Erwähnt ab",
           value: formatTimecode(primary.meta.timecode),
           only: "mobile" as const,
         },
